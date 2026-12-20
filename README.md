@@ -135,7 +135,7 @@ In addition to all core capstone requirements, the Streamlit interface (`app.py`
 ### 2. Clone & Install Dependencies
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/roshni-assist.git
+git clone [https://github.com/](https://github.com/)<https://github.com/zohaib-ahmed-khan/365_Electric_Company_-Roshni-Assist-.git
 cd roshni-assist
 
 python -m venv venv
