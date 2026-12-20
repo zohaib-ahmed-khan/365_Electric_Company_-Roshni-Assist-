@@ -1,0 +1,18 @@
+# Core App, Data & SQL
+streamlit
+chromadb==1.5.9
+groq==1.7.0
+numpy==2.4.6
+pandas==3.1.2
+pyodbc==5.5.0
+python-dotenv==1.2.4
+sentence-transformers==6.3.0
+SQLAlchemy==2.1.10
+
+# Common UI, Date & Optional Stretch Features
+python-dateutil
+tzdata
+plotly
+fpdf2
+edge-tts
+faster-whisper

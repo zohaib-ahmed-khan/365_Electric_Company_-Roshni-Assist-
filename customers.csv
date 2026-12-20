@@ -1,0 +1,501 @@
+customer_id,account_number,customer_name,cnic_last4,mobile,address,area,connection_type,sanctioned_load_kw,meter_number,connection_date,account_status
+1,04837498794,Hamza Abbasi,9055,03113990107,"House 207, Block B, Garden East",Garden East,Residential-Protected,3,KE115730,2016-10-18,Active
+2,04854273691,Kashif Qureshi,3546,03239011566,"House 806, Block F, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential,3,KE652967,2024-08-07,Active
+3,04263480447,Memon Electronics,1464,03046247175,"House 366, Block J, Gulistan-e-Johar",Gulistan-e-Johar,Commercial,10,KE518459,2012-07-19,Active
+4,04877828742,Ahmed Baig,3231,03046367867,"House 457, Block F, Clifton Block 2",Clifton Block 2,Residential,3,KE519315,2021-08-08,Active
+5,04837910784,Asad Chaudhry,5919,03147459621,"House 145, Block G, Gulistan-e-Johar",Gulistan-e-Johar,Residential-Protected,1,KE604149,2023-06-16,Active
+6,04966629627,Hamza Baig,5998,03380876544,"House 224, Block K, Nazimabad",Nazimabad,Residential,2,KE321497,2015-02-14,Active
+7,04748883435,Waqar Shah,6877,03241014923,"House 280, Block K, PECHS Block 6",PECHS Block 6,Residential-Protected,2,KE904637,2023-02-25,Active
+8,04129922851,Tariq Khan,0060,03282650932,"House 491, Block L, North Nazimabad",North Nazimabad,Residential,2,KE836334,2023-07-28,Active
+9,04307123155,Hina Khan,3485,03347388652,"House 435, Block F, Malir City",Malir City,Residential-Protected,4,KE536890,2021-01-14,Active
+10,04426761642,Komal Ansari,9548,03227000587,"House 782, Block C, Shah Faisal Colony",Shah Faisal Colony,Residential-Protected,2,KE167927,2010-06-19,Active
+11,04786030866,Waqar Chaudhry,9657,03461073239,"House 891, Block B, Korangi No 5",Korangi No 5,Residential-Protected,4,KE561716,2010-09-24,Active
+12,04963601629,Kashif Ahmed,9314,03115403230,"House 455, Block H, New Karachi",New Karachi,Residential-Protected,3,KE339835,2019-11-05,Active
+13,04646845882,Sadia Abbasi,1622,03217229675,"House 219, Block L, Malir City",Malir City,Residential,2,KE416148,2023-10-07,Disconnected
+14,04746114208,Junaid Ahmed,6369,03072331812,"House 117, Block H, Garden East",Garden East,Residential,2,KE277256,2013-04-06,Active
+15,04551905811,Adnan Rizvi,0030,03097981344,"House 860, Block D, Nazimabad",Nazimabad,Residential,5,KE752737,2018-09-18,Active
+16,04405411112,Muhammad Memon,2591,03144651992,"House 792, Block M, Garden East",Garden East,Residential-Protected,3,KE255687,2021-01-13,Active
+17,04662277497,Raza Garments,2241,03078901142,"House 521, Block K, PECHS Block 6",PECHS Block 6,Commercial,20,KE663184,2013-08-04,Active
+18,04484259013,Zain Ansari,4700,03350332696,"House 196, Block L, Clifton Block 8",Clifton Block 8,Residential,3,KE778188,2015-03-30,Disconnected
+19,04252806403,Danish Qureshi,2285,03294049605,"House 135, Block J, Malir Cantt",Malir Cantt,Residential,3,KE774159,2020-09-16,Active
+20,04601394943,Danish Shah,6641,03282659283,"House 722, Block A, PECHS Block 6",PECHS Block 6,Residential,3,KE522642,2015-11-10,Active
+21,04577770716,Rabia Qureshi,1655,03344832215,"House 795, Block E, Lyari",Lyari,Residential-Protected,3,KE800237,2014-02-14,Active
+22,04843297176,Waqar Sheikh,7521,03014695803,"House 853, Block F, New Karachi",New Karachi,Residential-Protected,2,KE294823,2019-10-01,Active
+23,04619793208,Ahmed Khan,7548,03174737222,"House 69, Block D, Lyari",Lyari,Residential,3,KE742201,2013-10-30,Active
+24,04373860579,Shahzad Raza,2849,03491106220,"House 148, Block L, Orangi Town",Orangi Town,Residential,4,KE371840,2014-11-15,Suspended
+25,04911654160,Nadeem Hussain,5980,03385226931,"House 524, Block E, Saddar",Saddar,Residential-Protected,1,KE608456,2020-05-12,Active
+26,04805638120,Shahzad Jamil,3328,03137085479,"House 172, Block D, SITE Area",SITE Area,Residential,1,KE507233,2016-02-02,Disconnected
+27,04258906632,Sadia Chaudhry,5181,03471336844,"House 5, Block J, Shah Faisal Colony",Shah Faisal Colony,Residential-Protected,5,KE323052,2009-11-26,Active
+28,04225173446,Bilal Baig,7492,03150084050,"House 432, Block D, Landhi",Landhi,Residential-Protected,4,KE687758,2009-08-15,Active
+29,04861088843,Junaid Khan,8683,03266651790,"House 540, Block C, Gulistan-e-Johar",Gulistan-e-Johar,Residential-Protected,2,KE466899,2016-02-17,Active
+30,04828556200,Salman Khan,7211,03155394124,"House 700, Block B, Saddar",Saddar,Residential,2,KE653452,2015-09-01,Active
+31,04433661540,Waqar Sheikh,3392,03113588549,"House 224, Block J, Malir Cantt",Malir Cantt,Residential,2,KE360960,2018-12-17,Suspended
+32,04369660037,Rehan Raza,6908,03153064071,"House 343, Block M, Korangi No 5",Korangi No 5,Residential,1,KE878950,2012-07-02,Active
+33,04418488900,Nazia Butt,5200,03374948752,"House 444, Block F, New Karachi",New Karachi,Residential,3,KE948892,2010-01-02,Active
+34,04802734278,Waqar Ahmed,4084,03489606227,"House 568, Block K, Malir Cantt",Malir Cantt,Residential-Protected,2,KE160551,2015-06-10,Active
+35,04103669203,Asad Butt,2754,03153681267,"House 409, Block H, Federal B Area",Federal B Area,Residential-Protected,2,KE408659,2019-01-24,Active
+36,04295436759,Shah Store,5004,03194505909,"House 259, Block K, Nazimabad",Nazimabad,Commercial,15,KE689717,2018-11-29,Active
+37,04913978916,Muhammad Chaudhry,5533,03118575627,"House 667, Block F, Lyari",Lyari,Residential,4,KE387685,2024-12-27,Active
+38,04921603870,Junaid Malik,2532,03134618035,"House 428, Block M, Federal B Area",Federal B Area,Residential-Protected,1,KE256436,2021-02-19,Active
+39,04997907648,Salman Baig,9633,03275976250,"House 612, Block D, North Nazimabad",North Nazimabad,Residential,4,KE566909,2014-10-14,Active
+40,04576563562,Qureshi Pharmacy,2630,03422866949,"House 17, Block A, Malir City",Malir City,Commercial,10,KE970571,2016-06-05,Active
+41,04348454533,Usman Baig,7186,03093709903,"House 438, Block B, Malir Cantt",Malir Cantt,Residential,4,KE121530,2008-11-08,Active
+42,04125682362,Amna Ansari,2777,03322075489,"House 145, Block F, SITE Area",SITE Area,Residential,4,KE993745,2017-04-02,Active
+43,04225204317,Tariq Khan,0087,03281557505,"House 28, Block J, SITE Area",SITE Area,Residential,2,KE913896,2009-06-18,Active
+44,04344038866,Junaid Rizvi,6703,03077716833,"House 354, Block G, Clifton Block 2",Clifton Block 2,Residential,5,KE278169,2014-01-02,Active
+45,04724299552,Sheikh Garments,6600,03482804264,"House 576, Block B, Saddar",Saddar,Commercial,7,KE984025,2014-07-24,Active
+46,04299614195,Qureshi Garments,7905,03429524320,"House 569, Block C, Shah Faisal Colony",Shah Faisal Colony,Commercial,7,KE389656,2024-02-06,Active
+47,04559702466,Asad Shah,7820,03335356364,"House 768, Block H, Surjani Town",Surjani Town,Residential,3,KE526085,2019-03-17,Active
+48,04657777761,Bilal Ali,2833,03126492119,"House 675, Block A, Shah Faisal Colony",Shah Faisal Colony,Residential,4,KE278179,2021-05-07,Active
+49,04441293927,Owais Memon,8547,03129718707,"House 555, Block K, Orangi Town",Orangi Town,Residential,3,KE119738,2018-02-26,Active
+50,04591323035,Usman Baig,2830,03374588448,"House 522, Block B, Orangi Town",Orangi Town,Residential-Protected,2,KE947051,2015-08-08,Active
+51,04971379703,Maria Hussain,7750,03478861660,"House 336, Block E, North Nazimabad",North Nazimabad,Residential,4,KE221123,2022-04-12,Active
+52,04951858290,Asad Qureshi,7924,03076534554,"House 305, Block F, Lyari",Lyari,Residential,3,KE753571,2024-05-21,Active
+53,04998557347,Usman Rizvi,0741,03235223083,"House 384, Block L, SITE Area",SITE Area,Residential-Protected,5,KE638318,2024-08-10,Active
+54,04612829206,Tariq Ahmed,3042,03211656217,"House 599, Block D, Clifton Block 2",Clifton Block 2,Residential-Protected,2,KE572779,2015-01-17,Active
+55,04969980094,Junaid Siddiqui,6183,03322776040,"House 670, Block F, Lyari",Lyari,Residential-Protected,4,KE440486,2012-02-02,Active
+56,04612991353,Adnan Chaudhry,3272,03176597295,"House 775, Block G, Gulistan-e-Johar",Gulistan-e-Johar,Residential,2,KE745974,2021-02-05,Active
+57,04316123376,Faisal Abbasi,7573,03295385676,"House 418, Block H, Orangi Town",Orangi Town,Residential-Protected,2,KE918723,2023-05-17,Active
+58,04947895080,Hamza Khan,6394,03097577253,"House 38, Block E, Garden East",Garden East,Residential,2,KE236229,2015-07-22,Active
+59,04155261970,Ahmed Siddiqui,3266,03226963705,"House 329, Block E, North Nazimabad",North Nazimabad,Residential,2,KE384423,2019-04-24,Active
+60,04955485370,Waqar Hussain,4603,03044779061,"House 560, Block H, North Nazimabad",North Nazimabad,Residential,3,KE270127,2011-03-06,Active
+61,04395715362,Salman Siddiqui,2400,03436218425,"House 659, Block H, DHA Phase 6",DHA Phase 6,Residential,2,KE595528,2011-10-16,Active
+62,04296725475,Bilal Ansari,5894,03029436369,"House 426, Block A, Shah Faisal Colony",Shah Faisal Colony,Residential,5,KE183907,2020-03-09,Active
+63,04896083496,Sana Qureshi,0306,03091499461,"House 72, Block C, Lyari",Lyari,Residential,5,KE566725,2023-09-22,Active
+64,04447941811,Bushra Rizvi,5080,03273222281,"House 566, Block E, DHA Phase 6",DHA Phase 6,Residential,3,KE176974,2019-07-17,Active
+65,04574673063,Zain Butt,7878,03044453615,"House 78, Block A, Clifton Block 2",Clifton Block 2,Residential-Protected,4,KE360708,2019-11-20,Active
+66,04663583121,Adnan Butt,1281,03419888397,"House 527, Block M, Malir City",Malir City,Residential,4,KE928882,2017-04-19,Active
+67,04879438145,Ahmed Chaudhry,6672,03394759482,"House 88, Block G, Clifton Block 2",Clifton Block 2,Residential,2,KE581909,2010-06-15,Active
+68,04784189976,Hamza Malik,1566,03418572563,"House 611, Block A, Lyari",Lyari,Residential-Protected,2,KE386857,2021-12-20,Active
+69,04335165801,Usman Ansari,6702,03220819724,"House 748, Block D, Korangi No 5",Korangi No 5,Residential-Protected,2,KE524990,2020-06-22,Active
+70,04506561528,Owais Abbasi,1386,03089556815,"House 661, Block F, Saddar",Saddar,Residential,3,KE296292,2015-04-24,Disconnected
+71,04893589305,Junaid Zaidi,9894,03252254968,"House 134, Block H, Saddar",Saddar,Residential,4,KE912340,2023-11-26,Active
+72,04401460712,Shahzad Ahmed,0125,03254387954,"House 858, Block M, Baldia Town",Baldia Town,Residential-Protected,5,KE367448,2020-12-23,Suspended
+73,04956925112,Danish Sheikh,6582,03321603266,"House 584, Block A, Federal B Area",Federal B Area,Residential-Protected,5,KE566533,2012-11-21,Active
+74,04533746666,Rehan Khan,7555,03141787690,"House 881, Block M, Baldia Town",Baldia Town,Residential,5,KE603854,2024-06-12,Active
+75,04163686031,Zara Raza,2277,03259348736,"House 234, Block F, Federal B Area",Federal B Area,Residential,1,KE788332,2015-06-30,Active
+76,04488599992,Asad Hussain,8569,03057704290,"House 235, Block K, Clifton Block 8",Clifton Block 8,Residential-Protected,1,KE811762,2022-05-09,Active
+77,04913045816,Nazia Ahmed,5826,03192339595,"House 459, Block H, Clifton Block 2",Clifton Block 2,Residential-Protected,2,KE594460,2009-05-03,Active
+78,04987280651,Owais Khan,9412,03435511170,"House 186, Block K, Orangi Town",Orangi Town,Residential-Protected,1,KE773715,2025-05-28,Active
+79,04561742151,Chaudhry Enterprises,7304,03281706833,"House 892, Block C, Clifton Block 8",Clifton Block 8,Commercial,25,KE294225,2010-10-30,Active
+80,04568457543,Kashif Farooqui,1909,03363818197,"House 795, Block H, Korangi No 5",Korangi No 5,Residential,3,KE258897,2011-04-26,Active
+81,04677292903,Bilal Malik,4325,03487891598,"House 793, Block B, Saddar",Saddar,Residential-Protected,4,KE827260,2019-07-07,Active
+82,04212316844,Asad Farooqui,9524,03486679241,"House 241, Block L, Surjani Town",Surjani Town,Residential-Protected,4,KE802652,2014-02-08,Active
+83,04499704485,Danish Butt,5075,03396784673,"House 372, Block J, Malir City",Malir City,Residential,3,KE476320,2009-12-27,Active
+84,04884587743,Danish Qureshi,1726,03472402709,"House 702, Block B, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential,2,KE430128,2016-05-24,Active
+85,04262647651,Asad Khan,3288,03434007237,"House 273, Block E, Nazimabad",Nazimabad,Residential,4,KE484385,2020-10-04,Active
+86,04635918940,Imran Jamil,0600,03031835916,"House 596, Block G, Clifton Block 8",Clifton Block 8,Residential-Protected,2,KE508394,2010-08-09,Active
+87,04887150417,Waqar Sheikh,6230,03397887142,"House 490, Block K, Surjani Town",Surjani Town,Residential-Protected,2,KE862916,2020-03-16,Active
+88,04624270583,Areeba Baig,0854,03343571620,"House 443, Block K, Saddar",Saddar,Residential-Protected,4,KE354806,2013-11-08,Active
+89,04812307242,Usman Qureshi,4990,03042231381,"House 334, Block D, Korangi Industrial Area",Korangi Industrial Area,Residential,3,KE381025,2011-01-15,Active
+90,04831531801,Zain Hussain,6429,03446165667,"House 602, Block C, Shah Faisal Colony",Shah Faisal Colony,Residential-Protected,1,KE879304,2017-02-13,Active
+91,04837954591,Imran Sheikh,5664,03461749851,"House 383, Block G, SITE Area",SITE Area,Residential,2,KE479273,2017-01-02,Active
+92,04414524432,Junaid Shah,5167,03195971037,"House 740, Block J, Malir Cantt",Malir Cantt,Residential-Protected,5,KE102494,2018-05-03,Active
+93,04426506556,Faisal Sheikh,8379,03454414835,"House 728, Block K, Clifton Block 2",Clifton Block 2,Residential,4,KE522214,2014-02-02,Active
+94,04855630130,Bilal Baig,6602,03492670472,"House 213, Block G, Clifton Block 2",Clifton Block 2,Residential,2,KE349270,2013-06-06,Active
+95,04746424705,Rehan Rizvi,1610,03093463553,"House 12, Block M, PECHS Block 6",PECHS Block 6,Residential,3,KE347110,2023-05-26,Active
+96,04353574722,Asad Jamil,4056,03191128947,"House 675, Block H, Nazimabad",Nazimabad,Residential-Protected,2,KE433412,2013-12-01,Active
+97,04283715875,Usman Chaudhry,7017,03097476857,"House 200, Block C, Baldia Town",Baldia Town,Residential,2,KE533680,2021-08-31,Active
+98,04667102921,Asad Malik,5863,03478695828,"House 567, Block C, Korangi No 5",Korangi No 5,Residential,2,KE675072,2020-06-23,Active
+99,04157166177,Shahzad Abbasi,0194,03382329957,"House 363, Block F, Orangi Town",Orangi Town,Residential,2,KE908042,2016-07-11,Active
+100,04161481452,Adnan Ahmed,8609,03233464271,"House 755, Block M, Korangi Industrial Area",Korangi Industrial Area,Residential,5,KE323143,2015-05-20,Disconnected
+101,04813364926,Owais Butt,5617,03289897847,"House 671, Block C, DHA Phase 6",DHA Phase 6,Residential,5,KE385279,2012-11-21,Active
+102,04749334386,Junaid Sheikh,0375,03358192620,"House 222, Block K, Garden East",Garden East,Residential,3,KE956312,2023-11-05,Active
+103,04306767898,Baig Motors,0664,03278601555,"House 446, Block C, Orangi Town",Orangi Town,Commercial,7,KE783893,2014-10-04,Active
+104,04514345320,Ali Electronics,0814,03089998434,"House 851, Block J, Surjani Town",Surjani Town,Commercial,10,KE444278,2024-05-09,Active
+105,04865902209,Tariq Rizvi,9143,03418995898,"House 699, Block A, New Karachi",New Karachi,Residential,3,KE929507,2011-09-29,Active
+106,04528501702,Junaid Hussain,9594,03228851667,"House 889, Block H, Clifton Block 8",Clifton Block 8,Residential,2,KE203946,2019-08-16,Active
+107,04875880979,Zaidi Enterprises,5676,03497317226,"House 456, Block M, Malir Cantt",Malir Cantt,Commercial,5,KE212513,2020-03-11,Active
+108,04534612009,Shahzad Khan,3620,03267270011,"House 286, Block K, Surjani Town",Surjani Town,Residential,2,KE538102,2019-04-30,Active
+109,04797699314,Ayesha Farooqui,5470,03450350620,"House 505, Block D, Korangi Industrial Area",Korangi Industrial Area,Residential,3,KE855689,2019-02-04,Active
+110,04713114653,Bilal Farooqui,8268,03490933201,"House 859, Block F, Malir City",Malir City,Residential,4,KE177145,2016-09-15,Active
+111,04546591430,Baig Motors,2567,03356105888,"House 167, Block E, Malir City",Malir City,Commercial,7,KE751397,2009-11-23,Active
+112,04244936698,Saira Rizvi,7554,03276776362,"House 386, Block M, Korangi No 5",Korangi No 5,Residential,3,KE302984,2023-10-28,Active
+113,04321277178,Siddiqui Electronics,4447,03074271805,"House 699, Block G, SITE Area",SITE Area,Commercial,7,KE617150,2022-12-01,Active
+114,04175492967,Baig Store,2299,03236363709,"House 846, Block B, Orangi Town",Orangi Town,Commercial,10,KE705931,2009-05-05,Active
+115,04556886878,Danish Ahmed,1946,03118961458,"House 442, Block L, Garden East",Garden East,Residential,2,KE702998,2018-02-03,Active
+116,04999640615,Areeba Qureshi,9973,03153809845,"House 153, Block D, Korangi Industrial Area",Korangi Industrial Area,Residential-Protected,3,KE160621,2020-01-11,Active
+117,04241529284,Baig Enterprises,6735,03370015152,"House 116, Block G, Clifton Block 8",Clifton Block 8,Commercial,10,KE585251,2017-12-18,Active
+118,04225608642,Sana Zaidi,0304,03154478560,"House 92, Block A, Shah Faisal Colony",Shah Faisal Colony,Residential-Protected,5,KE751520,2016-07-21,Active
+119,04481481742,Faisal Shah,7578,03355653413,"House 360, Block E, Baldia Town",Baldia Town,Residential,4,KE930908,2019-10-10,Active
+120,04142080657,Sadia Shah,0054,03388561738,"House 17, Block K, Korangi Industrial Area",Korangi Industrial Area,Residential,2,KE352698,2017-01-12,Active
+121,04761575911,Maria Farooqui,3651,03297192373,"House 435, Block D, Clifton Block 2",Clifton Block 2,Residential,5,KE992414,2020-02-01,Active
+122,04821323947,Junaid Hussain,5303,03283875111,"House 63, Block K, Landhi",Landhi,Residential,2,KE941806,2023-07-19,Active
+123,04408778854,Asad Shah,4165,03313743977,"House 142, Block K, Korangi No 5",Korangi No 5,Residential,5,KE908523,2018-10-24,Active
+124,04421688561,Hamza Qureshi,8041,03477282067,"House 687, Block A, Korangi Industrial Area",Korangi Industrial Area,Residential,2,KE960094,2010-05-09,Active
+125,04134780823,Tariq Qureshi,2180,03331075563,"House 42, Block J, Landhi",Landhi,Residential,1,KE624194,2018-08-28,Active
+126,04715330483,Bilal Ansari,6583,03358320318,"House 732, Block J, DHA Phase 6",DHA Phase 6,Residential,3,KE202533,2021-09-02,Active
+127,04933776670,Junaid Farooqui,9914,03082600185,"House 760, Block M, Orangi Town",Orangi Town,Residential-Protected,5,KE565120,2014-05-01,Active
+128,04558426959,Sadia Memon,0053,03290235181,"House 486, Block M, PECHS Block 6",PECHS Block 6,Residential,1,KE594361,2025-03-25,Active
+129,04543181309,Iqra Qureshi,1269,03122875650,"House 537, Block K, SITE Area",SITE Area,Residential-Protected,5,KE310353,2013-03-02,Suspended
+130,04261052191,Saira Farooqui,5802,03125437167,"House 312, Block H, DHA Phase 6",DHA Phase 6,Residential,5,KE643618,2020-07-03,Active
+131,04554203503,Salman Chaudhry,0908,03330999352,"House 795, Block J, Baldia Town",Baldia Town,Residential,3,KE339546,2023-12-05,Active
+132,04293308628,Raza Electronics,3185,03260800173,"House 191, Block C, Gulistan-e-Johar",Gulistan-e-Johar,Commercial,10,KE302637,2020-02-01,Active
+133,04688197918,Ahmed Raza,6765,03032649384,"House 185, Block E, SITE Area",SITE Area,Residential-Protected,2,KE859770,2023-10-08,Active
+134,04635288744,Nazia Qureshi,8327,03472935842,"House 233, Block F, Lyari",Lyari,Residential,1,KE195747,2016-04-04,Disconnected
+135,04733559432,Kashif Malik,6991,03490367828,"House 515, Block B, Korangi Industrial Area",Korangi Industrial Area,Residential-Protected,2,KE381336,2010-04-27,Active
+136,04283091484,Komal Siddiqui,4438,03421828759,"House 162, Block K, Baldia Town",Baldia Town,Residential,3,KE110197,2020-01-01,Active
+137,04331309684,Faisal Zaidi,2919,03028794837,"House 173, Block M, Surjani Town",Surjani Town,Residential,1,KE871993,2012-06-27,Active
+138,04214559626,Junaid Zaidi,3738,03286023432,"House 167, Block H, Orangi Town",Orangi Town,Residential-Protected,5,KE871608,2024-08-15,Active
+139,04964413149,Nimra Qureshi,6159,03052570386,"House 530, Block D, Korangi No 5",Korangi No 5,Residential,4,KE256796,2021-01-05,Active
+140,04297553778,Rizvi Pharmacy,3243,03119425584,"House 485, Block H, Korangi Industrial Area",Korangi Industrial Area,Commercial,15,KE929308,2012-04-16,Active
+141,04843926043,Bilal Ali,0902,03219313409,"House 375, Block H, Baldia Town",Baldia Town,Residential,5,KE521128,2015-12-27,Active
+142,04256496219,Faisal Baig,3398,03040052702,"House 397, Block K, Garden East",Garden East,Residential,2,KE562181,2009-02-26,Active
+143,04752478199,Hamza Baig,3773,03365569257,"House 476, Block A, Garden East",Garden East,Residential,3,KE548724,2013-10-27,Active
+144,04639070997,Shahzad Hussain,1068,03175623347,"House 285, Block F, Malir Cantt",Malir Cantt,Residential-Protected,3,KE181718,2014-07-06,Active
+145,04212291824,Jamil Motors,4073,03185598786,"House 246, Block B, Shah Faisal Colony",Shah Faisal Colony,Commercial,15,KE651687,2019-04-17,Active
+146,04213667204,Sadia Hussain,2995,03450133822,"House 263, Block J, Baldia Town",Baldia Town,Residential-Protected,2,KE277463,2011-03-17,Suspended
+147,04904445070,Faisal Raza,0448,03478447790,"House 308, Block M, DHA Phase 5",DHA Phase 5,Residential,4,KE486385,2020-02-10,Active
+148,04928130790,Imran Memon,0276,03130387593,"House 142, Block D, Malir Cantt",Malir Cantt,Residential,3,KE348387,2012-05-11,Active
+149,04549480436,Hina Chaudhry,7486,03085750891,"House 576, Block M, Malir City",Malir City,Residential,4,KE434069,2014-04-08,Active
+150,04602014212,Adnan Chaudhry,6637,03179053440,"House 296, Block J, Saddar",Saddar,Residential-Protected,2,KE885761,2019-03-08,Active
+151,04487629316,Adnan Zaidi,3412,03125428643,"House 181, Block B, Malir Cantt",Malir Cantt,Residential-Protected,4,KE981431,2015-05-20,Active
+152,04822043588,Nazia Rizvi,7081,03148037603,"House 645, Block B, North Nazimabad",North Nazimabad,Residential-Protected,2,KE576991,2022-10-28,Active
+153,04626913490,Asad Sheikh,3071,03060653682,"House 774, Block G, North Nazimabad",North Nazimabad,Residential,3,KE520544,2017-09-10,Active
+154,04382093031,Mehwish Chaudhry,4938,03486069529,"House 668, Block K, Shah Faisal Colony",Shah Faisal Colony,Residential,2,KE738705,2020-11-26,Active
+155,04682213762,Chaudhry Textiles,1649,03013845459,"House 733, Block H, Saddar",Saddar,Commercial,20,KE565418,2018-03-25,Active
+156,04969235102,Rehan Ahmed,6399,03049308976,"House 372, Block K, DHA Phase 6",DHA Phase 6,Residential,1,KE477632,2020-09-09,Active
+157,04774618283,Salman Sheikh,4226,03389175989,"House 853, Block B, Malir Cantt",Malir Cantt,Residential,3,KE590972,2016-12-20,Active
+158,04216913652,Shahzad Butt,9114,03421640050,"House 586, Block J, Orangi Town",Orangi Town,Residential,2,KE821575,2021-04-28,Active
+159,04114638939,Shahzad Shah,0484,03118969809,"House 338, Block H, New Karachi",New Karachi,Residential-Protected,2,KE104731,2015-11-14,Disconnected
+160,04732538514,Mehwish Raza,3092,03433544859,"House 783, Block A, Malir Cantt",Malir Cantt,Residential,2,KE936106,2019-04-16,Active
+161,04355786632,Farah Butt,0362,03187522647,"House 340, Block A, Malir Cantt",Malir Cantt,Residential,3,KE693358,2020-11-15,Active
+162,04545591420,Bushra Siddiqui,8152,03181256521,"House 597, Block F, Landhi",Landhi,Residential-Protected,2,KE978400,2015-02-26,Active
+163,04386108666,Waqar Ahmed,1080,03234324876,"House 522, Block J, Shah Faisal Colony",Shah Faisal Colony,Residential,4,KE976040,2021-03-12,Active
+164,04333253989,Bushra Zaidi,2168,03398562964,"House 599, Block L, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential-Protected,4,KE705762,2018-12-22,Active
+165,04656004291,Rabia Qureshi,8746,03265142657,"House 655, Block F, Gulistan-e-Johar",Gulistan-e-Johar,Residential,2,KE248416,2011-03-12,Active
+166,04875110283,Bilal Abbasi,9023,03364764895,"House 554, Block M, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential,3,KE589040,2014-12-25,Active
+167,04189696866,Abbasi Pharmacy,9618,03084435186,"House 702, Block A, Korangi Industrial Area",Korangi Industrial Area,Commercial,7,KE292186,2012-02-23,Active
+168,04622512792,Asad Zaidi,0955,03459229266,"House 352, Block F, Gulistan-e-Johar",Gulistan-e-Johar,Residential-Protected,2,KE841124,2016-08-01,Active
+169,04271532459,Shah Garments,3461,03399925842,"House 590, Block G, Lyari",Lyari,Commercial,5,KE621983,2020-03-13,Active
+170,04237042114,Junaid Butt,6024,03477808553,"House 452, Block K, Nazimabad",Nazimabad,Residential,4,KE519285,2020-10-04,Active
+171,04926325854,Ahmed Siddiqui,1875,03319677172,"House 64, Block E, Saddar",Saddar,Residential,3,KE958687,2020-06-29,Active
+172,04602813260,Faisal Baig,6504,03320383785,"House 537, Block J, Nazimabad",Nazimabad,Residential,2,KE158785,2012-01-11,Active
+173,04365320303,Faisal Farooqui,8395,03217736128,"House 283, Block A, New Karachi",New Karachi,Residential-Protected,1,KE813172,2012-12-02,Disconnected
+174,04852757004,Hamza Memon,4867,03141512822,"House 492, Block C, Korangi Industrial Area",Korangi Industrial Area,Residential,4,KE974001,2022-11-10,Active
+175,04613079853,Ahmed Store,5030,03242983337,"House 326, Block D, Shah Faisal Colony",Shah Faisal Colony,Commercial,15,KE835630,2022-02-19,Active
+176,04818689532,Sana Qureshi,0341,03032331998,"House 722, Block B, DHA Phase 6",DHA Phase 6,Residential-Protected,1,KE333847,2014-04-01,Active
+177,04729693130,Zain Abbasi,2576,03161305690,"House 355, Block L, Malir City",Malir City,Residential,3,KE851018,2024-11-08,Active
+178,04931389750,Nadeem Hussain,7767,03171084111,"House 833, Block F, Shah Faisal Colony",Shah Faisal Colony,Residential-Protected,4,KE413985,2015-12-16,Active
+179,04816575802,Tariq Siddiqui,4028,03192719951,"House 401, Block A, Orangi Town",Orangi Town,Residential,3,KE863209,2018-08-02,Disconnected
+180,04765293908,Jamil Motors,3180,03153145471,"House 331, Block K, Saddar",Saddar,Commercial,5,KE164825,2012-09-12,Active
+181,04717486047,Sidra Rizvi,8434,03313338808,"House 321, Block A, DHA Phase 5",DHA Phase 5,Residential-Protected,2,KE288940,2021-06-05,Active
+182,04322267238,Rabia Siddiqui,7735,03197711533,"House 84, Block B, Gulistan-e-Johar",Gulistan-e-Johar,Residential,3,KE490781,2021-01-20,Active
+183,04311938654,Adnan Ansari,2343,03142509187,"House 84, Block M, Surjani Town",Surjani Town,Residential-Protected,5,KE542799,2022-10-13,Active
+184,04262251364,Kashif Jamil,7747,03187871587,"House 136, Block M, Surjani Town",Surjani Town,Residential,5,KE459873,2016-02-01,Active
+185,04384782510,Bilal Shah,7691,03266052294,"House 379, Block L, Federal B Area",Federal B Area,Residential,4,KE272402,2019-02-06,Active
+186,04571620249,Sadia Chaudhry,4546,03252803836,"House 466, Block E, Garden East",Garden East,Residential,4,KE128084,2017-11-30,Active
+187,04379715364,Sheikh Textiles,8154,03284306658,"House 244, Block K, DHA Phase 6",DHA Phase 6,Commercial,7,KE293642,2019-10-21,Active
+188,04808762433,Tariq Qureshi,6918,03183533800,"House 155, Block K, Malir Cantt",Malir Cantt,Residential-Protected,4,KE818132,2009-03-07,Active
+189,04347670173,Asad Butt,9794,03094351008,"House 636, Block J, DHA Phase 6",DHA Phase 6,Residential,3,KE633246,2012-07-25,Active
+190,04672447821,Hina Hussain,9685,03319696240,"House 869, Block B, Lyari",Lyari,Residential-Protected,3,KE415265,2015-08-15,Active
+191,04526390404,Muhammad Siddiqui,3522,03462031012,"House 544, Block H, PECHS Block 6",PECHS Block 6,Residential-Protected,3,KE392233,2015-09-06,Active
+192,04156758070,Imran Malik,8509,03441280274,"House 490, Block M, Baldia Town",Baldia Town,Residential-Protected,4,KE364736,2022-06-15,Active
+193,04319005768,Komal Zaidi,7209,03157199615,"House 289, Block G, Garden East",Garden East,Residential-Protected,2,KE116869,2014-01-27,Active
+194,04487047104,Muhammad Jamil,5554,03383149642,"House 357, Block A, Nazimabad",Nazimabad,Residential,2,KE270827,2017-12-08,Active
+195,04646358549,Imran Hussain,3439,03023680284,"House 191, Block D, Baldia Town",Baldia Town,Residential,1,KE417450,2022-08-19,Active
+196,04732163812,Rehan Khan,8419,03025199764,"House 695, Block A, PECHS Block 6",PECHS Block 6,Residential,4,KE869062,2024-08-20,Active
+197,04544632770,Bushra Ansari,9826,03274510007,"House 297, Block L, Orangi Town",Orangi Town,Residential,5,KE339583,2018-02-21,Active
+198,04735801929,Zaidi Bakers,7514,03196858731,"House 501, Block E, Surjani Town",Surjani Town,Commercial,10,KE360929,2013-11-25,Active
+199,04914232295,Nadeem Khan,3456,03062175954,"House 533, Block J, Baldia Town",Baldia Town,Residential-Protected,3,KE502706,2010-05-02,Active
+200,04589965062,Iqra Sheikh,6822,03313114605,"House 537, Block J, Garden East",Garden East,Residential-Protected,3,KE590369,2013-03-19,Active
+201,04984974617,Danish Ali,8878,03389963665,"House 227, Block A, Malir City",Malir City,Residential,2,KE928767,2024-09-08,Active
+202,04601133901,Zara Jamil,8843,03410643144,"House 364, Block H, Clifton Block 2",Clifton Block 2,Residential-Protected,2,KE410693,2017-07-15,Active
+203,04692646073,Ansari Traders,0489,03248860281,"House 150, Block G, SITE Area",SITE Area,Commercial,5,KE618763,2017-05-02,Active
+204,04538179024,Shahzad Qureshi,1542,03265334478,"House 666, Block H, Saddar",Saddar,Residential,1,KE259440,2013-02-07,Active
+205,04412909450,Raza Pharmacy,8115,03184074826,"House 684, Block L, Clifton Block 2",Clifton Block 2,Commercial,25,KE195384,2017-04-15,Active
+206,04575847598,Adnan Ansari,1008,03094940920,"House 100, Block G, Saddar",Saddar,Residential-Protected,2,KE237243,2021-03-27,Active
+207,04196260636,Komal Raza,6761,03042031871,"House 888, Block G, Malir City",Malir City,Residential,5,KE716034,2014-02-04,Active
+208,04138047377,Kashif Memon,3122,03191113365,"House 278, Block G, Clifton Block 2",Clifton Block 2,Residential,2,KE534674,2017-03-07,Active
+209,04878319981,Khan Motors,5471,03365272944,"House 116, Block H, Surjani Town",Surjani Town,Commercial,10,KE571080,2019-11-30,Active
+210,04575830934,Zara Khan,4597,03417260305,"House 522, Block L, DHA Phase 6",DHA Phase 6,Residential,4,KE410045,2020-05-31,Active
+211,04893678191,Maria Jamil,5430,03481628889,"House 663, Block H, North Nazimabad",North Nazimabad,Residential,2,KE908398,2021-09-27,Active
+212,04653637625,Memon Electronics,8674,03439956970,"House 79, Block D, Nazimabad",Nazimabad,Commercial,25,KE708613,2023-01-15,Disconnected
+213,04193413020,Adnan Siddiqui,8878,03046357144,"House 522, Block E, Landhi",Landhi,Residential,2,KE358274,2020-02-11,Active
+214,04424719807,Kashif Ahmed,5306,03217524137,"House 492, Block L, Clifton Block 8",Clifton Block 8,Residential,1,KE790846,2021-02-04,Active
+215,04916332669,Malik Motors,5793,03441043499,"House 132, Block D, Baldia Town",Baldia Town,Commercial,7,KE146443,2015-03-24,Active
+216,04803231357,Saira Farooqui,3715,03435844625,"House 131, Block B, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential,4,KE642010,2017-03-02,Active
+217,04196314801,Jamil Enterprises,8592,03130572459,"House 812, Block M, Clifton Block 8",Clifton Block 8,Commercial,5,KE583828,2011-01-18,Active
+218,04801105653,Tariq Baig,0051,03398082166,"House 459, Block F, Federal B Area",Federal B Area,Residential-Protected,3,KE788642,2020-01-25,Active
+219,04615078427,Salman Memon,6914,03196927950,"House 561, Block F, SITE Area",SITE Area,Residential,1,KE381243,2012-06-24,Active
+220,04445163388,Ahmed Rizvi,9443,03459311928,"House 728, Block J, Korangi No 5",Korangi No 5,Residential-Protected,2,KE790134,2010-07-04,Active
+221,04429676801,Nadeem Chaudhry,6893,03119801005,"House 465, Block J, Malir Cantt",Malir Cantt,Residential,2,KE718772,2022-02-23,Active
+222,04758091434,Adnan Qureshi,9239,03364000921,"House 626, Block D, Clifton Block 8",Clifton Block 8,Residential-Protected,5,KE343838,2015-06-18,Active
+223,04542321161,Maria Shah,3464,03177858051,"House 694, Block D, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential-Protected,3,KE243919,2018-05-18,Active
+224,04763812928,Shahzad Sheikh,4887,03332422269,"House 578, Block A, Federal B Area",Federal B Area,Residential,1,KE468768,2008-12-20,Active
+225,04535569354,Faisal Butt,4228,03321089856,"House 671, Block K, Korangi No 5",Korangi No 5,Residential,1,KE519055,2020-02-06,Active
+226,04733282309,Anum Raza,8839,03456639964,"House 250, Block B, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential-Protected,5,KE163441,2019-10-11,Disconnected
+227,04841780401,Tariq Ali,6738,03475091334,"House 128, Block D, Saddar",Saddar,Residential-Protected,5,KE427958,2021-09-27,Active
+228,04427716380,Sidra Chaudhry,6942,03295996854,"House 876, Block M, Korangi No 5",Korangi No 5,Residential-Protected,3,KE601816,2009-03-21,Active
+229,04437924106,Baig Garments,7106,03323224134,"House 549, Block K, PECHS Block 6",PECHS Block 6,Commercial,10,KE542342,2017-11-13,Active
+230,04614497156,Tariq Ansari,1811,03472006281,"House 355, Block F, Korangi No 5",Korangi No 5,Residential,3,KE242092,2023-03-30,Suspended
+231,04795228345,Sadia Jamil,5911,03312484179,"House 785, Block A, Malir Cantt",Malir Cantt,Residential-Protected,4,KE653489,2011-10-20,Active
+232,04451402398,Mehwish Khan,2377,03484374340,"House 566, Block F, Federal B Area",Federal B Area,Residential-Protected,1,KE373820,2019-06-24,Active
+233,04849432593,Kashif Hussain,5954,03223385293,"House 472, Block A, Nazimabad",Nazimabad,Residential,3,KE468374,2013-02-26,Active
+234,04145398459,Adnan Butt,7579,03298099428,"House 312, Block J, North Nazimabad",North Nazimabad,Residential,2,KE235750,2014-05-31,Active
+235,04931134804,Areeba Butt,3672,03270550798,"House 546, Block E, Lyari",Lyari,Residential,3,KE366951,2012-05-25,Active
+236,04268112279,Waqar Butt,2920,03052249299,"House 452, Block G, PECHS Block 6",PECHS Block 6,Residential-Protected,2,KE154546,2020-12-21,Active
+237,04429328416,Imran Khan,2766,03136763118,"House 453, Block G, Lyari",Lyari,Residential,2,KE208198,2022-08-06,Active
+238,04532485527,Imran Rizvi,6702,03320847433,"House 438, Block H, Clifton Block 8",Clifton Block 8,Residential,5,KE509902,2019-11-14,Active
+239,04673122684,Nadeem Abbasi,0106,03454235982,"House 678, Block M, Saddar",Saddar,Residential,2,KE859456,2013-11-27,Active
+240,04668944022,Abbasi Enterprises,1287,03250703095,"House 508, Block A, Lyari",Lyari,Commercial,5,KE470285,2022-03-30,Active
+241,04917478276,Hussain Electronics,1007,03323888743,"House 664, Block A, Korangi Industrial Area",Korangi Industrial Area,Commercial,7,KE190125,2025-03-03,Active
+242,04963219160,Areeba Jamil,6966,03483900226,"House 147, Block B, PECHS Block 6",PECHS Block 6,Residential,2,KE916891,2025-05-02,Active
+243,04242812738,Zain Ali,9166,03015163572,"House 68, Block J, Orangi Town",Orangi Town,Residential,3,KE852227,2009-07-04,Active
+244,04471056089,Nazia Hussain,9858,03317623302,"House 864, Block E, Nazimabad",Nazimabad,Residential-Protected,5,KE140348,2015-06-06,Active
+245,04963074265,Shahzad Jamil,0319,03190320214,"House 664, Block K, New Karachi",New Karachi,Residential,4,KE853424,2020-02-26,Active
+246,04356370502,Raza Motors,2766,03365462377,"House 681, Block M, SITE Area",SITE Area,Commercial,5,KE272523,2024-10-08,Active
+247,04707407012,Shahzad Qureshi,9036,03296290405,"House 582, Block C, Korangi No 5",Korangi No 5,Residential-Protected,3,KE682424,2020-05-01,Active
+248,04997381447,Mehwish Ansari,1267,03085583776,"House 762, Block G, Malir Cantt",Malir Cantt,Residential,5,KE310166,2024-05-28,Active
+249,04871757718,Ali Pharmacy,5413,03268963449,"House 281, Block D, Baldia Town",Baldia Town,Commercial,20,KE587479,2017-07-13,Active
+250,04291967331,Saira Memon,6987,03363759730,"House 306, Block F, Malir City",Malir City,Residential,3,KE211198,2012-03-12,Active
+251,04561225181,Nimra Abbasi,1301,03214420617,"House 423, Block F, Malir City",Malir City,Residential-Protected,5,KE236446,2018-08-24,Active
+252,04569925231,Qureshi Textiles,3905,03175605353,"House 371, Block B, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Commercial,7,KE422887,2021-03-30,Active
+253,04842928157,Shahzad Memon,6913,03296523873,"House 584, Block J, DHA Phase 6",DHA Phase 6,Residential-Protected,3,KE643297,2010-08-01,Active
+254,04175087669,Muhammad Abbasi,9767,03163778564,"House 466, Block H, PECHS Block 6",PECHS Block 6,Residential,5,KE474126,2018-05-28,Active
+255,04625289867,Jamil Electronics,9567,03415837996,"House 215, Block G, Landhi",Landhi,Commercial,15,KE597925,2017-08-09,Active
+256,04729780078,Shahzad Ali,1811,03388086195,"House 25, Block L, Garden East",Garden East,Residential,5,KE529974,2012-11-22,Active
+257,04962655114,Faisal Raza,8255,03082223417,"House 139, Block M, Clifton Block 8",Clifton Block 8,Residential-Protected,5,KE318595,2015-09-15,Disconnected
+258,04716925783,Nadeem Raza,1983,03277604823,"House 770, Block F, Korangi Industrial Area",Korangi Industrial Area,Residential,4,KE639186,2025-03-27,Active
+259,04234110978,Rabia Raza,4629,03134347491,"House 698, Block E, Baldia Town",Baldia Town,Residential,4,KE362131,2010-12-05,Active
+260,04883166807,Bushra Zaidi,2746,03341819264,"House 402, Block K, Lyari",Lyari,Residential,5,KE254237,2017-01-29,Active
+261,04969200838,Hussain Bakers,7888,03423887416,"House 681, Block D, DHA Phase 5",DHA Phase 5,Commercial,7,KE744638,2018-10-12,Active
+262,04575072591,Tariq Jamil,9467,03356850834,"House 455, Block A, Malir City",Malir City,Residential,5,KE903541,2023-02-26,Active
+263,04243132099,Siddiqui Textiles,6702,03481042681,"House 655, Block H, Clifton Block 8",Clifton Block 8,Commercial,15,KE911252,2024-11-13,Active
+264,04172869953,Usman Siddiqui,4532,03065142642,"House 815, Block G, Federal B Area",Federal B Area,Residential,1,KE865226,2022-02-18,Active
+265,04599792759,Memon Textiles,6438,03285173790,"House 28, Block A, Baldia Town",Baldia Town,Commercial,7,KE483454,2019-11-22,Active
+266,04113457216,Rehan Qureshi,9839,03328949736,"House 766, Block K, Clifton Block 8",Clifton Block 8,Residential,5,KE642609,2023-04-06,Active
+267,04765926534,Junaid Butt,3671,03036204686,"House 481, Block A, Garden East",Garden East,Residential-Protected,3,KE797798,2017-12-01,Active
+268,04772435405,Faisal Butt,9345,03465100729,"House 228, Block L, New Karachi",New Karachi,Residential,1,KE435253,2009-10-27,Suspended
+269,04547252445,Asad Abbasi,6529,03159331266,"House 85, Block H, Surjani Town",Surjani Town,Residential-Protected,3,KE313387,2015-06-30,Active
+270,04267134110,Salman Zaidi,2895,03043598946,"House 34, Block J, New Karachi",New Karachi,Residential-Protected,3,KE605332,2012-12-31,Active
+271,04105473562,Shah Traders,1520,03285397116,"House 444, Block A, Federal B Area",Federal B Area,Commercial,7,KE976838,2022-11-18,Active
+272,04568412771,Asad Qureshi,4857,03011073054,"House 578, Block M, Korangi Industrial Area",Korangi Industrial Area,Residential,2,KE859739,2014-09-04,Active
+273,04933342434,Sadia Raza,8524,03148020176,"House 248, Block L, New Karachi",New Karachi,Residential,4,KE404373,2010-04-03,Active
+274,04323662163,Nazia Sheikh,5849,03269480860,"House 94, Block B, DHA Phase 6",DHA Phase 6,Residential,2,KE796877,2020-03-13,Active
+275,04948978833,Adnan Zaidi,8093,03136993459,"House 374, Block E, Malir City",Malir City,Residential,3,KE777483,2011-11-27,Suspended
+276,04328210378,Iqra Qureshi,3629,03349832970,"House 629, Block L, North Nazimabad",North Nazimabad,Residential-Protected,3,KE928951,2013-07-21,Active
+277,04853821717,Areeba Raza,7360,03078825344,"House 162, Block M, DHA Phase 5",DHA Phase 5,Residential,2,KE185262,2025-03-25,Disconnected
+278,04835525782,Adnan Raza,2360,03285834376,"House 502, Block F, Shah Faisal Colony",Shah Faisal Colony,Residential,1,KE693684,2020-01-12,Active
+279,04954294367,Imran Ansari,0863,03154227938,"House 476, Block J, Nazimabad",Nazimabad,Residential,5,KE284093,2009-12-29,Active
+280,04343347765,Rabia Ansari,4750,03352243905,"House 76, Block C, Korangi Industrial Area",Korangi Industrial Area,Residential-Protected,3,KE180641,2012-04-03,Active
+281,04341001532,Kashif Shah,3339,03370817861,"House 292, Block L, Baldia Town",Baldia Town,Residential,2,KE578765,2012-04-08,Active
+282,04837676952,Junaid Farooqui,6334,03399567708,"House 618, Block A, Korangi Industrial Area",Korangi Industrial Area,Residential-Protected,3,KE802866,2023-07-15,Active
+283,04915191136,Salman Shah,5863,03014088655,"House 343, Block L, Shah Faisal Colony",Shah Faisal Colony,Residential,2,KE795860,2013-02-20,Active
+284,04915359457,Waqar Shah,7017,03227306069,"House 842, Block C, North Nazimabad",North Nazimabad,Residential-Protected,3,KE760198,2014-03-09,Disconnected
+285,04905104560,Bushra Jamil,6890,03277600457,"House 747, Block L, Nazimabad",Nazimabad,Residential-Protected,3,KE951832,2018-11-23,Active
+286,04973769630,Butt Motors,0887,03336425656,"House 269, Block M, Orangi Town",Orangi Town,Commercial,10,KE844129,2011-05-11,Active
+287,04491399652,Kashif Siddiqui,8795,03197621567,"House 625, Block K, Gulistan-e-Johar",Gulistan-e-Johar,Residential,3,KE720165,2021-02-21,Active
+288,04973859523,Muhammad Jamil,9962,03117065700,"House 477, Block F, North Nazimabad",North Nazimabad,Residential-Protected,2,KE387461,2012-04-17,Active
+289,04465855101,Shah Mart,7460,03434572322,"House 332, Block J, Garden East",Garden East,Commercial,7,KE973781,2023-01-08,Active
+290,04112421189,Salman Ahmed,8492,03178008524,"House 371, Block C, DHA Phase 5",DHA Phase 5,Residential,2,KE738212,2008-10-18,Active
+291,04627710289,Hamza Zaidi,9923,03279185023,"House 566, Block M, Gulistan-e-Johar",Gulistan-e-Johar,Residential-Protected,2,KE411602,2019-10-22,Active
+292,04806085233,Zara Hussain,2238,03453560178,"House 583, Block D, Baldia Town",Baldia Town,Residential,2,KE124601,2023-12-20,Active
+293,04468553603,Ahmed Store,6972,03275767399,"House 713, Block M, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Commercial,25,KE705241,2022-06-30,Active
+294,04123557101,Rehan Ahmed,8322,03115930210,"House 8, Block M, DHA Phase 5",DHA Phase 5,Residential-Protected,2,KE872952,2018-02-22,Active
+295,04122614249,Bilal Butt,9444,03014683951,"House 713, Block G, Clifton Block 8",Clifton Block 8,Residential,3,KE117730,2016-02-27,Active
+296,04876568054,Muhammad Zaidi,7601,03478003522,"House 388, Block E, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential,2,KE557817,2010-11-02,Active
+297,04984707665,Danish Siddiqui,2217,03247571537,"House 156, Block B, Orangi Town",Orangi Town,Residential-Protected,4,KE619554,2018-07-25,Active
+298,04851840470,Hamza Ali,8721,03095109214,"House 684, Block M, Federal B Area",Federal B Area,Residential,3,KE397246,2014-11-05,Active
+299,04656621739,Muhammad Raza,8098,03019927906,"House 363, Block B, Landhi",Landhi,Residential,4,KE167998,2019-01-05,Active
+300,04767602520,Asad Rizvi,7653,03260992656,"House 894, Block C, Saddar",Saddar,Residential,2,KE367640,2012-03-20,Active
+301,04449970540,Kashif Ahmed,6039,03015290765,"House 14, Block G, Lyari",Lyari,Residential,4,KE884757,2019-11-14,Active
+302,04667583826,Asad Khan,9013,03492449723,"House 439, Block M, Korangi Industrial Area",Korangi Industrial Area,Residential,5,KE834945,2015-08-30,Active
+303,04241684808,Malik Pharmacy,1640,03032356130,"House 481, Block B, Baldia Town",Baldia Town,Commercial,5,KE545385,2019-09-08,Active
+304,04602594810,Tariq Jamil,6284,03115077792,"House 110, Block D, Garden East",Garden East,Residential,1,KE265993,2017-10-02,Active
+305,04899764285,Anum Raza,0739,03417738221,"House 452, Block K, Korangi No 5",Korangi No 5,Residential,3,KE738066,2021-11-04,Active
+306,04984549997,Waqar Ali,6421,03381258507,"House 558, Block F, North Nazimabad",North Nazimabad,Residential,2,KE732389,2014-01-16,Active
+307,04132549951,Imran Ansari,6109,03063578218,"House 401, Block G, Korangi Industrial Area",Korangi Industrial Area,Residential-Protected,5,KE810705,2025-01-29,Active
+308,04557777735,Rehan Ahmed,8133,03312332148,"House 773, Block G, Surjani Town",Surjani Town,Residential,5,KE249806,2016-07-26,Active
+309,04204701209,Junaid Ali,5069,03470084708,"House 509, Block A, Malir City",Malir City,Residential-Protected,3,KE771441,2022-01-10,Active
+310,04234511170,Rehan Rizvi,2571,03327220459,"House 598, Block E, Malir Cantt",Malir Cantt,Residential,1,KE217609,2024-10-28,Active
+311,04451480768,Asad Abbasi,3023,03310279974,"House 666, Block F, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential-Protected,2,KE845646,2022-09-30,Active
+312,04719683621,Komal Siddiqui,8822,03412820202,"House 639, Block J, New Karachi",New Karachi,Residential,1,KE197709,2023-11-27,Active
+313,04724886411,Asad Khan,0966,03323795118,"House 827, Block C, Garden East",Garden East,Residential-Protected,5,KE788327,2014-04-05,Active
+314,04183498506,Junaid Jamil,4064,03451408716,"House 534, Block C, SITE Area",SITE Area,Residential,1,KE534159,2010-02-02,Active
+315,04918383333,Danish Baig,3204,03046266895,"House 897, Block A, Surjani Town",Surjani Town,Residential,2,KE751794,2015-02-01,Active
+316,04306427956,Kashif Qureshi,5023,03327915212,"House 557, Block K, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential-Protected,4,KE426374,2013-05-24,Active
+317,04342902353,Rabia Hussain,2516,03160794215,"House 138, Block B, Korangi Industrial Area",Korangi Industrial Area,Residential,3,KE200498,2013-11-06,Active
+318,04884123452,Rehan Qureshi,7275,03440489064,"House 696, Block J, North Nazimabad",North Nazimabad,Residential-Protected,3,KE157470,2011-04-01,Active
+319,04215724339,Rehan Hussain,3400,03024286435,"House 118, Block L, Garden East",Garden East,Residential,3,KE331449,2024-05-25,Active
+320,04196610869,Adnan Ali,7573,03435741136,"House 632, Block M, Clifton Block 2",Clifton Block 2,Residential,3,KE201180,2009-04-20,Disconnected
+321,04775055638,Zain Memon,1124,03273428767,"House 217, Block D, Orangi Town",Orangi Town,Residential,3,KE852996,2010-03-27,Active
+322,04794385525,Shahzad Ahmed,3544,03112279020,"House 325, Block G, Nazimabad",Nazimabad,Residential,3,KE451246,2024-07-18,Active
+323,04708240016,Ansari Electronics,7973,03261093412,"House 302, Block D, North Nazimabad",North Nazimabad,Commercial,10,KE990270,2011-01-06,Active
+324,04406015070,Faisal Chaudhry,3709,03358709307,"House 480, Block M, Clifton Block 8",Clifton Block 8,Residential,2,KE188202,2017-01-15,Active
+325,04719800764,Bushra Zaidi,0628,03340830063,"House 720, Block J, DHA Phase 5",DHA Phase 5,Residential,3,KE261785,2017-07-29,Active
+326,04163240309,Adnan Zaidi,5165,03014869597,"House 522, Block D, Landhi",Landhi,Residential,3,KE483175,2024-11-14,Active
+327,04518857533,Jamil Textiles,9506,03225794886,"House 86, Block K, PECHS Block 6",PECHS Block 6,Commercial,15,KE286122,2011-03-31,Active
+328,04204949634,Nadeem Hussain,8847,03286373539,"House 748, Block H, Nazimabad",Nazimabad,Residential,2,KE156053,2018-12-31,Active
+329,04659316154,Usman Ansari,5268,03362224582,"House 876, Block D, New Karachi",New Karachi,Residential,5,KE697197,2019-03-17,Active
+330,04472820641,Rehan Rizvi,2014,03170449822,"House 316, Block D, DHA Phase 5",DHA Phase 5,Residential,1,KE121353,2012-11-30,Active
+331,04541881153,Imran Sheikh,5070,03181890321,"House 594, Block A, PECHS Block 6",PECHS Block 6,Residential-Protected,4,KE120636,2016-06-25,Active
+332,04623499721,Asad Abbasi,2450,03132520326,"House 671, Block K, PECHS Block 6",PECHS Block 6,Residential-Protected,4,KE668916,2011-09-28,Active
+333,04981067279,Junaid Rizvi,5449,03014858539,"House 619, Block C, Shah Faisal Colony",Shah Faisal Colony,Residential,4,KE480840,2015-03-16,Active
+334,04336250582,Hamza Siddiqui,0764,03014153527,"House 773, Block K, Shah Faisal Colony",Shah Faisal Colony,Residential,1,KE303635,2024-08-19,Active
+335,04863360337,Saira Zaidi,0922,03471420122,"House 251, Block G, New Karachi",New Karachi,Residential-Protected,4,KE849218,2013-12-05,Active
+336,04213256175,Sheikh Motors,6448,03299074507,"House 857, Block L, Malir Cantt",Malir Cantt,Commercial,15,KE603917,2025-06-20,Active
+337,04482186281,Junaid Jamil,0113,03140555963,"House 660, Block G, Korangi Industrial Area",Korangi Industrial Area,Residential,2,KE331292,2020-10-25,Active
+338,04797804778,Usman Zaidi,2008,03229294766,"House 612, Block M, DHA Phase 5",DHA Phase 5,Residential,2,KE408398,2020-03-02,Active
+339,04474584024,Maria Abbasi,8047,03419240887,"House 372, Block A, Clifton Block 8",Clifton Block 8,Residential-Protected,3,KE355768,2023-04-30,Active
+340,04724138921,Zaidi Electronics,4582,03030251696,"House 580, Block F, Clifton Block 2",Clifton Block 2,Commercial,7,KE455741,2020-01-02,Active
+341,04237148219,Chaudhry Traders,2651,03040786903,"House 138, Block D, Gulistan-e-Johar",Gulistan-e-Johar,Commercial,7,KE238738,2014-11-24,Active
+342,04729598000,Butt Mart,7148,03157869422,"House 405, Block J, Clifton Block 2",Clifton Block 2,Commercial,10,KE371914,2015-01-25,Active
+343,04984882630,Bilal Jamil,9235,03240479947,"House 264, Block C, DHA Phase 5",DHA Phase 5,Residential-Protected,4,KE722904,2019-04-16,Active
+344,04502766577,Owais Baig,2453,03283111962,"House 381, Block L, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential,3,KE276938,2025-05-11,Active
+345,04397997894,Zain Shah,2750,03342303076,"House 119, Block J, Shah Faisal Colony",Shah Faisal Colony,Residential,2,KE963880,2019-06-06,Active
+346,04495628090,Tariq Ansari,2039,03027795196,"House 773, Block F, SITE Area",SITE Area,Residential,1,KE497787,2020-09-11,Active
+347,04337949882,Faisal Zaidi,3338,03140379048,"House 709, Block C, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential,4,KE448795,2023-02-20,Active
+348,04589283909,Shahzad Memon,4699,03233855106,"House 742, Block F, Malir Cantt",Malir Cantt,Residential,3,KE124726,2011-08-29,Active
+349,04971790443,Raza Pharmacy,6169,03117596359,"House 446, Block E, Korangi Industrial Area",Korangi Industrial Area,Commercial,10,KE630890,2014-03-08,Active
+350,04401882832,Ahmed Hussain,8878,03322006851,"House 296, Block K, Malir Cantt",Malir Cantt,Residential-Protected,5,KE592006,2017-07-18,Active
+351,04913555319,Baig Pharmacy,6760,03383448926,"House 241, Block D, Lyari",Lyari,Commercial,20,KE932002,2023-05-07,Active
+352,04391924533,Adnan Ansari,4574,03221732739,"House 660, Block J, DHA Phase 6",DHA Phase 6,Residential,2,KE432606,2012-10-12,Active
+353,04372224484,Rizvi Electronics,9817,03167653405,"House 137, Block A, Baldia Town",Baldia Town,Commercial,10,KE833502,2008-10-27,Active
+354,04207232871,Zara Raza,4503,03080866167,"House 397, Block L, SITE Area",SITE Area,Residential,4,KE772057,2010-11-10,Active
+355,04228680554,Imran Butt,8283,03365899665,"House 60, Block D, DHA Phase 5",DHA Phase 5,Residential,2,KE875476,2014-12-07,Active
+356,04901956427,Ahmed Jamil,8946,03080415951,"House 230, Block A, Surjani Town",Surjani Town,Residential-Protected,2,KE860142,2017-09-18,Active
+357,04957934322,Owais Baig,0858,03086789497,"House 617, Block B, DHA Phase 6",DHA Phase 6,Residential,2,KE904161,2015-09-28,Active
+358,04128658998,Usman Farooqui,8884,03412047241,"House 683, Block B, Shah Faisal Colony",Shah Faisal Colony,Residential,2,KE676763,2023-01-03,Active
+359,04982920139,Malik Mart,6265,03341391911,"House 207, Block B, PECHS Block 6",PECHS Block 6,Commercial,10,KE285539,2017-10-04,Active
+360,04298956063,Faisal Ahmed,9147,03095860019,"House 850, Block K, Gulistan-e-Johar",Gulistan-e-Johar,Residential-Protected,5,KE603540,2019-10-03,Active
+361,04407747295,Waqar Khan,5548,03169673134,"House 595, Block B, Malir Cantt",Malir Cantt,Residential,2,KE204816,2022-11-23,Active
+362,04944880094,Iqra Butt,5959,03168866050,"House 452, Block G, North Nazimabad",North Nazimabad,Residential-Protected,2,KE403972,2010-01-11,Active
+363,04503856921,Siddiqui Textiles,3780,03225458527,"House 773, Block A, SITE Area",SITE Area,Commercial,10,KE578660,2009-07-18,Active
+364,04913853836,Maria Zaidi,8264,03367766701,"House 826, Block H, PECHS Block 6",PECHS Block 6,Residential-Protected,1,KE836677,2021-12-08,Active
+365,04271026203,Zaidi Mart,8812,03118703863,"House 612, Block G, Nazimabad",Nazimabad,Commercial,7,KE973536,2019-11-11,Active
+366,04545897627,Faisal Memon,6295,03226244251,"House 137, Block F, SITE Area",SITE Area,Residential,1,KE128471,2009-12-06,Active
+367,04911538492,Bilal Ahmed,1676,03238041737,"House 381, Block G, Gulistan-e-Johar",Gulistan-e-Johar,Residential,4,KE565954,2023-11-05,Active
+368,04416987903,Tariq Memon,2186,03137735767,"House 354, Block B, Korangi No 5",Korangi No 5,Residential,5,KE338462,2019-07-04,Active
+369,04495550866,Iqra Ahmed,7586,03333859502,"House 802, Block K, DHA Phase 6",DHA Phase 6,Residential-Protected,3,KE431713,2019-07-05,Active
+370,04941776511,Salman Abbasi,7353,03426768314,"House 92, Block H, Clifton Block 8",Clifton Block 8,Residential,2,KE416676,2011-08-11,Active
+371,04605627852,Baig Bakers,2876,03252522177,"House 523, Block J, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Commercial,25,KE966175,2013-02-27,Active
+372,04932891649,Sidra Ahmed,8575,03477009236,"House 412, Block J, Shah Faisal Colony",Shah Faisal Colony,Residential,3,KE520851,2010-06-20,Active
+373,04686219975,Rehan Abbasi,9837,03466667109,"House 620, Block G, Korangi Industrial Area",Korangi Industrial Area,Residential,2,KE711672,2016-01-06,Active
+374,04687482649,Zara Qureshi,9657,03397728251,"House 616, Block G, PECHS Block 6",PECHS Block 6,Residential,2,KE591434,2015-04-19,Active
+375,04361314844,Hina Raza,3088,03050683670,"House 834, Block H, Malir City",Malir City,Residential-Protected,3,KE507416,2020-11-28,Active
+376,04795244950,Usman Ahmed,5862,03319124367,"House 842, Block M, Korangi Industrial Area",Korangi Industrial Area,Residential,2,KE865579,2020-07-30,Active
+377,04619547738,Faisal Ali,4936,03449490486,"House 119, Block C, Baldia Town",Baldia Town,Residential,2,KE328777,2019-10-08,Active
+378,04659477915,Malik Electronics,0388,03310494234,"House 877, Block J, Gulistan-e-Johar",Gulistan-e-Johar,Commercial,25,KE691200,2019-01-04,Active
+379,04826616825,Sana Siddiqui,9389,03052713446,"House 800, Block H, Landhi",Landhi,Residential-Protected,3,KE513068,2023-05-24,Active
+380,04568552619,Faisal Siddiqui,2338,03142887274,"House 746, Block L, Gulistan-e-Johar",Gulistan-e-Johar,Residential,5,KE583098,2013-07-01,Active
+381,04142808804,Adnan Abbasi,8155,03437895206,"House 322, Block D, Gulistan-e-Johar",Gulistan-e-Johar,Residential-Protected,3,KE858843,2016-10-07,Active
+382,04176826772,Shah Store,0454,03016164595,"House 696, Block A, Garden East",Garden East,Commercial,25,KE559549,2008-10-28,Active
+383,04121391700,Iqra Rizvi,9427,03321552561,"House 268, Block C, Shah Faisal Colony",Shah Faisal Colony,Residential,3,KE790485,2020-01-18,Active
+384,04483019313,Danish Raza,6465,03262944670,"House 763, Block F, Nazimabad",Nazimabad,Residential,2,KE213494,2018-11-11,Active
+385,04107103682,Owais Butt,3804,03411380756,"House 680, Block H, Orangi Town",Orangi Town,Residential,2,KE390315,2013-10-23,Active
+386,04447754524,Shahzad Rizvi,6799,03025781198,"House 339, Block G, Korangi Industrial Area",Korangi Industrial Area,Residential,3,KE284681,2022-07-12,Suspended
+387,04415881774,Adnan Siddiqui,1868,03113387036,"House 381, Block E, Korangi Industrial Area",Korangi Industrial Area,Residential,3,KE377207,2021-05-29,Active
+388,04635495340,Tariq Sheikh,3141,03030238527,"House 704, Block A, Malir City",Malir City,Residential,3,KE266580,2024-12-23,Active
+389,04318039796,Owais Qureshi,2407,03194032092,"House 6, Block G, Korangi No 5",Korangi No 5,Residential,3,KE545833,2010-06-01,Active
+390,04923358705,Maria Chaudhry,4791,03377696397,"House 254, Block E, Shah Faisal Colony",Shah Faisal Colony,Residential,3,KE935007,2022-02-11,Active
+391,04563100164,Farah Rizvi,6435,03142069623,"House 334, Block F, Malir Cantt",Malir Cantt,Residential,3,KE690259,2016-10-03,Suspended
+392,04514387765,Zaidi Store,4987,03315122464,"House 150, Block C, Surjani Town",Surjani Town,Commercial,5,KE279037,2024-10-27,Active
+393,04226293214,Muhammad Malik,8883,03084841491,"House 192, Block A, SITE Area",SITE Area,Residential,2,KE763759,2019-09-23,Active
+394,04377347079,Asad Chaudhry,4726,03044161175,"House 465, Block F, Gulistan-e-Johar",Gulistan-e-Johar,Residential,1,KE553788,2023-04-18,Active
+395,04387244417,Abbasi Textiles,7869,03086170261,"House 22, Block M, Korangi Industrial Area",Korangi Industrial Area,Commercial,20,KE129405,2009-01-31,Active
+396,04412579353,Waqar Shah,3381,03493398567,"House 542, Block M, Baldia Town",Baldia Town,Residential,2,KE195720,2018-08-28,Active
+397,04846306574,Farah Butt,9752,03249885590,"House 559, Block E, Garden East",Garden East,Residential,3,KE718399,2017-07-12,Active
+398,04954865785,Memon Pharmacy,3664,03357654657,"House 356, Block D, PECHS Block 6",PECHS Block 6,Commercial,15,KE688064,2009-03-07,Active
+399,04579258310,Hamza Qureshi,6709,03313313373,"House 456, Block B, Malir City",Malir City,Residential,2,KE882283,2013-04-02,Active
+400,04214677316,Saira Butt,8919,03480114205,"House 347, Block M, Gulistan-e-Johar",Gulistan-e-Johar,Residential,1,KE463054,2019-08-23,Active
+401,04571136351,Danish Jamil,3062,03479944545,"House 247, Block J, Shah Faisal Colony",Shah Faisal Colony,Residential,5,KE193630,2016-06-06,Active
+402,04995045706,Farah Memon,9623,03268242518,"House 719, Block B, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential-Protected,5,KE885277,2023-08-21,Active
+403,04901779646,Nadeem Khan,7430,03114662863,"House 337, Block C, Saddar",Saddar,Residential-Protected,3,KE994749,2023-07-30,Active
+404,04612496732,Iqra Ahmed,8150,03260405600,"House 603, Block C, Surjani Town",Surjani Town,Residential-Protected,5,KE297051,2019-06-18,Active
+405,04739719830,Nadeem Sheikh,2061,03252464309,"House 829, Block D, DHA Phase 5",DHA Phase 5,Residential,3,KE650547,2013-01-31,Suspended
+406,04659140105,Sidra Rizvi,8972,03474507861,"House 772, Block L, Gulistan-e-Johar",Gulistan-e-Johar,Residential-Protected,3,KE189880,2018-12-21,Active
+407,04188857562,Nadeem Farooqui,5671,03179151523,"House 852, Block C, Korangi No 5",Korangi No 5,Residential,1,KE463068,2012-08-21,Active
+408,04473136634,Adnan Ahmed,8660,03381148834,"House 47, Block E, Garden East",Garden East,Residential,5,KE990729,2019-10-06,Active
+409,04242739641,Chaudhry Garments,9986,03191282223,"House 12, Block D, North Nazimabad",North Nazimabad,Commercial,5,KE357323,2014-04-23,Active
+410,04211666453,Maria Baig,1851,03171640517,"House 261, Block A, Baldia Town",Baldia Town,Residential,3,KE753609,2011-09-13,Active
+411,04331932950,Memon Pharmacy,3914,03245886216,"House 414, Block D, Surjani Town",Surjani Town,Commercial,10,KE202752,2023-06-17,Active
+412,04987779409,Waqar Butt,1509,03497492129,"House 214, Block L, Shah Faisal Colony",Shah Faisal Colony,Residential,3,KE629658,2024-07-06,Active
+413,04434147950,Owais Zaidi,5665,03462088251,"House 420, Block G, Malir City",Malir City,Residential,2,KE323986,2018-07-28,Active
+414,04196599604,Abbasi Traders,7894,03291017190,"House 818, Block M, Lyari",Lyari,Commercial,7,KE525607,2017-10-07,Active
+415,04651836511,Zaidi Bakers,7767,03122104310,"House 575, Block B, Garden East",Garden East,Commercial,7,KE967827,2017-04-18,Active
+416,04466435538,Shah Store,8373,03353300212,"House 494, Block D, Orangi Town",Orangi Town,Commercial,25,KE563806,2011-10-15,Active
+417,04247375099,Waqar Ali,7285,03420840106,"House 515, Block M, Garden East",Garden East,Residential,5,KE992972,2011-10-15,Active
+418,04857538554,Bilal Rizvi,1085,03192196245,"House 318, Block D, Korangi No 5",Korangi No 5,Residential,1,KE594708,2023-10-22,Active
+419,04284593118,Ahmed Malik,7977,03356633723,"House 471, Block C, Baldia Town",Baldia Town,Residential,1,KE166111,2016-03-07,Active
+420,04957228920,Kashif Chaudhry,7295,03426366310,"House 520, Block K, Gulistan-e-Johar",Gulistan-e-Johar,Residential-Protected,1,KE378040,2022-08-29,Active
+421,04596385815,Muhammad Jamil,0557,03245494291,"House 213, Block H, Gulistan-e-Johar",Gulistan-e-Johar,Residential-Protected,3,KE439474,2025-04-15,Active
+422,04291357876,Amna Sheikh,1512,03136242019,"House 508, Block C, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential-Protected,2,KE968314,2016-01-18,Active
+423,04453056815,Owais Butt,7628,03411019319,"House 483, Block M, DHA Phase 6",DHA Phase 6,Residential,2,KE227698,2013-04-27,Active
+424,04148424777,Adnan Siddiqui,9320,03464350590,"House 753, Block F, Malir Cantt",Malir Cantt,Residential,4,KE969515,2025-02-19,Active
+425,04437735562,Bilal Raza,4650,03155008162,"House 679, Block C, Korangi No 5",Korangi No 5,Residential-Protected,3,KE770090,2016-11-25,Active
+426,04707607923,Muhammad Sheikh,9332,03370053751,"House 592, Block G, Gulistan-e-Johar",Gulistan-e-Johar,Residential,4,KE910880,2013-07-19,Active
+427,04737198738,Bilal Ahmed,4498,03088882602,"House 646, Block K, Lyari",Lyari,Residential,5,KE298365,2010-02-12,Active
+428,04524762578,Owais Chaudhry,5560,03462400391,"House 299, Block K, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential,2,KE902273,2014-08-16,Active
+429,04142201040,Bilal Khan,0433,03163168628,"House 461, Block M, Saddar",Saddar,Residential,5,KE502928,2013-06-09,Suspended
+430,04695447601,Asad Rizvi,5323,03444767263,"House 424, Block H, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential,4,KE677427,2015-05-26,Active
+431,04214163017,Ansari Store,9119,03172726419,"House 613, Block E, Orangi Town",Orangi Town,Commercial,10,KE434188,2019-09-04,Active
+432,04422447730,Bilal Hussain,4381,03074321200,"House 614, Block F, Clifton Block 8",Clifton Block 8,Residential,2,KE515588,2017-11-28,Active
+433,04417380630,Bilal Zaidi,1310,03124542923,"House 313, Block B, Korangi No 5",Korangi No 5,Residential-Protected,5,KE566484,2015-03-04,Active
+434,04144153584,Junaid Siddiqui,0591,03462862432,"House 655, Block G, New Karachi",New Karachi,Residential-Protected,1,KE347530,2018-08-15,Active
+435,04177761403,Owais Raza,2995,03228097780,"House 873, Block L, Garden East",Garden East,Residential,3,KE670986,2009-07-21,Active
+436,04891451677,Zain Hussain,0312,03145338771,"House 216, Block K, Orangi Town",Orangi Town,Residential,3,KE797007,2010-07-18,Active
+437,04972475085,Tariq Raza,8742,03476942044,"House 767, Block D, Korangi Industrial Area",Korangi Industrial Area,Residential-Protected,1,KE778056,2018-03-02,Active
+438,04842709216,Hussain Pharmacy,3901,03038486890,"House 726, Block E, DHA Phase 5",DHA Phase 5,Commercial,20,KE188661,2020-10-01,Active
+439,04964964375,Zara Ansari,6428,03356454133,"House 296, Block J, DHA Phase 6",DHA Phase 6,Residential,1,KE338004,2009-02-08,Active
+440,04329136273,Zain Shah,4042,03123527639,"House 24, Block K, Orangi Town",Orangi Town,Residential,5,KE905318,2013-03-27,Active
+441,04915474325,Owais Zaidi,6768,03358865033,"House 451, Block M, Gulistan-e-Johar",Gulistan-e-Johar,Residential-Protected,2,KE327493,2020-01-24,Active
+442,04271552645,Salman Hussain,2335,03083490467,"House 544, Block J, Surjani Town",Surjani Town,Residential-Protected,2,KE519550,2023-07-14,Active
+443,04201707699,Waqar Ahmed,3239,03029643619,"House 634, Block A, Gulistan-e-Johar",Gulistan-e-Johar,Residential,2,KE148870,2019-09-10,Active
+444,04619410487,Shahzad Chaudhry,2512,03116180689,"House 22, Block B, DHA Phase 5",DHA Phase 5,Residential,4,KE114225,2015-01-15,Active
+445,04659720455,Waqar Butt,7935,03122406993,"House 4, Block H, New Karachi",New Karachi,Residential,2,KE382693,2024-09-03,Active
+446,04394357867,Usman Hussain,9696,03418571577,"House 778, Block D, Clifton Block 2",Clifton Block 2,Residential,3,KE669680,2009-01-27,Active
+447,04638979676,Saira Rizvi,6136,03277275567,"House 300, Block C, Orangi Town",Orangi Town,Residential,5,KE828421,2011-03-08,Active
+448,04761936143,Sheikh Mart,3837,03329250846,"House 47, Block L, Baldia Town",Baldia Town,Commercial,10,KE860283,2022-11-01,Active
+449,04135814515,Shahzad Malik,2821,03463761633,"House 204, Block M, Landhi",Landhi,Residential,4,KE311235,2019-02-05,Active
+450,04738117454,Zain Butt,6837,03334826577,"House 111, Block M, Surjani Town",Surjani Town,Residential,1,KE811412,2013-01-09,Active
+451,04393821304,Shahzad Chaudhry,8377,03122814451,"House 757, Block G, Malir Cantt",Malir Cantt,Residential-Protected,5,KE186714,2020-05-04,Active
+452,04174750911,Salman Qureshi,0408,03023767153,"House 144, Block K, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential-Protected,5,KE862182,2019-02-20,Active
+453,04867799874,Kashif Qureshi,7870,03310409140,"House 812, Block D, New Karachi",New Karachi,Residential-Protected,1,KE402659,2024-08-30,Active
+454,04845015741,Imran Sheikh,5990,03085144288,"House 292, Block E, Nazimabad",Nazimabad,Residential,3,KE671895,2019-08-19,Active
+455,04302499034,Salman Ahmed,4411,03464104381,"House 183, Block G, PECHS Block 6",PECHS Block 6,Residential-Protected,5,KE386939,2023-10-01,Active
+456,04762472910,Kashif Siddiqui,1192,03117462896,"House 72, Block K, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential,3,KE823788,2017-07-24,Active
+457,04683320542,Nadeem Hussain,6309,03037705794,"House 142, Block K, Baldia Town",Baldia Town,Residential,3,KE497744,2012-07-15,Active
+458,04707969962,Adnan Shah,8422,03289360049,"House 180, Block K, Baldia Town",Baldia Town,Residential,2,KE339770,2014-10-24,Active
+459,04535213621,Butt Garments,5561,03448802740,"House 192, Block E, Baldia Town",Baldia Town,Commercial,20,KE576502,2021-08-19,Active
+460,04957037178,Usman Qureshi,3243,03117758520,"House 352, Block L, Baldia Town",Baldia Town,Residential,3,KE137058,2022-07-30,Active
+461,04113589818,Zaidi Pharmacy,0114,03048558738,"House 300, Block J, Malir City",Malir City,Commercial,5,KE763939,2023-07-17,Active
+462,04635529846,Nimra Ansari,5737,03372555760,"House 633, Block G, Surjani Town",Surjani Town,Residential,4,KE868976,2022-07-11,Active
+463,04601793471,Fatima Abbasi,4105,03273398407,"House 713, Block G, Orangi Town",Orangi Town,Residential-Protected,3,KE417149,2013-02-04,Active
+464,04661730596,Malik Store,7529,03249321569,"House 318, Block M, Shah Faisal Colony",Shah Faisal Colony,Commercial,20,KE170842,2016-05-19,Active
+465,04496983623,Nadeem Baig,0277,03121168560,"House 792, Block H, Clifton Block 8",Clifton Block 8,Residential,3,KE388595,2010-01-11,Active
+466,04963124450,Saira Ali,2502,03469071221,"House 440, Block G, Korangi No 5",Korangi No 5,Residential-Protected,5,KE228982,2009-09-27,Active
+467,04844948137,Ahmed Ansari,1310,03129397610,"House 656, Block K, Surjani Town",Surjani Town,Residential-Protected,3,KE349924,2014-08-13,Active
+468,04216356944,Imran Hussain,1193,03294640024,"House 69, Block D, Clifton Block 8",Clifton Block 8,Residential,2,KE542505,2017-10-04,Active
+469,04303964106,Owais Jamil,3514,03281286880,"House 20, Block K, SITE Area",SITE Area,Residential-Protected,4,KE221709,2014-08-31,Active
+470,04556528942,Tariq Ahmed,7429,03397633437,"House 320, Block D, Lyari",Lyari,Residential-Protected,3,KE641990,2022-09-03,Active
+471,04567481650,Ahmed Bakers,0113,03420214370,"House 452, Block E, PECHS Block 6",PECHS Block 6,Commercial,10,KE100980,2009-04-23,Disconnected
+472,04106752000,Faisal Ahmed,9756,03242111685,"House 602, Block F, Malir Cantt",Malir Cantt,Residential,3,KE635465,2010-01-18,Active
+473,04287267303,Baig Textiles,9694,03469531096,"House 834, Block M, Shah Faisal Colony",Shah Faisal Colony,Commercial,20,KE463608,2012-03-07,Active
+474,04245597579,Hamza Farooqui,1262,03157721264,"House 431, Block H, Malir Cantt",Malir Cantt,Residential,5,KE656998,2019-10-04,Active
+475,04301417726,Fatima Malik,5936,03145320366,"House 410, Block C, Malir Cantt",Malir Cantt,Residential,3,KE831025,2019-05-18,Active
+476,04736454396,Bilal Rizvi,0285,03268920323,"House 460, Block M, Malir City",Malir City,Residential-Protected,3,KE942826,2015-09-10,Active
+477,04948425738,Owais Memon,9961,03064570785,"House 292, Block L, Shah Faisal Colony",Shah Faisal Colony,Residential,3,KE615915,2021-02-08,Active
+478,04821780534,Ahmed Jamil,8463,03425408056,"House 287, Block B, Lyari",Lyari,Residential,5,KE921872,2009-01-03,Active
+479,04563629215,Faisal Ali,0510,03137977008,"House 771, Block D, Shah Faisal Colony",Shah Faisal Colony,Residential-Protected,3,KE903556,2013-03-22,Active
+480,04321846261,Tariq Ahmed,4777,03097396751,"House 126, Block H, Clifton Block 2",Clifton Block 2,Residential,3,KE991906,2020-03-26,Active
+481,04486679438,Zain Abbasi,1893,03062635992,"House 347, Block J, Saddar",Saddar,Residential-Protected,1,KE136240,2021-08-27,Active
+482,04143510086,Sadia Baig,4608,03064417605,"House 737, Block G, Federal B Area",Federal B Area,Residential,1,KE791075,2016-12-16,Active
+483,04324089331,Zain Ansari,6558,03235715044,"House 186, Block G, Malir Cantt",Malir Cantt,Residential,1,KE515791,2011-07-22,Active
+484,04562989870,Ahmed Mart,3684,03491982417,"House 273, Block H, New Karachi",New Karachi,Commercial,25,KE120497,2017-06-27,Active
+485,04969900669,Rehan Butt,9132,03346964013,"House 5, Block C, Lyari",Lyari,Residential-Protected,1,KE705829,2021-08-12,Active
+486,04214850183,Qureshi Pharmacy,2074,03448981998,"House 499, Block K, Clifton Block 8",Clifton Block 8,Commercial,7,KE618875,2017-08-18,Active
+487,04547981619,Faisal Siddiqui,6886,03115866963,"House 609, Block M, Clifton Block 8",Clifton Block 8,Residential-Protected,3,KE567517,2020-10-15,Active
+488,04761361459,Baig Bakers,0203,03391382953,"House 185, Block M, Korangi No 5",Korangi No 5,Commercial,25,KE803903,2014-09-05,Active
+489,04762094768,Owais Abbasi,0356,03244272203,"House 591, Block H, New Karachi",New Karachi,Residential,2,KE416134,2011-10-08,Active
+490,04574754896,Bilal Butt,7507,03413846808,"House 537, Block M, North Nazimabad",North Nazimabad,Residential,3,KE528001,2023-01-13,Active
+491,04351620157,Tariq Memon,5252,03240008037,"House 668, Block F, Korangi Industrial Area",Korangi Industrial Area,Residential,2,KE946939,2015-06-05,Active
+492,04878230456,Junaid Ansari,1105,03049917802,"House 468, Block G, Malir Cantt",Malir Cantt,Residential,4,KE327108,2024-01-16,Active
+493,04543286671,Shahzad Khan,3648,03275524261,"House 23, Block G, Korangi Industrial Area",Korangi Industrial Area,Residential,3,KE835692,2023-01-27,Active
+494,04608855970,Asad Butt,3639,03389933998,"House 438, Block H, Malir Cantt",Malir Cantt,Residential,2,KE525858,2011-10-03,Active
+495,04114731523,Waqar Raza,5527,03455662354,"House 688, Block F, Malir Cantt",Malir Cantt,Residential-Protected,1,KE628353,2023-10-14,Active
+496,04468151062,Qureshi Traders,3203,03483964541,"House 770, Block D, PECHS Block 6",PECHS Block 6,Commercial,10,KE937814,2022-12-22,Active
+497,04846048430,Saira Chaudhry,1388,03496711691,"House 747, Block C, Clifton Block 8",Clifton Block 8,Residential,5,KE884722,2008-11-13,Active
+498,04974059596,Salman Khan,9941,03237742212,"House 749, Block F, Gulshan-e-Iqbal",Gulshan-e-Iqbal,Residential,3,KE913505,2018-11-26,Active
+499,04697329503,Imran Jamil,5106,03363944428,"House 475, Block K, Saddar",Saddar,Residential,4,KE591014,2023-04-01,Active
+500,04383275212,Mehwish Memon,3977,03261183042,"House 166, Block M, DHA Phase 6",DHA Phase 6,Residential-Protected,1,KE641026,2021-11-13,Active

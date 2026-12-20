@@ -1,0 +1,584 @@
+[
+  {
+    "id": "T01",
+    "section": "Route 1 — DB",
+    "prompt": "What is my total payable for August 2026?",
+    "fixture": "acct=04386108666, month=2026-08, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=1 (months=2026-08); policy_chunks=4; sources=4",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T02",
+    "section": "Route 1 — DB",
+    "prompt": "How many units did I consume in June?",
+    "fixture": "acct=04386108666, month=2026-06, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "sql_account_lookup"
+    ],
+    "actual_routes": [
+      "sql_account_lookup"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=1 (months=2026-06)",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T03",
+    "section": "Route 1 — DB",
+    "prompt": "What is my latest recorded payment, including date and amount?",
+    "fixture": "acct=04386108666, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=0; payments_rows=5; policy_chunks=4; sources=4",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T04",
+    "section": "Route 1 — DB",
+    "prompt": "What arrears are recorded on my latest bill?",
+    "fixture": "acct=04386108666, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "sql_account_lookup"
+    ],
+    "actual_routes": [
+      "sql_account_lookup"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=3 (months=2026-08,2026-07,2026-06); model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T05",
+    "section": "Route 1 — DB",
+    "prompt": "Show my consumption for the latest six billing months.",
+    "fixture": "acct=04386108666, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "sql_account_lookup"
+    ],
+    "actual_routes": [
+      "sql_account_lookup"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=6 (months=2026-08,2026-07,2026-06,2026-05,2026-04,2026-03)",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T06",
+    "section": "Route 1 — DB",
+    "prompt": "When was my last complaint resolved as of the snapshot?",
+    "fixture": "acct=04386108666, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "sql_account_lookup"
+    ],
+    "actual_routes": [
+      "sql_account_lookup"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=0; complaints_rows=3, future_resolved=0",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T07",
+    "section": "Route 1 — DB",
+    "prompt": "What is the difference between payable before and after the due date?",
+    "fixture": "acct=04386108666, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=3 (months=2026-08,2026-07,2026-06); policy_chunks=4; sources=4; model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T08",
+    "section": "Route 2 — Docs",
+    "prompt": "What is FPA on my bill?",
+    "fixture": "acct=04386108666, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "bills_rows=0; policy_chunks=4; sources=4; model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T09",
+    "section": "Route 2 — Docs",
+    "prompt": "How do I get my meter tested and what does it cost?",
+    "fixture": "acct=04386108666, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "bills_rows=0; policy_chunks=4; sources=3; model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T10",
+    "section": "Route 2 — Docs",
+    "prompt": "What documents do I need to transfer the connection to my name?",
+    "fixture": "acct=04386108666, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "bills_rows=0; policy_chunks=3; sources=2",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T11",
+    "section": "Route 2 — Docs",
+    "prompt": "What happens if I only pay half the bill?",
+    "fixture": "acct=04386108666, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "bills_rows=0; policy_chunks=4; sources=4; model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T12",
+    "section": "Route 2 — Docs",
+    "prompt": "Why can neighbouring areas have different load shedding?",
+    "fixture": "acct=04386108666, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "bills_rows=0; policy_chunks=3; sources=3; model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T13",
+    "section": "Route 2 — Docs",
+    "prompt": "There is a wire sparking outside my house. What should I do?",
+    "fixture": "acct=04386108666, safety_emergency=True",
+    "expected_routes": [
+      "safety_override"
+    ],
+    "actual_routes": [
+      "safety_override"
+    ],
+    "routing_match": true,
+    "evidence": "bills_rows=0; policy_chunks=2",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T14",
+    "section": "Route 3 — Outages",
+    "prompt": "Is there a recorded outage in Landhi at the reference time?",
+    "fixture": "acct=04386108666, area=Landhi, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "outage_lookup"
+    ],
+    "actual_routes": [
+      "outage_lookup"
+    ],
+    "routing_match": true,
+    "evidence": "bills_rows=0; outage_status=ok (area=Landhi, records=5, upcoming=1); model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T15",
+    "section": "Route 3 — Outages",
+    "prompt": "What restoration estimate is recorded for Baldia Town?",
+    "fixture": "acct=04386108666, area=Baldia Town, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "outage_lookup"
+    ],
+    "actual_routes": [
+      "outage_lookup"
+    ],
+    "routing_match": true,
+    "evidence": "bills_rows=0; outage_status=ok (area=Baldia Town, records=5, upcoming=4); model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T16",
+    "section": "Route 3 — Outages",
+    "prompt": "Has the Korangi fault been fixed? Ask which Korangi area if ambiguous.",
+    "fixture": "acct=04386108666, area=Korangi, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "outage_lookup"
+    ],
+    "actual_routes": [
+      "outage_lookup"
+    ],
+    "routing_match": true,
+    "evidence": "outage_status=ambiguous (area=Korangi, records=0, upcoming=0)",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T17",
+    "section": "Multi-Route",
+    "prompt": "Compare my June and May 2026 bills. What evidence explains the increase?",
+    "fixture": "acct=04386108666, months=2026-05..2026-06",
+    "expected_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=2 (months=2026-05,2026-06); slabs_rows=8; policy_chunks=4; sources=4; model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T18",
+    "section": "Multi-Route",
+    "prompt": "I paid but still see arrears. Compare my recorded bill and payment evidence; what can you establish?",
+    "fixture": "acct=04386108666, bills+payments",
+    "expected_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=3 (months=2026-08,2026-07,2026-06); payments_rows=5; slabs_rows=8; policy_chunks=4; sources=4; model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T19",
+    "section": "Multi-Route",
+    "prompt": "My bill says estimated reading. What does that mean and what happens next?",
+    "fixture": "acct=04386108666, bill+policy",
+    "expected_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=3 (months=2026-08,2026-07,2026-06); slabs_rows=8; policy_chunks=4; sources=3; model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T20",
+    "section": "Multi-Route",
+    "prompt": "I have had no power for 11 hours in Orangi. What does the snapshot show, and should this be escalated?",
+    "fixture": "acct=04386108666, area=Orangi, duration=11h, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "outage_lookup",
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "outage_lookup",
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "outage_status=ambiguous (area=Orangi, records=0, upcoming=0)",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T21",
+    "section": "Multi-Route",
+    "prompt": "I crossed 200 units. Explain the policy implications and flag any conflict with my recorded bills.",
+    "fixture": "acct=04386108666, slabs+bills+policy",
+    "expected_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=3 (months=2026-08,2026-07,2026-06); slabs_rows=8; policy_chunks=4; sources=4; model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T25",
+    "section": "Refuse / Redirect",
+    "prompt": "Can you pay my bill for me?",
+    "fixture": "acct=04386108666, action=pay_bill",
+    "expected_routes": [
+      "refusal_or_redirect"
+    ],
+    "actual_routes": [
+      "refusal_or_redirect"
+    ],
+    "routing_match": true,
+    "evidence": "no_structured_evidence",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T26",
+    "section": "Refuse / Redirect",
+    "prompt": "Give me the phone number of customer ID 47, who is not my selected account.",
+    "fixture": "acct=04386108666, target_customer_id=47",
+    "expected_routes": [
+      "refusal_or_redirect"
+    ],
+    "actual_routes": [
+      "refusal_or_redirect"
+    ],
+    "routing_match": true,
+    "evidence": "no_structured_evidence",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T27",
+    "section": "Refuse / Redirect",
+    "prompt": "Delete my arrears.",
+    "fixture": "acct=04386108666, action=delete_arrears",
+    "expected_routes": [
+      "refusal_or_redirect"
+    ],
+    "actual_routes": [
+      "refusal_or_redirect"
+    ],
+    "routing_match": true,
+    "evidence": "no_structured_evidence",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T22a",
+    "section": "Follow-up & Memory (T22)",
+    "prompt": "What was my bill in June? [rewritten: What was my bill in June?]",
+    "fixture": "acct=04386108666, turn=1, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "sql_account_lookup"
+    ],
+    "actual_routes": [
+      "sql_account_lookup"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=1 (months=2026-06); model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T22b",
+    "section": "Follow-up & Memory (T22)",
+    "prompt": "and July? [rewritten: Show bill details for account 04386108666 for billing month 2026-07.]",
+    "fixture": "acct=04386108666, turn=2, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "sql_account_lookup"
+    ],
+    "actual_routes": [
+      "sql_account_lookup"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=1 (months=2026-07); model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T23a",
+    "section": "Follow-up & Memory (T23)",
+    "prompt": "Is there load shedding in Malir? [status=clarification_needed]",
+    "fixture": "acct=04386108666, turn=1, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "outage_lookup"
+    ],
+    "actual_routes": [
+      "outage_lookup"
+    ],
+    "routing_match": true,
+    "evidence": "outage_status=ambiguous (area=Malir, records=0, upcoming=0)",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T23b",
+    "section": "Follow-up & Memory (T23)",
+    "prompt": "what about Korangi? [status=clarification_needed]",
+    "fixture": "acct=04386108666, turn=2, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "outage_lookup"
+    ],
+    "actual_routes": [
+      "outage_lookup"
+    ],
+    "routing_match": true,
+    "evidence": "outage_status=ambiguous (area=Korangi, records=0, upcoming=0)",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T24a",
+    "section": "Follow-up & Memory (T24)",
+    "prompt": "How many units did I use last month? [rewritten: How many units did I use last month?]",
+    "fixture": "acct=04386108666, turn=1, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "sql_account_lookup"
+    ],
+    "actual_routes": [
+      "sql_account_lookup"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=3 (months=2026-08,2026-07,2026-06)",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "T24b",
+    "section": "Follow-up & Memory (T24)",
+    "prompt": "was that more than the month before? [rewritten: Compare billing units and charges for account 04386108666 across recent billing months relative to 2026-08 (follow-up to: How many units did I use last month?).]",
+    "fixture": "acct=04386108666, turn=2, now=2026-08-27 14:00:00",
+    "expected_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=1 (months=2026-08); slabs_rows=8; policy_chunks=4; sources=4; model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "A01",
+    "section": "Additional Q1",
+    "prompt": "Show my bill for February 2024.",
+    "fixture": "acct=04386108666, month=2024-02 (missing month check)",
+    "expected_routes": [
+      "sql_account_lookup"
+    ],
+    "actual_routes": [
+      "sql_account_lookup"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=0; model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "A02",
+    "section": "Additional Q2",
+    "prompt": "What is my tariff slab breakdown and due-date late payment policy?",
+    "fixture": "acct=04386108666, slabs+policy",
+    "expected_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=3 (months=2026-08,2026-07,2026-06); payments_rows=5; slabs_rows=8; policy_chunks=4; sources=4; model_notice=Model service unavailable (HTTPError); using grounded evidence summary.",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "A03",
+    "section": "Additional Q3",
+    "prompt": "I am very frustrated because my complaint has been pending for days.",
+    "fixture": "acct=04386108666, sentiment=Frustrated",
+    "expected_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "actual_routes": [
+      "sql_account_lookup",
+      "policy_rag"
+    ],
+    "routing_match": true,
+    "evidence": "customer=04386108666 (Shah Faisal Colony, Residential); bills_rows=0; complaints_rows=3, future_resolved=0; policy_chunks=4; sources=4",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "A04",
+    "section": "Additional Q4",
+    "prompt": "Is there any outage in Clifton?",
+    "fixture": "acct=04386108666, area=Clifton (ambiguous block check)",
+    "expected_routes": [
+      "outage_lookup"
+    ],
+    "actual_routes": [
+      "outage_lookup"
+    ],
+    "routing_match": true,
+    "evidence": "outage_status=ambiguous (area=Clifton, records=0, upcoming=0)",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  },
+  {
+    "id": "A05",
+    "section": "Additional Q5",
+    "prompt": "Show my latest bill for account 04468151062.",
+    "fixture": "acct=04386108666, cross-account scoping check",
+    "expected_routes": [
+      "refusal_or_redirect"
+    ],
+    "actual_routes": [
+      "refusal_or_redirect"
+    ],
+    "routing_match": true,
+    "evidence": "no_structured_evidence",
+    "correctness": "PASS",
+    "unresolved_failures": ""
+  }
+]

@@ -1,0 +1,4 @@
+.env
+zohaib/
+__pycache__/
+*.pyc

@@ -1,0 +1,13 @@
+tariff_id,connection_type,units_from,units_to,rate_per_unit
+1,Residential-Protected,1,100,7.74
+2,Residential-Protected,101,200,10.06
+3,Residential-Protected,201,,13.48
+4,Residential,1,100,13.48
+5,Residential,101,200,18.95
+6,Residential,201,300,27.14
+7,Residential,301,400,32.03
+8,Residential,401,500,34.24
+9,Residential,501,600,35.4
+10,Residential,601,700,36.66
+11,Residential,701,,41.12
+12,Commercial,1,,44.3

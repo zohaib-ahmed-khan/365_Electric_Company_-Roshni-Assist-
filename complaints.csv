@@ -1,0 +1,515 @@
+complaint_id,customer_id,complaint_type,description,filed_date,priority,complaint_status,resolved_date,assigned_department
+1,395,Power Outage,No electricity supply at premises,2026-03-08,High,In Progress,,Operations
+2,395,Safety Hazard,Sparking from pole outside residence,2026-03-18,Low,In Progress,,Safety and Emergency
+3,395,Billing Dispute,Customer disputes billed units for the month,2026-03-23,Critical,Escalated,,Billing
+4,96,Load Enhancement,Request to increase sanctioned load,2025-11-03,Medium,Resolved,2025-11-12,New Connections
+5,96,Load Enhancement,Request to increase sanctioned load,2026-07-12,Medium,Resolved,2026-07-18,New Connections
+6,96,Billing Dispute,Customer disputes billed units for the month,2025-12-16,Medium,Pending,,Billing
+7,94,Meter Issue,Meter display not working,2025-12-16,High,In Progress,,Metering
+8,435,Name Change,Request to transfer connection to new owner,2026-01-19,High,Pending,,Customer Services
+9,435,Billing Dispute,Bill received is significantly higher than usual,2026-08-07,Low,Resolved,2026-08-24,Billing
+10,435,Safety Hazard,Loose wire hanging near street,2026-06-02,High,In Progress,,Safety and Emergency
+11,346,Safety Hazard,Loose wire hanging near street,2026-02-11,High,Resolved,2026-02-25,Safety and Emergency
+12,346,Load Enhancement,Request to increase sanctioned load,2026-03-19,High,Resolved,2026-03-23,New Connections
+13,457,Voltage Fluctuation,Low voltage damaging appliances,2025-11-30,Medium,Resolved,2025-12-01,Operations
+14,457,New Connection,Follow up on pending new connection application,2026-02-16,Medium,Resolved,2026-02-22,New Connections
+15,434,Meter Issue,Request for meter replacement,2025-10-29,Medium,Resolved,2025-11-11,Metering
+16,285,Safety Hazard,Loose wire hanging near street,2026-05-02,Medium,In Progress,,Safety and Emergency
+17,328,Meter Issue,Meter display not working,2026-05-04,Critical,In Progress,,Metering
+18,200,Voltage Fluctuation,Low voltage damaging appliances,2026-03-22,Medium,In Progress,,Operations
+19,112,Load Enhancement,Request to increase sanctioned load,2026-01-22,Critical,Resolved,2026-02-03,New Connections
+20,112,Safety Hazard,Sparking from pole outside residence,2026-07-25,Low,Pending,,Safety and Emergency
+21,112,Billing Dispute,Customer disputes billed units for the month,2026-06-30,Low,Resolved,2026-07-13,Billing
+22,119,Load Enhancement,Request to increase sanctioned load,2026-05-08,High,Resolved,2026-05-16,New Connections
+23,119,Billing Dispute,Customer disputes billed units for the month,2026-06-01,Low,Resolved,2026-06-17,Billing
+24,119,Power Outage,No electricity supply at premises,2025-10-02,Low,In Progress,,Operations
+25,392,Billing Dispute,Customer disputes billed units for the month,2026-05-31,High,Resolved,2026-06-08,Billing
+26,56,Name Change,Request to transfer connection to new owner,2025-10-27,Low,Resolved,2025-11-02,Customer Services
+27,56,Meter Issue,Meter display not working,2025-09-09,Critical,Resolved,2025-09-20,Metering
+28,161,New Connection,Follow up on pending new connection application,2026-02-12,Medium,Resolved,2026-02-18,New Connections
+29,291,Safety Hazard,Sparking from pole outside residence,2025-10-25,High,Resolved,2025-11-07,Safety and Emergency
+30,152,Load Enhancement,Request to increase sanctioned load,2026-02-28,High,Pending,,New Connections
+31,152,Voltage Fluctuation,Low voltage damaging appliances,2025-10-19,High,Resolved,2025-10-28,Operations
+32,152,Voltage Fluctuation,Low voltage damaging appliances,2025-12-29,Medium,Resolved,2026-01-05,Operations
+33,123,Meter Issue,Meter display not working,2026-06-14,Critical,Pending,,Metering
+34,123,Meter Issue,Request for meter replacement,2025-11-16,High,Resolved,2025-11-20,Metering
+35,123,Billing Dispute,Bill received is significantly higher than usual,2026-07-18,High,In Progress,,Billing
+36,332,Power Outage,No electricity supply at premises,2025-11-02,Medium,Resolved,2025-11-21,Operations
+37,332,Safety Hazard,Loose wire hanging near street,2026-06-18,Medium,Resolved,2026-06-22,Safety and Emergency
+38,489,Power Outage,No electricity supply at premises,2026-02-26,Medium,Resolved,2026-03-11,Operations
+39,324,New Connection,Follow up on pending new connection application,2025-11-24,Medium,Resolved,2025-12-14,New Connections
+40,324,Load Enhancement,Request to increase sanctioned load,2026-05-21,Medium,Resolved,2026-06-11,New Connections
+41,157,New Connection,Follow up on pending new connection application,2026-01-02,Low,Resolved,2026-01-15,New Connections
+42,157,Power Outage,No electricity supply at premises,2026-05-29,Medium,Resolved,2026-06-09,Operations
+43,81,New Connection,Follow up on pending new connection application,2025-11-01,Medium,Pending,,New Connections
+44,5,Safety Hazard,Loose wire hanging near street,2026-04-29,Low,In Progress,,Safety and Emergency
+45,5,Safety Hazard,Sparking from pole outside residence,2026-05-05,Medium,Resolved,2026-05-18,Safety and Emergency
+46,5,Meter Issue,Meter display not working,2026-06-09,High,Pending,,Metering
+47,258,Billing Dispute,Customer disputes billed units for the month,2026-07-09,Medium,Resolved,2026-07-11,Billing
+48,454,Meter Issue,Request for meter replacement,2026-01-18,Low,Pending,,Metering
+49,454,Power Outage,Frequent tripping in the area,2026-04-22,Medium,Escalated,,Operations
+50,178,New Connection,Follow up on pending new connection application,2025-12-22,Medium,Resolved,2026-01-03,New Connections
+51,178,Voltage Fluctuation,Low voltage damaging appliances,2025-12-27,Critical,Resolved,2025-12-28,Operations
+52,178,Safety Hazard,Sparking from pole outside residence,2026-03-26,Medium,Escalated,,Safety and Emergency
+53,355,Meter Issue,Meter display not working,2026-04-10,High,Resolved,2026-04-25,Metering
+54,355,Safety Hazard,Loose wire hanging near street,2025-12-13,Low,Resolved,2025-12-21,Safety and Emergency
+55,352,Voltage Fluctuation,Low voltage damaging appliances,2026-08-03,High,Resolved,2026-08-13,Operations
+56,352,Meter Issue,Meter display not working,2026-07-08,Medium,Resolved,2026-07-15,Metering
+57,352,Meter Issue,Request for meter replacement,2026-05-30,Critical,Resolved,2026-06-09,Metering
+58,429,Meter Issue,Request for meter replacement,2026-01-20,Low,Resolved,2026-01-28,Metering
+59,446,Voltage Fluctuation,Low voltage damaging appliances,2025-11-26,High,Resolved,2025-12-03,Operations
+60,446,Voltage Fluctuation,Low voltage damaging appliances,2026-02-26,Low,Resolved,2026-03-15,Operations
+61,446,Power Outage,No electricity supply at premises,2026-02-28,High,Resolved,2026-03-13,Operations
+62,136,Safety Hazard,Sparking from pole outside residence,2026-03-01,Medium,In Progress,,Safety and Emergency
+63,186,Safety Hazard,Loose wire hanging near street,2026-04-18,Medium,Resolved,2026-04-30,Safety and Emergency
+64,186,Name Change,Request to transfer connection to new owner,2026-03-09,Critical,Resolved,2026-03-26,Customer Services
+65,186,Load Enhancement,Request to increase sanctioned load,2025-11-26,Medium,Resolved,2025-11-27,New Connections
+66,496,Billing Dispute,Customer disputes billed units for the month,2025-10-06,Medium,In Progress,,Billing
+67,3,Name Change,Request to transfer connection to new owner,2026-01-22,Medium,In Progress,,Customer Services
+68,3,Name Change,Request to transfer connection to new owner,2026-04-20,High,Resolved,2026-05-10,Customer Services
+69,3,Meter Issue,Request for meter replacement,2026-01-15,Medium,Resolved,2026-01-22,Metering
+70,462,Power Outage,No electricity supply at premises,2026-05-22,Critical,Escalated,,Operations
+71,462,Billing Dispute,Bill received is significantly higher than usual,2025-11-29,Critical,Resolved,2025-12-03,Billing
+72,431,Power Outage,No electricity supply at premises,2026-03-29,Medium,In Progress,,Operations
+73,199,Meter Issue,Meter display not working,2026-01-06,Critical,Resolved,2026-01-21,Metering
+74,191,New Connection,Follow up on pending new connection application,2026-07-03,High,Pending,,New Connections
+75,275,Voltage Fluctuation,Low voltage damaging appliances,2026-06-21,High,Resolved,2026-06-26,Operations
+76,275,Billing Dispute,Bill received is significantly higher than usual,2025-10-21,Critical,Escalated,,Billing
+77,418,Name Change,Request to transfer connection to new owner,2025-09-27,Medium,Resolved,2025-10-08,Customer Services
+78,418,Power Outage,Frequent tripping in the area,2026-04-15,Medium,Resolved,2026-04-22,Operations
+79,418,Meter Issue,Meter display not working,2026-05-13,Low,Pending,,Metering
+80,233,Power Outage,Frequent tripping in the area,2026-07-31,Critical,Resolved,2026-08-11,Operations
+81,85,Power Outage,Frequent tripping in the area,2026-07-24,Medium,Resolved,2026-08-10,Operations
+82,374,Name Change,Request to transfer connection to new owner,2026-02-11,Medium,Resolved,2026-02-20,Customer Services
+83,289,Power Outage,No electricity supply at premises,2025-09-29,Low,Pending,,Operations
+84,130,Billing Dispute,Bill received is significantly higher than usual,2026-04-13,Medium,Resolved,2026-04-19,Billing
+85,130,Meter Issue,Meter display not working,2026-07-23,Critical,Escalated,,Metering
+86,130,Name Change,Request to transfer connection to new owner,2026-03-23,Medium,Resolved,2026-03-27,Customer Services
+87,426,Safety Hazard,Loose wire hanging near street,2025-11-01,Medium,In Progress,,Safety and Emergency
+88,391,Safety Hazard,Loose wire hanging near street,2026-02-23,Medium,Resolved,2026-03-08,Safety and Emergency
+89,391,Meter Issue,Request for meter replacement,2026-08-11,Low,Resolved,2026-08-29,Metering
+90,75,Power Outage,No electricity supply at premises,2026-08-19,Low,Resolved,2026-08-23,Operations
+91,75,Billing Dispute,Customer disputes billed units for the month,2026-04-07,High,Resolved,2026-04-10,Billing
+92,75,Voltage Fluctuation,Low voltage damaging appliances,2026-03-23,Medium,Resolved,2026-04-07,Operations
+93,466,Name Change,Request to transfer connection to new owner,2026-06-05,Critical,Resolved,2026-06-24,Customer Services
+94,412,New Connection,Follow up on pending new connection application,2026-01-04,Low,Resolved,2026-01-21,New Connections
+95,412,Billing Dispute,Customer disputes billed units for the month,2026-07-25,High,In Progress,,Billing
+96,299,Safety Hazard,Sparking from pole outside residence,2026-05-08,Medium,Resolved,2026-05-23,Safety and Emergency
+97,244,New Connection,Follow up on pending new connection application,2025-12-25,High,Resolved,2026-01-10,New Connections
+98,486,Billing Dispute,Bill received is significantly higher than usual,2026-01-20,High,Resolved,2026-02-03,Billing
+99,486,Meter Issue,Meter display not working,2025-10-26,Medium,Resolved,2025-11-06,Metering
+100,486,Safety Hazard,Loose wire hanging near street,2025-12-11,Low,Resolved,2025-12-12,Safety and Emergency
+101,409,Safety Hazard,Loose wire hanging near street,2025-11-09,Critical,Resolved,2025-11-11,Safety and Emergency
+102,409,Meter Issue,Request for meter replacement,2025-11-14,High,Resolved,2025-12-04,Metering
+103,131,Load Enhancement,Request to increase sanctioned load,2026-03-30,Critical,Resolved,2026-04-18,New Connections
+104,131,Voltage Fluctuation,Low voltage damaging appliances,2026-01-09,Low,In Progress,,Operations
+105,131,Meter Issue,Meter display not working,2025-12-11,Critical,In Progress,,Metering
+106,405,Power Outage,Frequent tripping in the area,2025-10-26,Critical,Resolved,2025-11-11,Operations
+107,405,Power Outage,Frequent tripping in the area,2026-06-06,Low,Resolved,2026-06-17,Operations
+108,303,Meter Issue,Meter display not working,2025-12-25,Low,Resolved,2025-12-28,Metering
+109,303,Safety Hazard,Loose wire hanging near street,2026-01-03,Medium,In Progress,,Safety and Emergency
+110,303,Safety Hazard,Loose wire hanging near street,2025-11-05,Critical,In Progress,,Safety and Emergency
+111,174,Safety Hazard,Sparking from pole outside residence,2026-01-12,Medium,In Progress,,Safety and Emergency
+112,174,Power Outage,Frequent tripping in the area,2025-09-25,Low,In Progress,,Operations
+113,174,Billing Dispute,Customer disputes billed units for the month,2026-01-27,High,Resolved,2026-01-28,Billing
+114,265,New Connection,Follow up on pending new connection application,2026-04-17,High,Resolved,2026-05-03,New Connections
+115,363,Voltage Fluctuation,Low voltage damaging appliances,2026-01-25,Medium,Resolved,2026-01-31,Operations
+116,363,Safety Hazard,Sparking from pole outside residence,2026-05-28,Medium,Resolved,2026-06-16,Safety and Emergency
+117,249,Billing Dispute,Customer disputes billed units for the month,2026-01-30,Low,Resolved,2026-02-16,Billing
+118,249,New Connection,Follow up on pending new connection application,2025-11-24,Medium,Resolved,2025-11-25,New Connections
+119,249,Safety Hazard,Sparking from pole outside residence,2025-09-13,Low,Pending,,Safety and Emergency
+120,306,Power Outage,No electricity supply at premises,2025-12-20,Medium,Escalated,,Operations
+121,306,Meter Issue,Request for meter replacement,2025-10-31,Low,Resolved,2025-11-03,Metering
+122,306,Billing Dispute,Customer disputes billed units for the month,2026-06-22,Low,Resolved,2026-06-29,Billing
+123,493,Safety Hazard,Sparking from pole outside residence,2026-05-14,Medium,Escalated,,Safety and Emergency
+124,493,Power Outage,No electricity supply at premises,2026-05-25,High,In Progress,,Operations
+125,498,Billing Dispute,Customer disputes billed units for the month,2026-05-23,High,In Progress,,Billing
+126,498,Billing Dispute,Bill received is significantly higher than usual,2025-12-15,Medium,Escalated,,Billing
+127,231,New Connection,Follow up on pending new connection application,2026-04-24,Low,Resolved,2026-04-26,New Connections
+128,231,Meter Issue,Request for meter replacement,2026-07-17,Medium,Resolved,2026-07-31,Metering
+129,231,Power Outage,Frequent tripping in the area,2025-11-05,Critical,In Progress,,Operations
+130,492,Meter Issue,Request for meter replacement,2025-11-20,High,Resolved,2025-11-24,Metering
+131,492,Safety Hazard,Sparking from pole outside residence,2026-01-17,High,Resolved,2026-01-25,Safety and Emergency
+132,492,Name Change,Request to transfer connection to new owner,2026-04-10,Medium,Resolved,2026-04-15,Customer Services
+133,469,Billing Dispute,Bill received is significantly higher than usual,2025-10-21,High,Resolved,2025-10-26,Billing
+134,469,Safety Hazard,Loose wire hanging near street,2025-12-22,Low,Resolved,2025-12-25,Safety and Emergency
+135,469,Meter Issue,Request for meter replacement,2025-12-09,High,Pending,,Metering
+136,91,Meter Issue,Meter display not working,2026-01-08,Medium,Pending,,Metering
+137,91,New Connection,Follow up on pending new connection application,2026-03-27,Medium,In Progress,,New Connections
+138,188,Power Outage,Frequent tripping in the area,2026-07-04,Medium,Resolved,2026-07-23,Operations
+139,188,Safety Hazard,Sparking from pole outside residence,2026-05-27,Low,Resolved,2026-06-08,Safety and Emergency
+140,408,Meter Issue,Request for meter replacement,2026-02-11,Medium,Resolved,2026-02-17,Metering
+141,408,Power Outage,Frequent tripping in the area,2026-07-26,Medium,In Progress,,Operations
+142,408,Meter Issue,Meter display not working,2026-08-12,Critical,Resolved,2026-09-01,Metering
+143,89,Safety Hazard,Loose wire hanging near street,2026-08-18,High,In Progress,,Safety and Emergency
+144,89,Meter Issue,Request for meter replacement,2026-05-24,Medium,Pending,,Metering
+145,425,Load Enhancement,Request to increase sanctioned load,2026-01-13,Medium,Resolved,2026-02-02,New Connections
+146,425,Power Outage,Frequent tripping in the area,2026-07-24,Medium,Resolved,2026-08-07,Operations
+147,33,Power Outage,Frequent tripping in the area,2025-12-17,Critical,Resolved,2025-12-24,Operations
+148,33,Safety Hazard,Loose wire hanging near street,2026-07-17,Low,Resolved,2026-08-02,Safety and Emergency
+149,158,Billing Dispute,Customer disputes billed units for the month,2026-01-26,High,Pending,,Billing
+150,13,Name Change,Request to transfer connection to new owner,2025-12-19,High,Escalated,,Customer Services
+151,310,Billing Dispute,Customer disputes billed units for the month,2026-04-07,Medium,Pending,,Billing
+152,310,Load Enhancement,Request to increase sanctioned load,2026-02-07,Critical,Resolved,2026-02-10,New Connections
+153,203,Safety Hazard,Sparking from pole outside residence,2026-08-19,Low,Resolved,2026-08-26,Safety and Emergency
+154,203,Power Outage,Frequent tripping in the area,2025-09-07,Critical,Resolved,2025-09-24,Operations
+155,64,Power Outage,Frequent tripping in the area,2026-02-14,Medium,Resolved,2026-02-20,Operations
+156,87,Meter Issue,Request for meter replacement,2025-12-10,Low,In Progress,,Metering
+157,87,Load Enhancement,Request to increase sanctioned load,2026-06-23,Medium,Resolved,2026-07-05,New Connections
+158,87,Power Outage,Frequent tripping in the area,2026-01-07,Low,Resolved,2026-01-27,Operations
+159,232,Meter Issue,Request for meter replacement,2026-06-01,Critical,In Progress,,Metering
+160,232,Billing Dispute,Bill received is significantly higher than usual,2026-04-05,Medium,Escalated,,Billing
+161,183,Voltage Fluctuation,Low voltage damaging appliances,2026-03-25,High,Resolved,2026-04-07,Operations
+162,183,Safety Hazard,Loose wire hanging near street,2025-11-04,Low,Resolved,2025-11-08,Safety and Emergency
+163,428,Power Outage,Frequent tripping in the area,2026-01-08,Medium,Resolved,2026-01-12,Operations
+164,147,Power Outage,No electricity supply at premises,2025-12-07,Medium,Resolved,2025-12-26,Operations
+165,298,Safety Hazard,Loose wire hanging near street,2026-04-26,Critical,Resolved,2026-05-03,Safety and Emergency
+166,459,Voltage Fluctuation,Low voltage damaging appliances,2026-03-06,Medium,Resolved,2026-03-16,Operations
+167,115,Load Enhancement,Request to increase sanctioned load,2026-02-06,Medium,In Progress,,New Connections
+168,38,Billing Dispute,Customer disputes billed units for the month,2026-06-27,Critical,Resolved,2026-06-28,Billing
+169,38,Billing Dispute,Bill received is significantly higher than usual,2025-10-08,Low,Resolved,2025-10-11,Billing
+170,40,Meter Issue,Meter display not working,2026-08-16,Medium,In Progress,,Metering
+171,40,Load Enhancement,Request to increase sanctioned load,2025-12-25,Critical,Resolved,2025-12-26,New Connections
+172,40,Safety Hazard,Loose wire hanging near street,2026-05-19,Critical,Resolved,2026-05-29,Safety and Emergency
+173,184,Meter Issue,Request for meter replacement,2025-11-14,Medium,Resolved,2025-11-22,Metering
+174,440,Name Change,Request to transfer connection to new owner,2026-04-25,Medium,Pending,,Customer Services
+175,440,Billing Dispute,Bill received is significantly higher than usual,2026-07-11,Critical,In Progress,,Billing
+176,440,Power Outage,Frequent tripping in the area,2025-10-17,Medium,In Progress,,Operations
+177,28,Safety Hazard,Loose wire hanging near street,2026-04-20,Medium,Resolved,2026-05-09,Safety and Emergency
+178,368,Meter Issue,Request for meter replacement,2025-11-16,High,Pending,,Metering
+179,281,New Connection,Follow up on pending new connection application,2025-09-09,Critical,Resolved,2025-09-15,New Connections
+180,297,Voltage Fluctuation,Low voltage damaging appliances,2026-05-01,Low,Resolved,2026-05-02,Operations
+181,297,New Connection,Follow up on pending new connection application,2026-03-24,Low,Resolved,2026-03-26,New Connections
+182,295,Meter Issue,Request for meter replacement,2025-09-27,Low,Escalated,,Metering
+183,295,Meter Issue,Meter display not working,2026-02-10,Medium,Resolved,2026-02-13,Metering
+184,295,Billing Dispute,Bill received is significantly higher than usual,2026-06-19,Medium,Resolved,2026-07-06,Billing
+185,114,Meter Issue,Request for meter replacement,2026-01-22,Critical,Resolved,2026-02-05,Metering
+186,114,Name Change,Request to transfer connection to new owner,2025-12-05,Medium,In Progress,,Customer Services
+187,384,Power Outage,No electricity supply at premises,2026-06-20,Medium,Resolved,2026-06-29,Operations
+188,483,New Connection,Follow up on pending new connection application,2026-05-10,Low,Escalated,,New Connections
+189,483,Meter Issue,Meter display not working,2025-11-29,High,In Progress,,Metering
+190,483,Safety Hazard,Loose wire hanging near street,2026-05-14,Critical,In Progress,,Safety and Emergency
+191,455,Billing Dispute,Bill received is significantly higher than usual,2026-06-06,Low,Resolved,2026-06-09,Billing
+192,455,Meter Issue,Meter display not working,2026-07-06,Critical,Resolved,2026-07-17,Metering
+193,455,Power Outage,Frequent tripping in the area,2026-05-22,High,Resolved,2026-06-10,Operations
+194,481,New Connection,Follow up on pending new connection application,2026-03-16,Low,Resolved,2026-04-05,New Connections
+195,481,Name Change,Request to transfer connection to new owner,2026-05-19,Medium,Resolved,2026-06-07,Customer Services
+196,251,Meter Issue,Meter display not working,2026-06-09,High,Escalated,,Metering
+197,251,Billing Dispute,Customer disputes billed units for the month,2026-05-07,Medium,Resolved,2026-05-17,Billing
+198,169,Meter Issue,Request for meter replacement,2025-11-08,Low,Resolved,2025-11-20,Metering
+199,169,New Connection,Follow up on pending new connection application,2026-04-26,High,Pending,,New Connections
+200,169,Power Outage,Frequent tripping in the area,2025-10-21,Low,Pending,,Operations
+201,245,Name Change,Request to transfer connection to new owner,2026-03-30,High,Pending,,Customer Services
+202,282,Load Enhancement,Request to increase sanctioned load,2026-04-05,Low,Escalated,,New Connections
+203,282,Safety Hazard,Sparking from pole outside residence,2026-04-27,Medium,In Progress,,Safety and Emergency
+204,282,Meter Issue,Meter display not working,2026-07-05,Critical,In Progress,,Metering
+205,68,Safety Hazard,Loose wire hanging near street,2026-06-24,Low,Resolved,2026-06-25,Safety and Emergency
+206,68,Voltage Fluctuation,Low voltage damaging appliances,2026-06-04,High,Resolved,2026-06-19,Operations
+207,68,Meter Issue,Request for meter replacement,2026-08-10,Low,Resolved,2026-08-21,Metering
+208,304,Billing Dispute,Customer disputes billed units for the month,2026-05-01,Critical,Resolved,2026-05-02,Billing
+209,229,Load Enhancement,Request to increase sanctioned load,2026-04-14,Critical,Resolved,2026-04-19,New Connections
+210,229,Load Enhancement,Request to increase sanctioned load,2026-04-16,Critical,In Progress,,New Connections
+211,229,New Connection,Follow up on pending new connection application,2026-02-09,Low,Escalated,,New Connections
+212,127,Power Outage,No electricity supply at premises,2025-12-01,Low,Resolved,2025-12-07,Operations
+213,127,Safety Hazard,Loose wire hanging near street,2026-03-24,High,Resolved,2026-04-06,Safety and Emergency
+214,127,Billing Dispute,Bill received is significantly higher than usual,2026-08-09,Medium,Escalated,,Billing
+215,484,Billing Dispute,Bill received is significantly higher than usual,2025-12-20,Critical,In Progress,,Billing
+216,381,Billing Dispute,Customer disputes billed units for the month,2026-07-16,Critical,In Progress,,Billing
+217,260,Meter Issue,Request for meter replacement,2026-03-30,Medium,Escalated,,Metering
+218,79,Power Outage,Frequent tripping in the area,2026-06-10,High,In Progress,,Operations
+219,79,Billing Dispute,Customer disputes billed units for the month,2025-10-02,High,Resolved,2025-10-10,Billing
+220,93,Billing Dispute,Bill received is significantly higher than usual,2025-09-20,Medium,Resolved,2025-09-21,Billing
+221,93,Meter Issue,Request for meter replacement,2026-02-11,Low,Escalated,,Metering
+222,240,New Connection,Follow up on pending new connection application,2025-10-15,High,Resolved,2025-10-16,New Connections
+223,311,Safety Hazard,Loose wire hanging near street,2026-04-09,High,Resolved,2026-04-24,Safety and Emergency
+224,311,Power Outage,Frequent tripping in the area,2026-04-16,Critical,Resolved,2026-04-27,Operations
+225,463,Power Outage,No electricity supply at premises,2026-02-20,Medium,Resolved,2026-03-09,Operations
+226,463,Meter Issue,Request for meter replacement,2026-03-23,Critical,Resolved,2026-04-05,Metering
+227,463,Billing Dispute,Bill received is significantly higher than usual,2026-04-09,Critical,Resolved,2026-04-13,Billing
+228,351,Voltage Fluctuation,Low voltage damaging appliances,2025-11-18,Medium,Resolved,2025-11-25,Operations
+229,351,Name Change,Request to transfer connection to new owner,2026-02-21,Critical,Pending,,Customer Services
+230,67,Billing Dispute,Customer disputes billed units for the month,2026-02-17,Low,Resolved,2026-03-03,Billing
+231,280,New Connection,Follow up on pending new connection application,2025-11-09,High,Resolved,2025-11-27,New Connections
+232,280,Load Enhancement,Request to increase sanctioned load,2025-09-16,Critical,Resolved,2025-09-24,New Connections
+233,51,Billing Dispute,Bill received is significantly higher than usual,2025-10-16,Critical,In Progress,,Billing
+234,407,Power Outage,Frequent tripping in the area,2025-10-11,Medium,Resolved,2025-10-21,Operations
+235,407,Load Enhancement,Request to increase sanctioned load,2025-11-27,Low,Pending,,New Connections
+236,438,Safety Hazard,Sparking from pole outside residence,2026-05-10,High,Pending,,Safety and Emergency
+237,340,New Connection,Follow up on pending new connection application,2026-05-09,Medium,Resolved,2026-05-14,New Connections
+238,90,Billing Dispute,Bill received is significantly higher than usual,2025-12-09,Low,Escalated,,Billing
+239,90,New Connection,Follow up on pending new connection application,2026-02-28,Medium,Pending,,New Connections
+240,166,Safety Hazard,Loose wire hanging near street,2025-12-21,Low,In Progress,,Safety and Emergency
+241,166,Meter Issue,Meter display not working,2026-07-27,Medium,Resolved,2026-08-16,Metering
+242,166,Billing Dispute,Customer disputes billed units for the month,2026-02-08,Low,Resolved,2026-02-27,Billing
+243,181,Safety Hazard,Loose wire hanging near street,2025-09-01,Medium,Resolved,2025-09-06,Safety and Emergency
+244,181,Power Outage,Frequent tripping in the area,2025-11-26,Medium,Pending,,Operations
+245,181,Billing Dispute,Customer disputes billed units for the month,2025-09-02,Critical,Escalated,,Billing
+246,465,Power Outage,Frequent tripping in the area,2025-09-18,Medium,Escalated,,Operations
+247,465,Meter Issue,Meter display not working,2026-07-25,Critical,Resolved,2026-08-02,Metering
+248,379,Power Outage,Frequent tripping in the area,2026-04-28,Critical,Resolved,2026-05-03,Operations
+249,336,Billing Dispute,Bill received is significantly higher than usual,2026-04-18,Low,Resolved,2026-04-27,Billing
+250,336,Power Outage,Frequent tripping in the area,2026-02-23,Medium,Pending,,Operations
+251,336,Name Change,Request to transfer connection to new owner,2025-11-25,Critical,Resolved,2025-11-26,Customer Services
+252,77,Power Outage,No electricity supply at premises,2026-03-16,Low,Escalated,,Operations
+253,334,Power Outage,Frequent tripping in the area,2025-11-09,Critical,Resolved,2025-11-28,Operations
+254,84,Billing Dispute,Customer disputes billed units for the month,2025-09-14,Critical,Resolved,2025-10-01,Billing
+255,84,Meter Issue,Request for meter replacement,2025-12-18,Critical,Resolved,2025-12-22,Metering
+256,196,Safety Hazard,Sparking from pole outside residence,2025-09-10,Low,Escalated,,Safety and Emergency
+257,37,Name Change,Request to transfer connection to new owner,2026-01-01,Low,Resolved,2026-01-16,Customer Services
+258,37,Safety Hazard,Loose wire hanging near street,2026-08-15,Medium,Resolved,2026-09-03,Safety and Emergency
+259,37,New Connection,Follow up on pending new connection application,2025-12-16,Critical,Resolved,2025-12-30,New Connections
+260,9,New Connection,Follow up on pending new connection application,2026-06-01,High,Escalated,,New Connections
+261,9,Name Change,Request to transfer connection to new owner,2026-03-29,High,Resolved,2026-04-07,Customer Services
+262,284,Load Enhancement,Request to increase sanctioned load,2026-03-20,High,Resolved,2026-03-31,New Connections
+263,284,Power Outage,No electricity supply at premises,2025-09-28,High,Resolved,2025-10-08,Operations
+264,284,New Connection,Follow up on pending new connection application,2026-05-08,Low,Resolved,2026-05-29,New Connections
+265,406,Power Outage,Frequent tripping in the area,2026-04-12,Medium,Resolved,2026-04-26,Operations
+266,406,Power Outage,No electricity supply at premises,2025-10-26,High,Pending,,Operations
+267,292,Power Outage,Frequent tripping in the area,2025-09-19,Low,Resolved,2025-10-03,Operations
+268,292,Billing Dispute,Bill received is significantly higher than usual,2025-11-05,Critical,Resolved,2025-11-19,Billing
+269,228,Load Enhancement,Request to increase sanctioned load,2026-03-19,Critical,Resolved,2026-04-07,New Connections
+270,228,Power Outage,No electricity supply at premises,2026-02-05,Critical,Pending,,Operations
+271,228,Safety Hazard,Sparking from pole outside residence,2026-01-19,Low,In Progress,,Safety and Emergency
+272,301,Voltage Fluctuation,Low voltage damaging appliances,2026-01-23,Low,In Progress,,Operations
+273,301,Billing Dispute,Bill received is significantly higher than usual,2026-04-10,Critical,Resolved,2026-04-24,Billing
+274,301,Name Change,Request to transfer connection to new owner,2025-10-04,Critical,Escalated,,Customer Services
+275,163,Safety Hazard,Sparking from pole outside residence,2025-10-22,Low,Resolved,2025-11-10,Safety and Emergency
+276,163,Voltage Fluctuation,Low voltage damaging appliances,2025-12-19,Medium,Resolved,2026-01-02,Operations
+277,163,Meter Issue,Meter display not working,2025-12-02,Medium,In Progress,,Metering
+278,253,Power Outage,No electricity supply at premises,2026-04-14,Critical,In Progress,,Operations
+279,223,Power Outage,Frequent tripping in the area,2026-07-18,High,Resolved,2026-08-06,Operations
+280,61,Safety Hazard,Loose wire hanging near street,2026-05-19,Medium,Resolved,2026-06-02,Safety and Emergency
+281,61,Power Outage,No electricity supply at premises,2025-12-04,Medium,Resolved,2025-12-20,Operations
+282,83,Billing Dispute,Bill received is significantly higher than usual,2026-05-30,Low,In Progress,,Billing
+283,83,Power Outage,No electricity supply at premises,2025-10-22,Medium,Resolved,2025-11-09,Operations
+284,83,Name Change,Request to transfer connection to new owner,2025-10-21,Low,Resolved,2025-10-30,Customer Services
+285,175,New Connection,Follow up on pending new connection application,2026-07-28,Critical,In Progress,,New Connections
+286,175,Load Enhancement,Request to increase sanctioned load,2026-03-27,Medium,Resolved,2026-04-04,New Connections
+287,76,Name Change,Request to transfer connection to new owner,2026-04-27,Medium,In Progress,,Customer Services
+288,76,Name Change,Request to transfer connection to new owner,2026-02-26,Medium,Resolved,2026-03-15,Customer Services
+289,76,Name Change,Request to transfer connection to new owner,2026-01-19,High,Resolved,2026-01-23,Customer Services
+290,14,Name Change,Request to transfer connection to new owner,2026-02-12,Medium,In Progress,,Customer Services
+291,14,Power Outage,No electricity supply at premises,2025-12-10,High,Resolved,2025-12-16,Operations
+292,14,Billing Dispute,Customer disputes billed units for the month,2026-04-15,Critical,Resolved,2026-05-01,Billing
+293,290,Power Outage,Frequent tripping in the area,2026-07-27,Medium,Resolved,2026-08-15,Operations
+294,471,Voltage Fluctuation,Low voltage damaging appliances,2026-01-17,Medium,Resolved,2026-02-05,Operations
+295,471,Load Enhancement,Request to increase sanctioned load,2026-05-26,High,Pending,,New Connections
+296,471,Power Outage,No electricity supply at premises,2026-08-07,Medium,Pending,,Operations
+297,46,Power Outage,Frequent tripping in the area,2025-10-23,Medium,Resolved,2025-11-12,Operations
+298,46,Load Enhancement,Request to increase sanctioned load,2026-01-15,Medium,Resolved,2026-01-16,New Connections
+299,46,Load Enhancement,Request to increase sanctioned load,2026-06-13,Medium,Resolved,2026-07-01,New Connections
+300,168,Billing Dispute,Customer disputes billed units for the month,2026-04-22,Medium,Resolved,2026-05-05,Billing
+301,10,Load Enhancement,Request to increase sanctioned load,2025-09-20,Low,Resolved,2025-10-01,New Connections
+302,10,Power Outage,No electricity supply at premises,2025-12-14,Medium,Resolved,2025-12-29,Operations
+303,10,Name Change,Request to transfer connection to new owner,2025-10-26,Low,In Progress,,Customer Services
+304,247,New Connection,Follow up on pending new connection application,2025-10-08,Low,Resolved,2025-10-28,New Connections
+305,247,Safety Hazard,Loose wire hanging near street,2026-01-01,Low,In Progress,,Safety and Emergency
+306,247,Safety Hazard,Sparking from pole outside residence,2025-11-28,High,Resolved,2025-12-09,Safety and Emergency
+307,242,Billing Dispute,Customer disputes billed units for the month,2026-08-13,Medium,Resolved,2026-08-18,Billing
+308,271,Meter Issue,Meter display not working,2025-09-29,Medium,Resolved,2025-10-12,Metering
+309,16,Safety Hazard,Sparking from pole outside residence,2026-02-12,Low,Resolved,2026-02-21,Safety and Emergency
+310,180,Billing Dispute,Customer disputes billed units for the month,2025-12-08,Low,Resolved,2025-12-24,Billing
+311,180,Name Change,Request to transfer connection to new owner,2026-01-05,Medium,Resolved,2026-01-07,Customer Services
+312,314,Power Outage,Frequent tripping in the area,2026-05-05,Critical,In Progress,,Operations
+313,369,Meter Issue,Request for meter replacement,2025-12-19,High,In Progress,,Metering
+314,369,Load Enhancement,Request to increase sanctioned load,2026-03-26,Medium,Resolved,2026-04-01,New Connections
+315,308,Load Enhancement,Request to increase sanctioned load,2026-05-09,Medium,Resolved,2026-05-30,New Connections
+316,339,Load Enhancement,Request to increase sanctioned load,2025-09-16,Critical,Pending,,New Connections
+317,339,Load Enhancement,Request to increase sanctioned load,2026-08-18,Critical,Resolved,2026-09-05,New Connections
+318,417,Billing Dispute,Customer disputes billed units for the month,2026-04-26,High,Resolved,2026-04-28,Billing
+319,227,Load Enhancement,Request to increase sanctioned load,2025-09-23,High,Resolved,2025-10-12,New Connections
+320,29,Voltage Fluctuation,Low voltage damaging appliances,2025-12-24,Critical,Resolved,2026-01-03,Operations
+321,29,Power Outage,Frequent tripping in the area,2026-02-02,High,Pending,,Operations
+322,29,Voltage Fluctuation,Low voltage damaging appliances,2025-11-05,Critical,Resolved,2025-11-22,Operations
+323,179,Billing Dispute,Bill received is significantly higher than usual,2026-05-27,Medium,Resolved,2026-06-13,Billing
+324,179,Power Outage,Frequent tripping in the area,2026-03-04,Low,Resolved,2026-03-15,Operations
+325,205,Power Outage,No electricity supply at premises,2026-06-23,Medium,In Progress,,Operations
+326,205,Meter Issue,Meter display not working,2026-02-16,Critical,Resolved,2026-03-05,Metering
+327,216,New Connection,Follow up on pending new connection application,2026-05-24,Medium,Resolved,2026-06-13,New Connections
+328,216,Safety Hazard,Sparking from pole outside residence,2026-08-17,Medium,Pending,,Safety and Emergency
+329,216,Name Change,Request to transfer connection to new owner,2026-02-24,Medium,In Progress,,Customer Services
+330,404,Safety Hazard,Sparking from pole outside residence,2025-09-25,Critical,Resolved,2025-10-12,Safety and Emergency
+331,404,Safety Hazard,Sparking from pole outside residence,2026-07-28,High,Resolved,2026-08-12,Safety and Emergency
+332,342,Name Change,Request to transfer connection to new owner,2025-12-28,High,Pending,,Customer Services
+333,342,Power Outage,No electricity supply at premises,2026-04-26,Critical,In Progress,,Operations
+334,342,Power Outage,No electricity supply at premises,2026-08-21,Low,In Progress,,Operations
+335,388,Billing Dispute,Bill received is significantly higher than usual,2026-06-27,Critical,Pending,,Billing
+336,388,New Connection,Follow up on pending new connection application,2025-09-18,High,Pending,,New Connections
+337,388,Name Change,Request to transfer connection to new owner,2025-09-26,High,Resolved,2025-10-16,Customer Services
+338,386,Safety Hazard,Loose wire hanging near street,2026-06-17,Medium,Resolved,2026-07-08,Safety and Emergency
+339,2,Name Change,Request to transfer connection to new owner,2026-01-17,High,In Progress,,Customer Services
+340,2,Power Outage,No electricity supply at premises,2026-05-31,Critical,Resolved,2026-06-03,Operations
+341,2,Safety Hazard,Sparking from pole outside residence,2026-03-07,Medium,Resolved,2026-03-12,Safety and Emergency
+342,307,Safety Hazard,Sparking from pole outside residence,2025-11-02,Critical,Resolved,2025-11-04,Safety and Emergency
+343,307,Name Change,Request to transfer connection to new owner,2026-02-08,Critical,Resolved,2026-02-16,Customer Services
+344,307,Power Outage,Frequent tripping in the area,2026-07-09,High,Resolved,2026-07-30,Operations
+345,488,Load Enhancement,Request to increase sanctioned load,2025-12-01,Medium,Resolved,2025-12-10,New Connections
+346,270,Safety Hazard,Sparking from pole outside residence,2025-11-17,Low,Resolved,2025-11-24,Safety and Emergency
+347,283,Meter Issue,Meter display not working,2026-03-17,High,Resolved,2026-03-26,Metering
+348,283,Power Outage,No electricity supply at premises,2025-11-29,Low,Escalated,,Operations
+349,283,Safety Hazard,Sparking from pole outside residence,2025-09-06,Low,Pending,,Safety and Emergency
+350,403,Power Outage,Frequent tripping in the area,2025-12-12,Low,Resolved,2025-12-26,Operations
+351,403,Billing Dispute,Customer disputes billed units for the month,2026-06-27,Medium,In Progress,,Billing
+352,403,Safety Hazard,Loose wire hanging near street,2025-09-05,Low,Resolved,2025-09-15,Safety and Emergency
+353,474,Safety Hazard,Sparking from pole outside residence,2026-05-30,Medium,Escalated,,Safety and Emergency
+354,474,Safety Hazard,Loose wire hanging near street,2025-10-27,High,Resolved,2025-11-10,Safety and Emergency
+355,474,Power Outage,Frequent tripping in the area,2026-04-28,High,In Progress,,Operations
+356,165,Billing Dispute,Customer disputes billed units for the month,2026-05-30,Low,Resolved,2026-06-08,Billing
+357,165,Safety Hazard,Sparking from pole outside residence,2026-06-14,Critical,Resolved,2026-07-04,Safety and Emergency
+358,165,Billing Dispute,Customer disputes billed units for the month,2026-02-09,Low,Resolved,2026-02-24,Billing
+359,365,Power Outage,Frequent tripping in the area,2025-12-10,Low,In Progress,,Operations
+360,365,Billing Dispute,Bill received is significantly higher than usual,2025-12-18,Low,Resolved,2025-12-29,Billing
+361,343,Power Outage,Frequent tripping in the area,2026-06-30,Medium,In Progress,,Operations
+362,343,Meter Issue,Meter display not working,2025-09-29,Critical,Resolved,2025-10-09,Metering
+363,343,Name Change,Request to transfer connection to new owner,2026-07-07,Medium,In Progress,,Customer Services
+364,153,Billing Dispute,Bill received is significantly higher than usual,2025-11-08,Low,In Progress,,Billing
+365,153,Name Change,Request to transfer connection to new owner,2026-01-08,Critical,Resolved,2026-01-09,Customer Services
+366,153,Safety Hazard,Loose wire hanging near street,2026-01-02,High,In Progress,,Safety and Emergency
+367,424,Billing Dispute,Bill received is significantly higher than usual,2025-09-15,Critical,Pending,,Billing
+368,320,Safety Hazard,Sparking from pole outside residence,2025-09-13,High,Escalated,,Safety and Emergency
+369,100,Safety Hazard,Sparking from pole outside residence,2025-11-02,Medium,Resolved,2025-11-03,Safety and Emergency
+370,100,New Connection,Follow up on pending new connection application,2026-01-15,Low,Resolved,2026-01-22,New Connections
+371,437,Name Change,Request to transfer connection to new owner,2026-01-18,Critical,Resolved,2026-01-25,Customer Services
+372,452,Meter Issue,Meter display not working,2025-11-26,High,Resolved,2025-12-05,Metering
+373,452,Power Outage,Frequent tripping in the area,2026-02-28,Medium,Escalated,,Operations
+374,452,New Connection,Follow up on pending new connection application,2025-09-03,Low,In Progress,,New Connections
+375,62,Power Outage,No electricity supply at premises,2026-04-01,Critical,Resolved,2026-04-15,Operations
+376,62,Billing Dispute,Customer disputes billed units for the month,2026-02-26,Medium,Escalated,,Billing
+377,62,Name Change,Request to transfer connection to new owner,2026-07-05,Medium,In Progress,,Customer Services
+378,278,Name Change,Request to transfer connection to new owner,2026-08-07,High,Resolved,2026-08-11,Customer Services
+379,356,Billing Dispute,Bill received is significantly higher than usual,2026-07-02,Critical,Resolved,2026-07-05,Billing
+380,356,Safety Hazard,Loose wire hanging near street,2026-07-24,Low,Resolved,2026-07-28,Safety and Emergency
+381,356,Meter Issue,Meter display not working,2026-02-18,Low,In Progress,,Metering
+382,273,Safety Hazard,Loose wire hanging near street,2026-02-27,Medium,Resolved,2026-03-20,Safety and Emergency
+383,69,Power Outage,Frequent tripping in the area,2026-08-20,High,Resolved,2026-08-22,Operations
+384,279,Billing Dispute,Customer disputes billed units for the month,2026-07-25,Critical,In Progress,,Billing
+385,279,Power Outage,Frequent tripping in the area,2026-05-19,High,Resolved,2026-05-23,Operations
+386,467,Power Outage,No electricity supply at premises,2026-08-15,Medium,Resolved,2026-08-19,Operations
+387,160,Billing Dispute,Bill received is significantly higher than usual,2026-01-11,High,Resolved,2026-01-26,Billing
+388,48,New Connection,Follow up on pending new connection application,2026-08-10,Medium,Resolved,2026-08-12,New Connections
+389,48,Meter Issue,Request for meter replacement,2025-09-27,High,Escalated,,Metering
+390,48,Power Outage,Frequent tripping in the area,2026-02-03,Low,Resolved,2026-02-19,Operations
+391,398,Power Outage,No electricity supply at premises,2026-07-08,Medium,In Progress,,Operations
+392,237,Power Outage,No electricity supply at premises,2026-08-19,Critical,Resolved,2026-08-25,Operations
+393,237,Meter Issue,Meter display not working,2026-04-09,Critical,Escalated,,Metering
+394,432,Power Outage,Frequent tripping in the area,2026-05-07,High,Resolved,2026-05-08,Operations
+395,133,Name Change,Request to transfer connection to new owner,2026-03-12,Medium,In Progress,,Customer Services
+396,495,Power Outage,Frequent tripping in the area,2025-09-18,High,Resolved,2025-09-28,Operations
+397,495,Power Outage,No electricity supply at premises,2026-01-03,Medium,Resolved,2026-01-09,Operations
+398,98,Meter Issue,Meter display not working,2026-01-12,Critical,In Progress,,Metering
+399,98,Meter Issue,Request for meter replacement,2025-12-28,Medium,Pending,,Metering
+400,98,Safety Hazard,Loose wire hanging near street,2026-02-04,Medium,Resolved,2026-02-24,Safety and Emergency
+401,211,Power Outage,Frequent tripping in the area,2026-05-15,High,Pending,,Operations
+402,211,Meter Issue,Request for meter replacement,2026-06-15,Medium,Resolved,2026-07-02,Metering
+403,241,Safety Hazard,Sparking from pole outside residence,2026-05-17,Critical,In Progress,,Safety and Emergency
+404,177,Power Outage,Frequent tripping in the area,2026-01-26,High,Escalated,,Operations
+405,177,Voltage Fluctuation,Low voltage damaging appliances,2026-07-19,Low,Resolved,2026-07-25,Operations
+406,325,Voltage Fluctuation,Low voltage damaging appliances,2025-10-24,Medium,Resolved,2025-10-31,Operations
+407,325,Meter Issue,Request for meter replacement,2026-02-04,Low,Resolved,2026-02-19,Metering
+408,238,New Connection,Follow up on pending new connection application,2025-11-07,Medium,In Progress,,New Connections
+409,225,Power Outage,No electricity supply at premises,2026-07-05,High,Resolved,2026-07-25,Operations
+410,225,Meter Issue,Request for meter replacement,2026-01-08,High,In Progress,,Metering
+411,225,Name Change,Request to transfer connection to new owner,2026-08-07,Critical,Resolved,2026-08-21,Customer Services
+412,461,Meter Issue,Request for meter replacement,2026-01-12,High,Pending,,Metering
+413,461,Billing Dispute,Bill received is significantly higher than usual,2026-08-19,Low,Resolved,2026-09-07,Billing
+414,461,Load Enhancement,Request to increase sanctioned load,2026-04-02,Medium,Resolved,2026-04-08,New Connections
+415,111,Safety Hazard,Loose wire hanging near street,2026-08-12,Medium,Resolved,2026-08-26,Safety and Emergency
+416,443,Meter Issue,Request for meter replacement,2026-01-25,Medium,Resolved,2026-01-31,Metering
+417,443,Voltage Fluctuation,Low voltage damaging appliances,2025-12-02,High,Resolved,2025-12-09,Operations
+418,128,Voltage Fluctuation,Low voltage damaging appliances,2026-04-30,Critical,In Progress,,Operations
+419,128,Billing Dispute,Customer disputes billed units for the month,2026-01-24,Low,Pending,,Billing
+420,128,Billing Dispute,Customer disputes billed units for the month,2025-09-06,Medium,Resolved,2025-09-14,Billing
+421,318,Billing Dispute,Customer disputes billed units for the month,2025-11-23,High,Resolved,2025-12-09,Billing
+422,318,Voltage Fluctuation,Low voltage damaging appliances,2026-05-30,High,Resolved,2026-06-01,Operations
+423,318,Power Outage,No electricity supply at premises,2026-02-18,Critical,Resolved,2026-02-28,Operations
+424,397,New Connection,Follow up on pending new connection application,2025-09-21,Medium,Pending,,New Connections
+425,397,Meter Issue,Request for meter replacement,2026-03-21,Medium,In Progress,,Metering
+426,125,Safety Hazard,Sparking from pole outside residence,2026-05-04,Medium,Resolved,2026-05-20,Safety and Emergency
+427,125,Power Outage,Frequent tripping in the area,2025-09-04,Medium,Resolved,2025-09-22,Operations
+428,116,Safety Hazard,Loose wire hanging near street,2025-12-08,Medium,Pending,,Safety and Emergency
+429,72,Meter Issue,Meter display not working,2026-07-03,Medium,Resolved,2026-07-04,Metering
+430,148,New Connection,Follow up on pending new connection application,2025-11-06,High,Resolved,2025-11-09,New Connections
+431,148,Name Change,Request to transfer connection to new owner,2026-03-24,Critical,In Progress,,Customer Services
+432,220,Name Change,Request to transfer connection to new owner,2025-12-12,High,Resolved,2025-12-16,Customer Services
+433,220,Voltage Fluctuation,Low voltage damaging appliances,2026-07-18,Medium,Resolved,2026-08-04,Operations
+434,220,Voltage Fluctuation,Low voltage damaging appliances,2026-05-16,Critical,Resolved,2026-05-20,Operations
+435,445,Meter Issue,Request for meter replacement,2026-06-22,High,Resolved,2026-06-28,Metering
+436,445,Meter Issue,Request for meter replacement,2026-03-06,High,Resolved,2026-03-24,Metering
+437,445,Voltage Fluctuation,Low voltage damaging appliances,2026-04-14,Medium,Resolved,2026-04-28,Operations
+438,57,Billing Dispute,Bill received is significantly higher than usual,2025-12-31,Medium,Escalated,,Billing
+439,57,New Connection,Follow up on pending new connection application,2026-02-15,High,Resolved,2026-03-06,New Connections
+440,105,Billing Dispute,Bill received is significantly higher than usual,2026-03-11,High,In Progress,,Billing
+441,105,Meter Issue,Meter display not working,2026-06-06,Critical,Escalated,,Metering
+442,367,Name Change,Request to transfer connection to new owner,2026-01-14,Medium,Resolved,2026-01-31,Customer Services
+443,367,Power Outage,No electricity supply at premises,2026-05-14,Critical,Pending,,Operations
+444,103,Name Change,Request to transfer connection to new owner,2026-06-30,High,In Progress,,Customer Services
+445,103,Power Outage,No electricity supply at premises,2025-09-05,High,Resolved,2025-09-14,Operations
+446,103,Meter Issue,Request for meter replacement,2026-05-09,High,In Progress,,Metering
+447,107,Name Change,Request to transfer connection to new owner,2026-01-13,Low,In Progress,,Customer Services
+448,107,Name Change,Request to transfer connection to new owner,2025-10-20,High,Resolved,2025-10-29,Customer Services
+449,259,Billing Dispute,Bill received is significantly higher than usual,2026-05-06,Medium,Resolved,2026-05-08,Billing
+450,259,Meter Issue,Meter display not working,2025-10-29,High,Resolved,2025-11-09,Metering
+451,259,Billing Dispute,Customer disputes billed units for the month,2026-08-08,Medium,Escalated,,Billing
+452,117,Load Enhancement,Request to increase sanctioned load,2025-09-16,High,Resolved,2025-09-29,New Connections
+453,401,Voltage Fluctuation,Low voltage damaging appliances,2026-01-20,Critical,Resolved,2026-02-10,Operations
+454,401,Name Change,Request to transfer connection to new owner,2026-03-25,High,Pending,,Customer Services
+455,451,New Connection,Follow up on pending new connection application,2025-12-23,Critical,In Progress,,New Connections
+456,451,Power Outage,Frequent tripping in the area,2025-10-14,Medium,Resolved,2025-11-01,Operations
+457,138,Billing Dispute,Customer disputes billed units for the month,2025-10-12,Critical,Resolved,2025-10-24,Billing
+458,138,Voltage Fluctuation,Low voltage damaging appliances,2026-07-16,Critical,Resolved,2026-07-29,Operations
+459,138,Meter Issue,Meter display not working,2026-07-17,Medium,Resolved,2026-07-22,Metering
+460,214,Safety Hazard,Sparking from pole outside residence,2026-03-11,Medium,Pending,,Safety and Emergency
+461,214,New Connection,Follow up on pending new connection application,2026-01-11,Low,Resolved,2026-01-18,New Connections
+462,60,Power Outage,No electricity supply at premises,2025-12-08,Medium,Resolved,2025-12-21,Operations
+463,60,Billing Dispute,Bill received is significantly higher than usual,2025-11-13,Critical,Resolved,2025-11-25,Billing
+464,243,Meter Issue,Meter display not working,2026-08-19,High,Resolved,2026-08-31,Metering
+465,243,Load Enhancement,Request to increase sanctioned load,2026-06-04,Medium,Resolved,2026-06-10,New Connections
+466,106,Power Outage,Frequent tripping in the area,2026-03-14,Low,In Progress,,Operations
+467,202,Billing Dispute,Customer disputes billed units for the month,2026-01-30,Medium,Resolved,2026-02-10,Billing
+468,202,Safety Hazard,Loose wire hanging near street,2026-07-09,Medium,In Progress,,Safety and Emergency
+469,17,Voltage Fluctuation,Low voltage damaging appliances,2025-11-22,High,Escalated,,Operations
+470,192,Load Enhancement,Request to increase sanctioned load,2026-01-20,Medium,Resolved,2026-02-10,New Connections
+471,192,Name Change,Request to transfer connection to new owner,2026-07-02,Medium,In Progress,,Customer Services
+472,192,Billing Dispute,Customer disputes billed units for the month,2026-06-09,Medium,In Progress,,Billing
+473,78,Name Change,Request to transfer connection to new owner,2026-01-04,High,Pending,,Customer Services
+474,262,Safety Hazard,Sparking from pole outside residence,2026-04-01,Low,Resolved,2026-04-07,Safety and Emergency
+475,262,Meter Issue,Request for meter replacement,2026-07-28,High,Resolved,2026-08-05,Metering
+476,262,New Connection,Follow up on pending new connection application,2026-04-16,High,In Progress,,New Connections
+477,30,Name Change,Request to transfer connection to new owner,2026-03-23,Medium,Resolved,2026-04-05,Customer Services
+478,99,Safety Hazard,Loose wire hanging near street,2026-08-19,Medium,Pending,,Safety and Emergency
+479,99,Meter Issue,Request for meter replacement,2025-12-25,Medium,In Progress,,Metering
+480,213,Power Outage,Frequent tripping in the area,2026-06-16,Critical,Resolved,2026-06-17,Operations
+481,45,Power Outage,Frequent tripping in the area,2026-05-01,Medium,Pending,,Operations
+482,341,Billing Dispute,Bill received is significantly higher than usual,2025-10-29,Medium,Escalated,,Billing
+483,341,Name Change,Request to transfer connection to new owner,2026-06-24,High,Resolved,2026-07-05,Customer Services
+484,341,Safety Hazard,Sparking from pole outside residence,2026-02-11,Medium,In Progress,,Safety and Emergency
+485,19,Name Change,Request to transfer connection to new owner,2025-10-23,Low,Escalated,,Customer Services
+486,19,Power Outage,No electricity supply at premises,2026-03-29,High,Escalated,,Operations
+487,19,Safety Hazard,Loose wire hanging near street,2025-10-14,Medium,Resolved,2025-10-23,Safety and Emergency
+488,494,Power Outage,Frequent tripping in the area,2026-05-27,Critical,Resolved,2026-06-13,Operations
+489,494,Safety Hazard,Loose wire hanging near street,2025-09-01,Medium,In Progress,,Safety and Emergency
+490,415,Meter Issue,Request for meter replacement,2026-03-31,Medium,Resolved,2026-04-03,Metering
+491,415,Power Outage,Frequent tripping in the area,2025-09-04,Low,In Progress,,Operations
+492,327,Billing Dispute,Customer disputes billed units for the month,2026-05-10,Medium,In Progress,,Billing
+493,327,Load Enhancement,Request to increase sanctioned load,2026-05-14,Critical,Resolved,2026-05-18,New Connections
+494,327,Meter Issue,Meter display not working,2026-04-12,Critical,Resolved,2026-04-23,Metering
+495,145,Voltage Fluctuation,Low voltage damaging appliances,2026-06-21,Medium,Pending,,Operations
+496,97,Billing Dispute,Bill received is significantly higher than usual,2025-09-20,High,Resolved,2025-09-21,Billing
+497,97,Safety Hazard,Loose wire hanging near street,2026-02-22,High,Resolved,2026-03-12,Safety and Emergency
+498,97,Power Outage,Frequent tripping in the area,2026-04-03,Critical,Resolved,2026-04-10,Operations
+499,402,Power Outage,Frequent tripping in the area,2026-03-22,Medium,Resolved,2026-04-03,Operations
+500,402,Name Change,Request to transfer connection to new owner,2026-07-27,Critical,Resolved,2026-08-12,Customer Services
+501,402,Power Outage,Frequent tripping in the area,2025-11-19,Critical,Resolved,2025-12-07,Operations
+502,254,Voltage Fluctuation,Low voltage damaging appliances,2026-04-12,Medium,Resolved,2026-04-22,Operations
+503,254,Voltage Fluctuation,Low voltage damaging appliances,2026-02-08,Medium,Resolved,2026-02-15,Operations
+504,420,Power Outage,Frequent tripping in the area,2026-01-30,Medium,In Progress,,Operations
+505,420,Power Outage,No electricity supply at premises,2026-05-31,Medium,Pending,,Operations
+506,420,Power Outage,Frequent tripping in the area,2026-07-11,Low,Escalated,,Operations
+507,302,Voltage Fluctuation,Low voltage damaging appliances,2025-10-24,Medium,In Progress,,Operations
+508,256,Meter Issue,Meter display not working,2025-10-19,High,Resolved,2025-10-24,Metering
+509,207,Safety Hazard,Sparking from pole outside residence,2026-03-07,Medium,Resolved,2026-03-23,Safety and Emergency
+510,207,Power Outage,No electricity supply at premises,2026-05-03,High,In Progress,,Operations
+511,207,Safety Hazard,Loose wire hanging near street,2026-07-23,Medium,In Progress,,Safety and Emergency
+512,296,Safety Hazard,Loose wire hanging near street,2026-06-28,Medium,Resolved,2026-07-01,Safety and Emergency
+513,110,Meter Issue,Request for meter replacement,2026-07-13,Medium,In Progress,,Metering
+514,110,Safety Hazard,Sparking from pole outside residence,2026-02-27,Critical,Resolved,2026-03-11,Safety and Emergency

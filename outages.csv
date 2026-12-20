@@ -1,0 +1,337 @@
+outage_id,area,feeder_name,outage_type,start_time,expected_restoration,actual_restoration,outage_status,affected_customers,reason
+1,Gulshan-e-Iqbal,GULSHA-9,Fault,2026-08-04 07:00:00,2026-08-04 11:02:00,2026-08-04 12:01:00,Restored,5293,Transformer failure
+2,Gulshan-e-Iqbal,GULSHA-1,Fault,2026-08-19 14:15:00,2026-08-19 16:21:00,2026-08-19 16:20:00,Restored,8799,Underground cable fault
+3,Gulshan-e-Iqbal,GULSHA-12,Grid Trip,2026-08-08 14:00:00,2026-08-08 15:32:00,2026-08-08 15:57:00,Restored,3494,Grid station tripping due to system disturbance
+4,Gulshan-e-Iqbal,GULSHA-10,Grid Trip,2026-08-09 12:45:00,2026-08-09 14:10:00,2026-08-09 14:03:00,Restored,5833,Grid station tripping due to system disturbance
+5,Gulshan-e-Iqbal,GULSHA-4,Load Management,2026-08-02 01:45:00,2026-08-02 03:06:00,2026-08-02 04:02:00,Restored,4865,Scheduled load management on high loss feeder
+6,Gulshan-e-Iqbal,GULSHA-7,Fault,2026-08-26 04:00:00,2026-08-26 07:29:00,2026-08-26 08:13:00,Restored,3307,PMT burnt
+7,Gulshan-e-Iqbal,GULSHA-2,Planned Maintenance,2026-08-09 10:30:00,2026-08-09 12:47:00,2026-08-09 13:01:00,Restored,842,Scheduled maintenance of feeder equipment
+8,Gulshan-e-Iqbal,GULSHA-5,Fault,2026-08-16 04:30:00,2026-08-16 08:28:00,2026-08-16 09:12:00,Restored,1003,HT line fault
+9,Gulshan-e-Iqbal,GULSHA-12,Fault,2026-08-21 06:15:00,2026-08-21 13:14:00,2026-08-21 13:12:00,Restored,1102,Underground cable fault
+10,Gulshan-e-Iqbal,GULSHA-10,Grid Trip,2026-08-15 22:30:00,2026-08-16 00:20:00,2026-08-16 01:09:00,Restored,7954,Grid station tripping due to system disturbance
+11,Gulshan-e-Iqbal,GULSHA-3,Load Management,2026-08-10 07:15:00,2026-08-10 11:08:00,2026-08-10 11:20:00,Restored,8626,Scheduled load management on high loss feeder
+12,Gulshan-e-Iqbal,GULSHA-11,Planned Maintenance,2026-08-13 00:30:00,2026-08-13 05:12:00,2026-08-13 05:03:00,Restored,8479,Scheduled maintenance of feeder equipment
+13,Gulistan-e-Johar,GULIST-10,Grid Trip,2026-08-16 17:00:00,2026-08-16 17:53:00,2026-08-16 18:57:00,Restored,4472,Grid station tripping due to system disturbance
+14,Gulistan-e-Johar,GULIST-7,Grid Trip,2026-08-17 08:15:00,2026-08-17 10:41:00,2026-08-17 10:53:00,Restored,4047,Grid station tripping due to system disturbance
+15,Gulistan-e-Johar,GULIST-6,Planned Maintenance,2026-08-05 02:00:00,2026-08-05 06:01:00,2026-08-05 06:13:00,Restored,7274,Scheduled maintenance of feeder equipment
+16,Gulistan-e-Johar,GULIST-10,Fault,2026-08-20 01:30:00,2026-08-20 05:48:00,2026-08-20 06:33:00,Restored,8710,PMT burnt
+17,Gulistan-e-Johar,GULIST-9,Fault,2026-08-05 21:30:00,2026-08-05 23:32:00,2026-08-05 23:43:00,Restored,3625,Underground cable fault
+18,Gulistan-e-Johar,GULIST-9,Load Management,2026-08-10 17:15:00,2026-08-10 19:56:00,2026-08-10 20:05:00,Restored,3887,Scheduled load management on high loss feeder
+19,Gulistan-e-Johar,GULIST-5,Fault,2026-08-06 01:45:00,2026-08-06 06:16:00,2026-08-06 07:08:00,Restored,4054,HT line fault
+20,Gulistan-e-Johar,GULIST-12,Planned Maintenance,2026-08-12 03:45:00,2026-08-12 06:19:00,2026-08-12 07:01:00,Restored,5706,Scheduled maintenance of feeder equipment
+21,Gulistan-e-Johar,GULIST-11,Planned Maintenance,2026-08-04 05:15:00,2026-08-04 10:31:00,2026-08-04 11:40:00,Restored,4387,Scheduled maintenance of feeder equipment
+22,DHA Phase 5,DHA-7,Fault,2026-08-12 15:45:00,2026-08-12 19:59:00,2026-08-12 20:55:00,Restored,3353,Underground cable fault
+23,DHA Phase 5,DHA-7,Load Management,2026-08-04 20:30:00,2026-08-04 21:35:00,2026-08-04 23:08:00,Restored,5524,Scheduled load management on high loss feeder
+24,DHA Phase 5,DHA-10,Fault,2026-08-24 15:45:00,2026-08-24 18:47:00,2026-08-24 19:08:00,Restored,2365,Underground cable fault
+25,DHA Phase 5,DHA-12,Fault,2026-08-25 08:45:00,2026-08-25 15:28:00,2026-08-25 15:09:00,Restored,3514,Underground cable fault
+26,DHA Phase 5,DHA-3,Load Management,2026-08-23 08:00:00,2026-08-23 10:14:00,2026-08-23 10:58:00,Restored,395,Scheduled load management on high loss feeder
+27,DHA Phase 5,DHA-2,Grid Trip,2026-08-06 05:30:00,2026-08-06 07:19:00,2026-08-06 08:37:00,Restored,8154,Grid station tripping due to system disturbance
+28,DHA Phase 5,DHA-6,Grid Trip,2026-08-20 01:00:00,2026-08-20 03:16:00,2026-08-20 04:31:00,Restored,3546,Grid station tripping due to system disturbance
+29,DHA Phase 5,DHA-12,Planned Maintenance,2026-08-03 21:00:00,2026-08-04 01:02:00,2026-08-04 01:01:00,Restored,7552,Scheduled maintenance of feeder equipment
+30,DHA Phase 5,DHA-10,Grid Trip,2026-08-26 19:30:00,2026-08-26 20:17:00,2026-08-26 21:42:00,Restored,6603,Grid station tripping due to system disturbance
+31,DHA Phase 6,DHA-7,Fault,2026-08-02 19:15:00,2026-08-03 01:09:00,2026-08-03 00:46:00,Restored,6941,HT line fault
+32,DHA Phase 6,DHA-12,Load Management,2026-08-01 02:45:00,2026-08-01 04:45:00,2026-08-01 05:20:00,Restored,7324,Scheduled load management on high loss feeder
+33,DHA Phase 6,DHA-8,Planned Maintenance,2026-08-21 11:45:00,2026-08-21 17:44:00,2026-08-21 18:46:00,Restored,6233,Scheduled maintenance of feeder equipment
+34,DHA Phase 6,DHA-12,Load Management,2026-08-23 15:30:00,2026-08-23 18:30:00,2026-08-23 19:50:00,Restored,5309,Scheduled load management on high loss feeder
+35,DHA Phase 6,DHA-4,Fault,2026-08-01 17:45:00,2026-08-01 23:40:00,2026-08-02 00:34:00,Restored,2170,Underground cable fault
+36,DHA Phase 6,DHA-8,Planned Maintenance,2026-08-09 19:30:00,2026-08-09 23:05:00,2026-08-09 23:58:00,Restored,4104,Scheduled maintenance of feeder equipment
+37,DHA Phase 6,DHA-7,Load Management,2026-08-26 04:00:00,2026-08-26 05:46:00,2026-08-26 06:50:00,Restored,6399,Scheduled load management on high loss feeder
+38,Clifton Block 2,CLIFTO-3,Fault,2026-08-08 09:00:00,2026-08-08 14:29:00,2026-08-08 16:01:00,Restored,4188,Transformer failure
+39,Clifton Block 2,CLIFTO-3,Grid Trip,2026-08-16 06:30:00,2026-08-16 08:49:00,2026-08-16 08:24:00,Restored,7025,Grid station tripping due to system disturbance
+40,Clifton Block 2,CLIFTO-12,Planned Maintenance,2026-08-09 16:45:00,2026-08-09 19:12:00,2026-08-09 18:51:00,Restored,8737,Scheduled maintenance of feeder equipment
+41,Clifton Block 2,CLIFTO-7,Load Management,2026-08-26 08:00:00,2026-08-26 09:01:00,2026-08-26 09:03:00,Restored,4514,Scheduled load management on high loss feeder
+42,Clifton Block 2,CLIFTO-7,Load Management,2026-08-08 02:45:00,2026-08-08 06:27:00,2026-08-08 06:25:00,Restored,2621,Scheduled load management on high loss feeder
+43,Clifton Block 2,CLIFTO-1,Fault,2026-08-23 15:00:00,2026-08-23 17:28:00,2026-08-23 17:09:00,Restored,1267,Underground cable fault
+44,Clifton Block 2,CLIFTO-2,Planned Maintenance,2026-08-08 00:45:00,2026-08-08 05:43:00,2026-08-08 05:55:00,Restored,4905,Scheduled maintenance of feeder equipment
+45,Clifton Block 2,CLIFTO-9,Load Management,2026-08-22 18:30:00,2026-08-22 21:12:00,2026-08-22 20:48:00,Restored,8337,Scheduled load management on high loss feeder
+46,Clifton Block 2,CLIFTO-10,Planned Maintenance,2026-08-23 20:15:00,2026-08-23 22:37:00,2026-08-23 22:35:00,Restored,2741,Scheduled maintenance of feeder equipment
+47,Clifton Block 2,CLIFTO-10,Fault,2026-08-09 11:15:00,2026-08-09 15:02:00,2026-08-09 14:42:00,Restored,2607,HT line fault
+48,Clifton Block 2,CLIFTO-4,Fault,2026-08-15 01:00:00,2026-08-15 07:13:00,2026-08-15 07:31:00,Restored,5245,HT line fault
+49,Clifton Block 2,CLIFTO-3,Load Management,2026-08-23 13:45:00,2026-08-23 16:50:00,2026-08-23 18:06:00,Restored,781,Scheduled load management on high loss feeder
+50,Clifton Block 2,CLIFTO-1,Grid Trip,2026-08-17 11:00:00,2026-08-17 13:19:00,2026-08-17 12:57:00,Restored,2583,Grid station tripping due to system disturbance
+51,Clifton Block 8,CLIFTO-7,Grid Trip,2026-08-17 07:30:00,2026-08-17 09:31:00,2026-08-17 09:21:00,Restored,1280,Grid station tripping due to system disturbance
+52,Clifton Block 8,CLIFTO-7,Fault,2026-08-27 17:15:00,2026-08-27 19:56:00,,Scheduled,2403,HT line fault
+53,Clifton Block 8,CLIFTO-8,Planned Maintenance,2026-08-23 12:15:00,2026-08-23 15:04:00,2026-08-23 16:34:00,Restored,6320,Scheduled maintenance of feeder equipment
+54,Clifton Block 8,CLIFTO-7,Grid Trip,2026-08-09 17:30:00,2026-08-09 19:20:00,2026-08-09 20:18:00,Restored,7442,Grid station tripping due to system disturbance
+55,Clifton Block 8,CLIFTO-4,Planned Maintenance,2026-08-17 03:00:00,2026-08-17 08:52:00,2026-08-17 08:45:00,Restored,1914,Scheduled maintenance of feeder equipment
+56,Clifton Block 8,CLIFTO-9,Load Management,2026-08-14 14:30:00,2026-08-14 16:17:00,2026-08-14 16:48:00,Restored,283,Scheduled load management on high loss feeder
+57,Clifton Block 8,CLIFTO-6,Load Management,2026-08-05 22:15:00,2026-08-06 02:12:00,2026-08-06 01:56:00,Restored,2489,Scheduled load management on high loss feeder
+58,Clifton Block 8,CLIFTO-9,Fault,2026-08-09 15:45:00,2026-08-09 17:16:00,2026-08-09 18:06:00,Restored,4585,HT line fault
+59,North Nazimabad,NORTH-3,Planned Maintenance,2026-08-23 07:15:00,2026-08-23 11:08:00,2026-08-23 11:47:00,Restored,2385,Scheduled maintenance of feeder equipment
+60,North Nazimabad,NORTH-8,Planned Maintenance,2026-08-25 20:30:00,2026-08-26 00:40:00,2026-08-26 01:13:00,Restored,3246,Scheduled maintenance of feeder equipment
+61,North Nazimabad,NORTH-12,Load Management,2026-08-26 08:00:00,2026-08-26 09:16:00,2026-08-26 09:48:00,Restored,7188,Scheduled load management on high loss feeder
+62,North Nazimabad,NORTH-1,Grid Trip,2026-08-13 15:45:00,2026-08-13 16:31:00,2026-08-13 18:04:00,Restored,365,Grid station tripping due to system disturbance
+63,North Nazimabad,NORTH-11,Load Management,2026-08-15 06:45:00,2026-08-15 10:23:00,2026-08-15 11:16:00,Restored,782,Scheduled load management on high loss feeder
+64,North Nazimabad,NORTH-4,Fault,2026-08-10 00:45:00,2026-08-10 05:50:00,2026-08-10 06:14:00,Restored,3405,Underground cable fault
+65,North Nazimabad,NORTH-12,Fault,2026-08-19 21:15:00,2026-08-20 00:42:00,2026-08-20 02:01:00,Restored,7830,Transformer failure
+66,North Nazimabad,NORTH-9,Grid Trip,2026-08-02 11:00:00,2026-08-02 12:30:00,2026-08-02 13:18:00,Restored,2163,Grid station tripping due to system disturbance
+67,North Nazimabad,NORTH-4,Load Management,2026-08-06 16:15:00,2026-08-06 18:30:00,2026-08-06 19:59:00,Restored,3084,Scheduled load management on high loss feeder
+68,North Nazimabad,NORTH-9,Load Management,2026-08-24 11:15:00,2026-08-24 14:17:00,2026-08-24 14:35:00,Restored,3730,Scheduled load management on high loss feeder
+69,North Nazimabad,NORTH-11,Fault,2026-08-01 23:00:00,2026-08-02 05:40:00,2026-08-02 05:17:00,Restored,1914,Transformer failure
+70,North Nazimabad,NORTH-5,Fault,2026-08-01 01:45:00,2026-08-01 03:50:00,2026-08-01 04:06:00,Restored,4981,Transformer failure
+71,Nazimabad,NAZIMA-6,Fault,2026-08-10 16:00:00,2026-08-10 20:07:00,2026-08-10 21:08:00,Restored,5819,PMT burnt
+72,Nazimabad,NAZIMA-11,Fault,2026-08-16 16:45:00,2026-08-16 20:41:00,2026-08-16 21:18:00,Restored,953,HT line fault
+73,Nazimabad,NAZIMA-3,Fault,2026-08-24 09:15:00,2026-08-24 12:03:00,2026-08-24 13:02:00,Restored,470,Underground cable fault
+74,Nazimabad,NAZIMA-11,Grid Trip,2026-08-15 03:00:00,2026-08-15 04:22:00,2026-08-15 04:23:00,Restored,2352,Grid station tripping due to system disturbance
+75,Nazimabad,NAZIMA-8,Load Management,2026-08-20 21:00:00,2026-08-20 22:21:00,2026-08-20 23:05:00,Restored,3702,Scheduled load management on high loss feeder
+76,Nazimabad,NAZIMA-1,Load Management,2026-08-23 13:00:00,2026-08-23 16:27:00,2026-08-23 17:25:00,Restored,7382,Scheduled load management on high loss feeder
+77,Federal B Area,FEDERA-9,Load Management,2026-08-25 15:15:00,2026-08-25 17:56:00,2026-08-25 18:05:00,Restored,4319,Scheduled load management on high loss feeder
+78,Federal B Area,FEDERA-9,Fault,2026-08-24 03:15:00,2026-08-24 08:15:00,2026-08-24 08:44:00,Restored,8840,Transformer failure
+79,Federal B Area,FEDERA-11,Planned Maintenance,2026-08-19 14:00:00,2026-08-19 16:58:00,2026-08-19 16:49:00,Restored,1400,Scheduled maintenance of feeder equipment
+80,Federal B Area,FEDERA-11,Fault,2026-08-05 05:00:00,2026-08-05 09:28:00,2026-08-05 09:13:00,Restored,3622,Transformer failure
+81,Federal B Area,FEDERA-1,Grid Trip,2026-08-17 09:15:00,2026-08-17 09:39:00,2026-08-17 10:07:00,Restored,6781,Grid station tripping due to system disturbance
+82,Federal B Area,FEDERA-12,Planned Maintenance,2026-08-08 09:45:00,2026-08-08 12:20:00,2026-08-08 13:31:00,Restored,6878,Scheduled maintenance of feeder equipment
+83,Malir Cantt,MALIR-6,Fault,2026-08-15 04:45:00,2026-08-15 09:23:00,2026-08-15 10:23:00,Restored,3483,PMT burnt
+84,Malir Cantt,MALIR-4,Load Management,2026-08-22 03:00:00,2026-08-22 04:51:00,2026-08-22 05:00:00,Restored,4362,Scheduled load management on high loss feeder
+85,Malir Cantt,MALIR-10,Load Management,2026-08-11 06:15:00,2026-08-11 10:02:00,2026-08-11 10:27:00,Restored,5177,Scheduled load management on high loss feeder
+86,Malir Cantt,MALIR-11,Fault,2026-08-15 00:15:00,2026-08-15 06:56:00,2026-08-15 08:06:00,Restored,7450,Transformer failure
+87,Malir Cantt,MALIR-8,Fault,2026-08-10 22:45:00,2026-08-11 03:02:00,2026-08-11 03:25:00,Restored,7477,HT line fault
+88,Malir Cantt,MALIR-8,Grid Trip,2026-08-08 01:45:00,2026-08-08 03:06:00,2026-08-08 04:25:00,Restored,7136,Grid station tripping due to system disturbance
+89,Malir Cantt,MALIR-9,Grid Trip,2026-08-26 00:45:00,2026-08-26 02:16:00,2026-08-26 02:02:00,Restored,3378,Grid station tripping due to system disturbance
+90,Malir Cantt,MALIR-5,Planned Maintenance,2026-08-16 16:30:00,2026-08-16 20:51:00,2026-08-16 20:52:00,Restored,2242,Scheduled maintenance of feeder equipment
+91,Malir Cantt,MALIR-2,Fault,2026-08-23 04:30:00,2026-08-23 07:04:00,2026-08-23 08:14:00,Restored,4782,Underground cable fault
+92,Malir Cantt,MALIR-7,Fault,2026-08-03 22:30:00,2026-08-04 01:03:00,2026-08-04 02:05:00,Restored,1705,HT line fault
+93,Malir Cantt,MALIR-10,Fault,2026-08-13 04:15:00,2026-08-13 05:41:00,2026-08-13 05:27:00,Restored,2009,PMT burnt
+94,Malir Cantt,MALIR-6,Fault,2026-08-26 15:15:00,2026-08-26 20:36:00,2026-08-26 21:29:00,Restored,4879,PMT burnt
+95,Malir City,MALIR-12,Load Management,2026-08-21 18:30:00,2026-08-21 19:39:00,2026-08-21 19:25:00,Restored,8388,Scheduled load management on high loss feeder
+96,Malir City,MALIR-5,Fault,2026-08-03 20:45:00,2026-08-04 00:46:00,2026-08-04 02:09:00,Restored,8396,PMT burnt
+97,Malir City,MALIR-10,Fault,2026-08-16 10:00:00,2026-08-16 11:56:00,2026-08-16 12:46:00,Restored,4270,Underground cable fault
+98,Malir City,MALIR-8,Grid Trip,2026-08-01 18:45:00,2026-08-01 20:36:00,2026-08-01 20:12:00,Restored,2371,Grid station tripping due to system disturbance
+99,Malir City,MALIR-1,Load Management,2026-08-14 13:45:00,2026-08-14 17:25:00,2026-08-14 18:27:00,Restored,5375,Scheduled load management on high loss feeder
+100,Malir City,MALIR-6,Fault,2026-08-12 07:15:00,2026-08-12 13:45:00,2026-08-12 14:31:00,Restored,6549,Transformer failure
+101,Malir City,MALIR-9,Load Management,2026-08-05 10:45:00,2026-08-05 13:18:00,2026-08-05 13:30:00,Restored,6381,Scheduled load management on high loss feeder
+102,Malir City,MALIR-7,Grid Trip,2026-08-07 04:15:00,2026-08-07 06:15:00,2026-08-07 05:54:00,Restored,4582,Grid station tripping due to system disturbance
+103,Malir City,MALIR-2,Load Management,2026-08-17 21:30:00,2026-08-17 22:56:00,2026-08-17 23:19:00,Restored,5821,Scheduled load management on high loss feeder
+104,Malir City,MALIR-9,Load Management,2026-08-12 10:45:00,2026-08-12 12:09:00,2026-08-12 13:28:00,Restored,2620,Scheduled load management on high loss feeder
+105,Malir City,MALIR-10,Grid Trip,2026-08-17 17:30:00,2026-08-17 19:15:00,2026-08-17 20:32:00,Restored,6511,Grid station tripping due to system disturbance
+106,Malir City,MALIR-4,Load Management,2026-08-11 08:15:00,2026-08-11 10:54:00,2026-08-11 10:59:00,Restored,2055,Scheduled load management on high loss feeder
+107,Malir City,MALIR-1,Load Management,2026-08-14 01:45:00,2026-08-14 04:55:00,2026-08-14 05:14:00,Restored,7777,Scheduled load management on high loss feeder
+108,Malir City,MALIR-6,Load Management,2026-08-21 06:15:00,2026-08-21 08:40:00,2026-08-21 08:48:00,Restored,6741,Scheduled load management on high loss feeder
+109,Malir City,MALIR-6,Fault,2026-08-24 07:45:00,2026-08-24 08:44:00,2026-08-24 08:55:00,Restored,4584,HT line fault
+110,Malir City,MALIR-7,Load Management,2026-08-02 20:00:00,2026-08-02 23:45:00,2026-08-03 00:01:00,Restored,1552,Scheduled load management on high loss feeder
+111,Malir City,MALIR-9,Planned Maintenance,2026-08-17 12:15:00,2026-08-17 16:32:00,2026-08-17 17:53:00,Restored,414,Scheduled maintenance of feeder equipment
+112,Malir City,MALIR-4,Fault,2026-08-26 02:00:00,2026-08-26 06:38:00,2026-08-26 07:47:00,Restored,3117,Transformer failure
+113,Malir City,MALIR-8,Load Management,2026-08-24 22:00:00,2026-08-25 00:00:00,2026-08-25 00:08:00,Restored,4228,Scheduled load management on high loss feeder
+114,Malir City,MALIR-9,Load Management,2026-08-10 03:45:00,2026-08-10 05:36:00,2026-08-10 05:23:00,Restored,4342,Scheduled load management on high loss feeder
+115,Malir City,MALIR-8,Fault,2026-08-07 22:00:00,2026-08-08 03:13:00,2026-08-08 04:44:00,Restored,8392,PMT burnt
+116,Malir City,MALIR-1,Load Management,2026-08-13 01:15:00,2026-08-13 03:50:00,2026-08-13 04:48:00,Restored,3912,Scheduled load management on high loss feeder
+117,Korangi Industrial Area,KORANG-4,Planned Maintenance,2026-08-14 22:15:00,2026-08-15 02:15:00,2026-08-15 03:11:00,Restored,4028,Scheduled maintenance of feeder equipment
+118,Korangi Industrial Area,KORANG-8,Fault,2026-08-20 18:30:00,2026-08-21 01:16:00,2026-08-21 02:46:00,Restored,1990,Transformer failure
+119,Korangi Industrial Area,KORANG-6,Load Management,2026-08-23 13:15:00,2026-08-23 16:40:00,2026-08-23 17:07:00,Restored,2634,Scheduled load management on high loss feeder
+120,Korangi Industrial Area,KORANG-1,Planned Maintenance,2026-08-13 21:15:00,2026-08-14 00:37:00,2026-08-14 01:54:00,Restored,1951,Scheduled maintenance of feeder equipment
+121,Korangi Industrial Area,KORANG-10,Fault,2026-08-15 13:15:00,2026-08-15 16:29:00,2026-08-15 17:22:00,Restored,3955,Underground cable fault
+122,Korangi Industrial Area,KORANG-1,Load Management,2026-08-07 04:45:00,2026-08-07 07:10:00,2026-08-07 07:11:00,Restored,3379,Scheduled load management on high loss feeder
+123,Korangi Industrial Area,KORANG-11,Fault,2026-08-04 03:00:00,2026-08-04 08:57:00,2026-08-04 10:05:00,Restored,5561,HT line fault
+124,Korangi Industrial Area,KORANG-3,Load Management,2026-08-03 09:15:00,2026-08-03 11:28:00,2026-08-03 11:39:00,Restored,6412,Scheduled load management on high loss feeder
+125,Korangi Industrial Area,KORANG-6,Grid Trip,2026-08-03 18:00:00,2026-08-03 18:43:00,2026-08-03 19:55:00,Restored,5408,Grid station tripping due to system disturbance
+126,Korangi No 5,KORANG-5,Load Management,2026-08-19 12:00:00,2026-08-19 13:33:00,2026-08-19 14:30:00,Restored,2144,Scheduled load management on high loss feeder
+127,Korangi No 5,KORANG-8,Load Management,2026-08-01 11:15:00,2026-08-01 12:38:00,2026-08-01 13:34:00,Restored,3160,Scheduled load management on high loss feeder
+128,Korangi No 5,KORANG-5,Fault,2026-08-05 17:30:00,2026-08-05 21:46:00,2026-08-05 21:35:00,Restored,1216,HT line fault
+129,Korangi No 5,KORANG-7,Planned Maintenance,2026-08-08 03:30:00,2026-08-08 05:44:00,2026-08-08 06:33:00,Restored,7754,Scheduled maintenance of feeder equipment
+130,Korangi No 5,KORANG-8,Load Management,2026-08-26 23:45:00,2026-08-27 01:26:00,2026-08-27 02:55:00,Restored,8466,Scheduled load management on high loss feeder
+131,Korangi No 5,KORANG-12,Grid Trip,2026-08-26 21:15:00,2026-08-26 22:32:00,2026-08-26 22:24:00,Restored,8336,Grid station tripping due to system disturbance
+132,Korangi No 5,KORANG-4,Load Management,2026-08-09 04:15:00,2026-08-09 05:22:00,2026-08-09 06:07:00,Restored,1528,Scheduled load management on high loss feeder
+133,Korangi No 5,KORANG-11,Load Management,2026-08-02 23:30:00,2026-08-03 02:49:00,2026-08-03 03:54:00,Restored,6273,Scheduled load management on high loss feeder
+134,Korangi No 5,KORANG-12,Grid Trip,2026-08-21 07:45:00,2026-08-21 08:16:00,2026-08-21 09:11:00,Restored,958,Grid station tripping due to system disturbance
+135,Korangi No 5,KORANG-3,Load Management,2026-08-26 07:00:00,2026-08-26 09:03:00,2026-08-26 09:29:00,Restored,2143,Scheduled load management on high loss feeder
+136,Korangi No 5,KORANG-10,Planned Maintenance,2026-08-13 13:45:00,2026-08-13 18:57:00,2026-08-13 20:30:00,Restored,7074,Scheduled maintenance of feeder equipment
+137,Korangi No 5,KORANG-2,Load Management,2026-08-22 23:15:00,2026-08-23 00:50:00,2026-08-23 01:30:00,Restored,3384,Scheduled load management on high loss feeder
+138,Korangi No 5,KORANG-10,Load Management,2026-08-27 18:15:00,2026-08-27 21:23:00,,Scheduled,7226,Scheduled load management on high loss feeder
+139,Korangi No 5,KORANG-6,Planned Maintenance,2026-08-15 18:00:00,2026-08-15 22:40:00,2026-08-15 22:59:00,Restored,659,Scheduled maintenance of feeder equipment
+140,Korangi No 5,KORANG-8,Grid Trip,2026-08-25 18:30:00,2026-08-25 18:59:00,2026-08-25 19:49:00,Restored,4563,Grid station tripping due to system disturbance
+141,Korangi No 5,KORANG-3,Load Management,2026-08-01 11:15:00,2026-08-01 14:06:00,2026-08-01 15:32:00,Restored,2498,Scheduled load management on high loss feeder
+142,Korangi No 5,KORANG-2,Load Management,2026-08-18 06:30:00,2026-08-18 07:56:00,2026-08-18 08:03:00,Restored,5255,Scheduled load management on high loss feeder
+143,Korangi No 5,KORANG-7,Load Management,2026-08-04 21:30:00,2026-08-04 23:01:00,2026-08-04 23:47:00,Restored,5150,Scheduled load management on high loss feeder
+144,Korangi No 5,KORANG-6,Load Management,2026-08-10 02:30:00,2026-08-10 05:20:00,2026-08-10 05:02:00,Restored,8699,Scheduled load management on high loss feeder
+145,Korangi No 5,KORANG-11,Grid Trip,2026-08-07 05:30:00,2026-08-07 05:59:00,2026-08-07 05:57:00,Restored,8337,Grid station tripping due to system disturbance
+146,Korangi No 5,KORANG-2,Fault,2026-08-13 12:15:00,2026-08-13 14:33:00,2026-08-13 14:38:00,Restored,1534,HT line fault
+147,Korangi No 5,KORANG-12,Planned Maintenance,2026-08-13 21:45:00,2026-08-14 01:58:00,2026-08-14 02:09:00,Restored,3673,Scheduled maintenance of feeder equipment
+148,Korangi No 5,KORANG-12,Load Management,2026-08-08 14:00:00,2026-08-08 17:04:00,2026-08-08 18:13:00,Restored,8406,Scheduled load management on high loss feeder
+149,Korangi No 5,KORANG-11,Fault,2026-08-09 21:30:00,2026-08-10 00:49:00,2026-08-10 00:29:00,Restored,3130,HT line fault
+150,Korangi No 5,KORANG-5,Fault,2026-08-16 22:15:00,2026-08-17 04:47:00,2026-08-17 04:45:00,Restored,4198,HT line fault
+151,Korangi No 5,KORANG-11,Fault,2026-08-21 16:45:00,2026-08-21 19:11:00,2026-08-21 20:43:00,Restored,1494,Transformer failure
+152,Korangi No 5,KORANG-11,Load Management,2026-08-02 11:30:00,2026-08-02 13:10:00,2026-08-02 14:18:00,Restored,6912,Scheduled load management on high loss feeder
+153,Landhi,LANDHI-8,Load Management,2026-08-27 19:00:00,2026-08-27 22:12:00,,Scheduled,7969,Scheduled load management on high loss feeder
+154,Landhi,LANDHI-2,Load Management,2026-08-13 03:45:00,2026-08-13 07:02:00,2026-08-13 07:44:00,Restored,5981,Scheduled load management on high loss feeder
+155,Landhi,LANDHI-11,Load Management,2026-08-25 09:30:00,2026-08-25 12:34:00,2026-08-25 13:33:00,Restored,7256,Scheduled load management on high loss feeder
+156,Landhi,LANDHI-8,Fault,2026-08-02 13:45:00,2026-08-02 19:34:00,2026-08-02 20:17:00,Restored,5233,PMT burnt
+157,Landhi,LANDHI-11,Load Management,2026-08-12 00:30:00,2026-08-12 03:35:00,2026-08-12 04:22:00,Restored,8712,Scheduled load management on high loss feeder
+158,Landhi,LANDHI-12,Fault,2026-08-09 09:30:00,2026-08-09 13:00:00,2026-08-09 14:20:00,Restored,752,HT line fault
+159,Landhi,LANDHI-3,Load Management,2026-08-03 15:15:00,2026-08-03 18:37:00,2026-08-03 19:44:00,Restored,5435,Scheduled load management on high loss feeder
+160,Landhi,LANDHI-6,Planned Maintenance,2026-08-07 13:15:00,2026-08-07 18:58:00,2026-08-07 18:34:00,Restored,5353,Scheduled maintenance of feeder equipment
+161,Landhi,LANDHI-7,Grid Trip,2026-08-20 04:45:00,2026-08-20 05:56:00,2026-08-20 06:10:00,Restored,1664,Grid station tripping due to system disturbance
+162,Landhi,LANDHI-11,Load Management,2026-08-16 13:00:00,2026-08-16 14:54:00,2026-08-16 14:49:00,Restored,562,Scheduled load management on high loss feeder
+163,Landhi,LANDHI-10,Load Management,2026-08-26 08:30:00,2026-08-26 09:55:00,2026-08-26 09:45:00,Restored,2439,Scheduled load management on high loss feeder
+164,Landhi,LANDHI-7,Load Management,2026-08-19 09:30:00,2026-08-19 12:56:00,2026-08-19 13:55:00,Restored,743,Scheduled load management on high loss feeder
+165,Landhi,LANDHI-6,Load Management,2026-08-14 22:00:00,2026-08-15 01:47:00,2026-08-15 02:51:00,Restored,3502,Scheduled load management on high loss feeder
+166,Landhi,LANDHI-2,Load Management,2026-08-17 22:15:00,2026-08-17 23:18:00,2026-08-18 00:25:00,Restored,1304,Scheduled load management on high loss feeder
+167,Landhi,LANDHI-1,Fault,2026-08-15 06:15:00,2026-08-15 10:04:00,2026-08-15 11:27:00,Restored,2128,PMT burnt
+168,Landhi,LANDHI-6,Load Management,2026-08-16 22:15:00,2026-08-17 01:36:00,2026-08-17 01:16:00,Restored,5461,Scheduled load management on high loss feeder
+169,Landhi,LANDHI-2,Fault,2026-08-17 22:15:00,2026-08-18 02:02:00,2026-08-18 02:40:00,Restored,1059,Underground cable fault
+170,Landhi,LANDHI-7,Load Management,2026-08-05 10:15:00,2026-08-05 13:12:00,2026-08-05 13:42:00,Restored,4966,Scheduled load management on high loss feeder
+171,Landhi,LANDHI-10,Load Management,2026-08-11 20:45:00,2026-08-11 22:00:00,2026-08-11 23:27:00,Restored,2332,Scheduled load management on high loss feeder
+172,Shah Faisal Colony,SHAH-4,Planned Maintenance,2026-08-11 03:45:00,2026-08-11 09:23:00,2026-08-11 09:18:00,Restored,3479,Scheduled maintenance of feeder equipment
+173,Shah Faisal Colony,SHAH-11,Planned Maintenance,2026-08-16 01:00:00,2026-08-16 05:20:00,2026-08-16 05:27:00,Restored,7985,Scheduled maintenance of feeder equipment
+174,Shah Faisal Colony,SHAH-11,Planned Maintenance,2026-08-03 12:15:00,2026-08-03 16:15:00,2026-08-03 16:17:00,Restored,4976,Scheduled maintenance of feeder equipment
+175,Shah Faisal Colony,SHAH-11,Fault,2026-08-21 10:00:00,2026-08-21 13:23:00,2026-08-21 14:58:00,Restored,5535,Underground cable fault
+176,Shah Faisal Colony,SHAH-12,Load Management,2026-08-05 07:45:00,2026-08-05 10:36:00,2026-08-05 11:28:00,Restored,8961,Scheduled load management on high loss feeder
+177,Shah Faisal Colony,SHAH-11,Load Management,2026-08-04 02:45:00,2026-08-04 05:34:00,2026-08-04 07:01:00,Restored,1580,Scheduled load management on high loss feeder
+178,Shah Faisal Colony,SHAH-12,Fault,2026-08-25 07:45:00,2026-08-25 12:42:00,2026-08-25 13:38:00,Restored,219,Transformer failure
+179,Shah Faisal Colony,SHAH-6,Fault,2026-08-01 16:15:00,2026-08-01 22:19:00,2026-08-01 23:09:00,Restored,4455,PMT burnt
+180,PECHS Block 6,PECHS-4,Fault,2026-08-14 05:45:00,2026-08-14 07:06:00,2026-08-14 08:40:00,Restored,4575,Underground cable fault
+181,PECHS Block 6,PECHS-9,Grid Trip,2026-08-05 09:30:00,2026-08-05 11:15:00,2026-08-05 12:37:00,Restored,5869,Grid station tripping due to system disturbance
+182,PECHS Block 6,PECHS-8,Grid Trip,2026-08-15 03:15:00,2026-08-15 04:51:00,2026-08-15 05:08:00,Restored,5975,Grid station tripping due to system disturbance
+183,PECHS Block 6,PECHS-12,Fault,2026-08-19 10:15:00,2026-08-19 13:41:00,2026-08-19 14:57:00,Restored,1669,Transformer failure
+184,PECHS Block 6,PECHS-12,Grid Trip,2026-08-18 07:00:00,2026-08-18 09:13:00,2026-08-18 09:22:00,Restored,7990,Grid station tripping due to system disturbance
+185,PECHS Block 6,PECHS-3,Grid Trip,2026-08-25 20:00:00,2026-08-25 20:34:00,2026-08-25 21:17:00,Restored,8529,Grid station tripping due to system disturbance
+186,PECHS Block 6,PECHS-6,Load Management,2026-08-10 02:00:00,2026-08-10 04:21:00,2026-08-10 05:33:00,Restored,1613,Scheduled load management on high loss feeder
+187,PECHS Block 6,PECHS-12,Fault,2026-08-14 18:00:00,2026-08-15 00:11:00,2026-08-15 00:28:00,Restored,2925,Underground cable fault
+188,PECHS Block 6,PECHS-11,Planned Maintenance,2026-08-02 13:45:00,2026-08-02 19:18:00,2026-08-02 19:10:00,Restored,3762,Scheduled maintenance of feeder equipment
+189,New Karachi,NEW-11,Load Management,2026-08-09 00:00:00,2026-08-09 01:54:00,2026-08-09 01:53:00,Restored,1354,Scheduled load management on high loss feeder
+190,New Karachi,NEW-12,Fault,2026-08-18 10:15:00,2026-08-18 16:05:00,2026-08-18 15:50:00,Restored,823,Transformer failure
+191,New Karachi,NEW-7,Fault,2026-08-08 13:00:00,2026-08-08 16:49:00,2026-08-08 17:51:00,Restored,4684,Transformer failure
+192,New Karachi,NEW-2,Grid Trip,2026-08-26 10:00:00,2026-08-26 11:42:00,2026-08-26 13:03:00,Restored,3988,Grid station tripping due to system disturbance
+193,New Karachi,NEW-12,Load Management,2026-08-06 00:15:00,2026-08-06 01:43:00,2026-08-06 02:44:00,Restored,1341,Scheduled load management on high loss feeder
+194,New Karachi,NEW-9,Load Management,2026-08-27 03:15:00,2026-08-27 04:51:00,2026-08-27 06:02:00,Restored,4546,Scheduled load management on high loss feeder
+195,New Karachi,NEW-2,Fault,2026-08-24 10:45:00,2026-08-24 14:32:00,2026-08-24 14:49:00,Restored,5315,Transformer failure
+196,New Karachi,NEW-3,Load Management,2026-08-09 01:00:00,2026-08-09 02:21:00,2026-08-09 03:26:00,Restored,4464,Scheduled load management on high loss feeder
+197,New Karachi,NEW-6,Load Management,2026-08-03 09:45:00,2026-08-03 12:12:00,2026-08-03 12:39:00,Restored,3521,Scheduled load management on high loss feeder
+198,New Karachi,NEW-10,Planned Maintenance,2026-08-17 23:00:00,2026-08-18 02:35:00,2026-08-18 03:18:00,Restored,6770,Scheduled maintenance of feeder equipment
+199,New Karachi,NEW-1,Planned Maintenance,2026-08-18 19:00:00,2026-08-19 00:18:00,2026-08-19 00:31:00,Restored,4597,Scheduled maintenance of feeder equipment
+200,New Karachi,NEW-6,Fault,2026-08-08 19:45:00,2026-08-08 22:36:00,2026-08-08 23:02:00,Restored,6073,Transformer failure
+201,New Karachi,NEW-4,Load Management,2026-08-27 18:15:00,2026-08-27 21:04:00,,Scheduled,2429,Scheduled load management on high loss feeder
+202,New Karachi,NEW-4,Fault,2026-08-21 00:30:00,2026-08-21 06:55:00,2026-08-21 06:42:00,Restored,1229,HT line fault
+203,New Karachi,NEW-12,Fault,2026-08-15 21:45:00,2026-08-16 00:54:00,2026-08-16 02:24:00,Restored,4495,PMT burnt
+204,New Karachi,NEW-11,Load Management,2026-08-21 20:45:00,2026-08-21 22:45:00,2026-08-21 23:42:00,Restored,5068,Scheduled load management on high loss feeder
+205,New Karachi,NEW-6,Fault,2026-08-23 12:30:00,2026-08-23 13:41:00,2026-08-23 14:08:00,Restored,5716,HT line fault
+206,New Karachi,NEW-8,Load Management,2026-08-20 22:00:00,2026-08-21 01:20:00,2026-08-21 02:41:00,Restored,805,Scheduled load management on high loss feeder
+207,New Karachi,NEW-2,Load Management,2026-08-10 01:45:00,2026-08-10 05:20:00,2026-08-10 05:54:00,Restored,4992,Scheduled load management on high loss feeder
+208,New Karachi,NEW-8,Load Management,2026-08-26 14:15:00,2026-08-26 17:29:00,2026-08-26 18:17:00,Restored,475,Scheduled load management on high loss feeder
+209,New Karachi,NEW-10,Fault,2026-08-04 13:15:00,2026-08-04 14:55:00,2026-08-04 15:58:00,Restored,1054,PMT burnt
+210,New Karachi,NEW-1,Fault,2026-08-23 05:30:00,2026-08-23 09:59:00,2026-08-23 10:24:00,Restored,8737,HT line fault
+211,New Karachi,NEW-8,Load Management,2026-08-19 22:15:00,2026-08-20 00:22:00,2026-08-20 00:45:00,Restored,7518,Scheduled load management on high loss feeder
+212,Orangi Town,ORANGI-10,Load Management,2026-08-06 16:15:00,2026-08-06 19:41:00,2026-08-06 20:56:00,Restored,475,Scheduled load management on high loss feeder
+213,Orangi Town,ORANGI-9,Load Management,2026-08-03 23:45:00,2026-08-04 03:36:00,2026-08-04 04:54:00,Restored,8278,Scheduled load management on high loss feeder
+214,Orangi Town,ORANGI-4,Load Management,2026-08-20 00:15:00,2026-08-20 03:55:00,2026-08-20 04:36:00,Restored,6928,Scheduled load management on high loss feeder
+215,Orangi Town,ORANGI-9,Grid Trip,2026-08-18 01:15:00,2026-08-18 01:49:00,2026-08-18 02:30:00,Restored,4530,Grid station tripping due to system disturbance
+216,Orangi Town,ORANGI-11,Fault,2026-08-04 12:30:00,2026-08-04 19:06:00,2026-08-04 20:31:00,Restored,3307,PMT burnt
+217,Orangi Town,ORANGI-1,Fault,2026-08-21 15:15:00,2026-08-21 20:23:00,2026-08-21 20:19:00,Restored,4874,Transformer failure
+218,Orangi Town,ORANGI-8,Grid Trip,2026-08-10 08:15:00,2026-08-10 09:47:00,2026-08-10 09:36:00,Restored,3608,Grid station tripping due to system disturbance
+219,Orangi Town,ORANGI-6,Fault,2026-08-11 16:00:00,2026-08-11 21:45:00,2026-08-11 21:59:00,Restored,8648,HT line fault
+220,Orangi Town,ORANGI-1,Planned Maintenance,2026-08-16 19:30:00,2026-08-16 23:52:00,2026-08-17 00:11:00,Restored,3172,Scheduled maintenance of feeder equipment
+221,Orangi Town,ORANGI-6,Load Management,2026-08-12 00:30:00,2026-08-12 02:46:00,2026-08-12 02:37:00,Restored,7046,Scheduled load management on high loss feeder
+222,Orangi Town,ORANGI-11,Grid Trip,2026-08-02 13:45:00,2026-08-02 16:10:00,2026-08-02 16:16:00,Restored,7595,Grid station tripping due to system disturbance
+223,Orangi Town,ORANGI-6,Fault,2026-08-09 12:30:00,2026-08-09 14:16:00,2026-08-09 14:49:00,Restored,434,Underground cable fault
+224,Orangi Town,ORANGI-9,Load Management,2026-08-23 16:45:00,2026-08-23 18:46:00,2026-08-23 19:43:00,Restored,7888,Scheduled load management on high loss feeder
+225,Orangi Town,ORANGI-3,Fault,2026-08-17 03:45:00,2026-08-17 05:08:00,2026-08-17 05:55:00,Restored,1180,PMT burnt
+226,Orangi Town,ORANGI-3,Planned Maintenance,2026-08-25 03:00:00,2026-08-25 07:56:00,2026-08-25 09:17:00,Restored,933,Scheduled maintenance of feeder equipment
+227,Orangi Town,ORANGI-7,Load Management,2026-08-02 16:00:00,2026-08-02 19:46:00,2026-08-02 20:00:00,Restored,7261,Scheduled load management on high loss feeder
+228,Orangi Town,ORANGI-6,Fault,2026-08-26 06:15:00,2026-08-26 08:49:00,2026-08-26 10:08:00,Restored,2784,PMT burnt
+229,Orangi Town,ORANGI-2,Load Management,2026-08-13 02:15:00,2026-08-13 03:19:00,2026-08-13 03:02:00,Restored,8496,Scheduled load management on high loss feeder
+230,Baldia Town,BALDIA-10,Grid Trip,2026-08-08 07:30:00,2026-08-08 08:35:00,2026-08-08 10:00:00,Restored,6217,Grid station tripping due to system disturbance
+231,Baldia Town,BALDIA-12,Grid Trip,2026-08-17 15:00:00,2026-08-17 16:11:00,2026-08-17 16:09:00,Restored,8023,Grid station tripping due to system disturbance
+232,Baldia Town,BALDIA-7,Load Management,2026-08-05 09:15:00,2026-08-05 11:03:00,2026-08-05 10:53:00,Restored,5484,Scheduled load management on high loss feeder
+233,Baldia Town,BALDIA-3,Fault,2026-08-21 03:00:00,2026-08-21 04:17:00,2026-08-21 03:52:00,Restored,1243,Underground cable fault
+234,Baldia Town,BALDIA-9,Fault,2026-08-21 12:00:00,2026-08-21 13:56:00,2026-08-21 13:34:00,Restored,6269,Transformer failure
+235,Baldia Town,BALDIA-2,Load Management,2026-08-03 07:30:00,2026-08-03 09:15:00,2026-08-03 09:05:00,Restored,2267,Scheduled load management on high loss feeder
+236,Baldia Town,BALDIA-6,Grid Trip,2026-08-10 07:00:00,2026-08-10 07:21:00,2026-08-10 07:26:00,Restored,5370,Grid station tripping due to system disturbance
+237,Baldia Town,BALDIA-12,Fault,2026-08-17 08:45:00,2026-08-17 14:37:00,2026-08-17 15:45:00,Restored,7667,Transformer failure
+238,Baldia Town,BALDIA-12,Planned Maintenance,2026-08-17 23:45:00,2026-08-18 04:34:00,2026-08-18 04:12:00,Restored,2949,Scheduled maintenance of feeder equipment
+239,Baldia Town,BALDIA-2,Load Management,2026-08-18 16:15:00,2026-08-18 19:09:00,2026-08-18 19:27:00,Restored,3830,Scheduled load management on high loss feeder
+240,Baldia Town,BALDIA-5,Load Management,2026-08-15 12:30:00,2026-08-15 15:28:00,2026-08-15 16:33:00,Restored,1370,Scheduled load management on high loss feeder
+241,Baldia Town,BALDIA-2,Planned Maintenance,2026-08-14 13:00:00,2026-08-14 17:02:00,2026-08-14 17:32:00,Restored,4068,Scheduled maintenance of feeder equipment
+242,Baldia Town,BALDIA-7,Planned Maintenance,2026-08-10 14:45:00,2026-08-10 20:37:00,2026-08-10 20:36:00,Restored,852,Scheduled maintenance of feeder equipment
+243,Baldia Town,BALDIA-2,Fault,2026-08-16 04:00:00,2026-08-16 07:32:00,2026-08-16 07:47:00,Restored,5135,PMT burnt
+244,Baldia Town,BALDIA-12,Fault,2026-08-27 21:45:00,2026-08-27 22:52:00,,Scheduled,8268,Underground cable fault
+245,Baldia Town,BALDIA-11,Fault,2026-08-06 10:15:00,2026-08-06 11:05:00,2026-08-06 11:12:00,Restored,2764,Transformer failure
+246,Baldia Town,BALDIA-8,Load Management,2026-08-27 16:30:00,2026-08-27 18:55:00,,Scheduled,6823,Scheduled load management on high loss feeder
+247,Baldia Town,BALDIA-2,Planned Maintenance,2026-08-27 22:45:00,2026-08-28 01:18:00,,Scheduled,8332,Scheduled maintenance of feeder equipment
+248,Baldia Town,BALDIA-6,Fault,2026-08-17 11:00:00,2026-08-17 15:45:00,2026-08-17 16:19:00,Restored,709,HT line fault
+249,Baldia Town,BALDIA-1,Grid Trip,2026-08-20 03:30:00,2026-08-20 04:00:00,2026-08-20 04:25:00,Restored,1139,Grid station tripping due to system disturbance
+250,Baldia Town,BALDIA-2,Load Management,2026-08-11 14:00:00,2026-08-11 16:31:00,2026-08-11 16:18:00,Restored,8395,Scheduled load management on high loss feeder
+251,Baldia Town,BALDIA-11,Load Management,2026-08-25 02:00:00,2026-08-25 04:57:00,2026-08-25 06:26:00,Restored,6499,Scheduled load management on high loss feeder
+252,Baldia Town,BALDIA-12,Load Management,2026-08-18 01:45:00,2026-08-18 05:02:00,2026-08-18 06:00:00,Restored,6076,Scheduled load management on high loss feeder
+253,Baldia Town,BALDIA-4,Planned Maintenance,2026-08-09 20:15:00,2026-08-09 23:29:00,2026-08-10 00:40:00,Restored,1655,Scheduled maintenance of feeder equipment
+254,Baldia Town,BALDIA-6,Load Management,2026-08-09 09:00:00,2026-08-09 11:02:00,2026-08-09 10:46:00,Restored,4180,Scheduled load management on high loss feeder
+255,Baldia Town,BALDIA-3,Load Management,2026-08-06 05:30:00,2026-08-06 07:39:00,2026-08-06 07:38:00,Restored,8885,Scheduled load management on high loss feeder
+256,Baldia Town,BALDIA-10,Fault,2026-08-03 16:00:00,2026-08-03 18:16:00,2026-08-03 18:36:00,Restored,4866,PMT burnt
+257,Baldia Town,BALDIA-4,Load Management,2026-08-27 15:15:00,2026-08-27 17:22:00,,Scheduled,2565,Scheduled load management on high loss feeder
+258,Baldia Town,BALDIA-2,Load Management,2026-08-06 14:00:00,2026-08-06 17:40:00,2026-08-06 17:45:00,Restored,6279,Scheduled load management on high loss feeder
+259,SITE Area,SITE-9,Fault,2026-08-19 21:15:00,2026-08-20 02:41:00,2026-08-20 03:15:00,Restored,2735,Transformer failure
+260,SITE Area,SITE-4,Fault,2026-08-18 15:45:00,2026-08-18 22:01:00,2026-08-18 22:57:00,Restored,4613,Transformer failure
+261,SITE Area,SITE-2,Fault,2026-08-11 17:15:00,2026-08-11 21:59:00,2026-08-11 22:30:00,Restored,2336,HT line fault
+262,SITE Area,SITE-10,Planned Maintenance,2026-08-04 00:30:00,2026-08-04 05:16:00,2026-08-04 05:24:00,Restored,5558,Scheduled maintenance of feeder equipment
+263,SITE Area,SITE-2,Load Management,2026-08-07 12:15:00,2026-08-07 13:45:00,2026-08-07 14:43:00,Restored,6509,Scheduled load management on high loss feeder
+264,SITE Area,SITE-8,Load Management,2026-08-19 23:30:00,2026-08-20 01:00:00,2026-08-20 02:30:00,Restored,325,Scheduled load management on high loss feeder
+265,SITE Area,SITE-1,Planned Maintenance,2026-08-27 23:15:00,2026-08-28 03:15:00,,Scheduled,7842,Scheduled maintenance of feeder equipment
+266,SITE Area,SITE-11,Load Management,2026-08-10 09:00:00,2026-08-10 10:48:00,2026-08-10 10:49:00,Restored,705,Scheduled load management on high loss feeder
+267,SITE Area,SITE-11,Planned Maintenance,2026-08-27 17:00:00,2026-08-27 22:41:00,,Scheduled,5410,Scheduled maintenance of feeder equipment
+268,SITE Area,SITE-8,Fault,2026-08-02 03:15:00,2026-08-02 09:07:00,2026-08-02 10:27:00,Restored,1630,HT line fault
+269,SITE Area,SITE-6,Grid Trip,2026-08-21 02:45:00,2026-08-21 04:06:00,2026-08-21 05:16:00,Restored,5336,Grid station tripping due to system disturbance
+270,Saddar,SADDAR-2,Planned Maintenance,2026-08-11 09:45:00,2026-08-11 15:11:00,2026-08-11 16:35:00,Restored,7516,Scheduled maintenance of feeder equipment
+271,Saddar,SADDAR-12,Load Management,2026-08-27 18:00:00,2026-08-27 20:22:00,,Scheduled,2315,Scheduled load management on high loss feeder
+272,Saddar,SADDAR-7,Load Management,2026-08-09 12:30:00,2026-08-09 14:08:00,2026-08-09 15:26:00,Restored,5042,Scheduled load management on high loss feeder
+273,Saddar,SADDAR-6,Fault,2026-08-13 10:00:00,2026-08-13 14:27:00,2026-08-13 14:23:00,Restored,5203,Underground cable fault
+274,Saddar,SADDAR-9,Fault,2026-08-05 22:45:00,2026-08-06 00:23:00,2026-08-06 00:35:00,Restored,8286,Transformer failure
+275,Saddar,SADDAR-4,Fault,2026-08-12 03:00:00,2026-08-12 09:42:00,2026-08-12 09:58:00,Restored,7334,HT line fault
+276,Saddar,SADDAR-9,Load Management,2026-08-24 13:15:00,2026-08-24 17:01:00,2026-08-24 16:58:00,Restored,3245,Scheduled load management on high loss feeder
+277,Saddar,SADDAR-11,Load Management,2026-08-09 03:00:00,2026-08-09 04:32:00,2026-08-09 04:07:00,Restored,1168,Scheduled load management on high loss feeder
+278,Saddar,SADDAR-9,Planned Maintenance,2026-08-20 14:30:00,2026-08-20 19:33:00,2026-08-20 21:02:00,Restored,4548,Scheduled maintenance of feeder equipment
+279,Saddar,SADDAR-5,Load Management,2026-08-20 04:15:00,2026-08-20 06:37:00,2026-08-20 07:56:00,Restored,786,Scheduled load management on high loss feeder
+280,Saddar,SADDAR-6,Fault,2026-08-03 17:00:00,2026-08-03 21:29:00,2026-08-03 21:29:00,Restored,1550,Underground cable fault
+281,Saddar,SADDAR-9,Planned Maintenance,2026-08-11 16:45:00,2026-08-11 20:07:00,2026-08-11 19:48:00,Restored,8819,Scheduled maintenance of feeder equipment
+282,Garden East,GARDEN-8,Fault,2026-08-05 02:00:00,2026-08-05 06:08:00,2026-08-05 07:05:00,Restored,5461,Transformer failure
+283,Garden East,GARDEN-6,Planned Maintenance,2026-08-27 06:30:00,2026-08-27 09:16:00,2026-08-27 09:01:00,Restored,4707,Scheduled maintenance of feeder equipment
+284,Garden East,GARDEN-4,Load Management,2026-08-03 21:45:00,2026-08-03 23:59:00,2026-08-03 23:38:00,Restored,5205,Scheduled load management on high loss feeder
+285,Garden East,GARDEN-4,Grid Trip,2026-08-05 04:15:00,2026-08-05 06:04:00,2026-08-05 07:26:00,Restored,7240,Grid station tripping due to system disturbance
+286,Garden East,GARDEN-4,Planned Maintenance,2026-08-11 11:15:00,2026-08-11 13:16:00,2026-08-11 13:11:00,Restored,1331,Scheduled maintenance of feeder equipment
+287,Garden East,GARDEN-4,Fault,2026-08-25 00:45:00,2026-08-25 07:38:00,2026-08-25 09:07:00,Restored,6030,HT line fault
+288,Garden East,GARDEN-3,Load Management,2026-08-27 18:30:00,2026-08-27 22:05:00,,Scheduled,2731,Scheduled load management on high loss feeder
+289,Garden East,GARDEN-10,Fault,2026-08-07 18:00:00,2026-08-07 20:30:00,2026-08-07 20:07:00,Restored,4246,Transformer failure
+290,Garden East,GARDEN-7,Fault,2026-08-02 12:45:00,2026-08-02 18:34:00,2026-08-02 18:27:00,Restored,2303,Underground cable fault
+291,Garden East,GARDEN-6,Fault,2026-08-07 00:45:00,2026-08-07 04:33:00,2026-08-07 04:11:00,Restored,8216,HT line fault
+292,Garden East,GARDEN-1,Planned Maintenance,2026-08-10 09:30:00,2026-08-10 12:41:00,2026-08-10 13:13:00,Restored,2067,Scheduled maintenance of feeder equipment
+293,Garden East,GARDEN-6,Load Management,2026-08-19 07:00:00,2026-08-19 09:21:00,2026-08-19 10:21:00,Restored,4161,Scheduled load management on high loss feeder
+294,Lyari,LYARI-7,Fault,2026-08-26 04:45:00,2026-08-26 08:51:00,2026-08-26 09:33:00,Restored,7404,Underground cable fault
+295,Lyari,LYARI-1,Load Management,2026-08-26 07:00:00,2026-08-26 09:06:00,2026-08-26 09:52:00,Restored,7041,Scheduled load management on high loss feeder
+296,Lyari,LYARI-6,Fault,2026-08-01 00:00:00,2026-08-01 04:47:00,2026-08-01 04:53:00,Restored,7070,Underground cable fault
+297,Lyari,LYARI-6,Fault,2026-08-22 16:30:00,2026-08-22 22:00:00,2026-08-22 21:36:00,Restored,4774,Underground cable fault
+298,Lyari,LYARI-4,Grid Trip,2026-08-25 16:30:00,2026-08-25 18:24:00,2026-08-25 19:36:00,Restored,2809,Grid station tripping due to system disturbance
+299,Lyari,LYARI-4,Fault,2026-08-14 10:15:00,2026-08-14 17:04:00,2026-08-14 17:34:00,Restored,6401,Underground cable fault
+300,Lyari,LYARI-2,Load Management,2026-08-10 02:15:00,2026-08-10 03:35:00,2026-08-10 03:25:00,Restored,262,Scheduled load management on high loss feeder
+301,Lyari,LYARI-2,Load Management,2026-08-11 22:00:00,2026-08-12 00:57:00,2026-08-12 01:34:00,Restored,1190,Scheduled load management on high loss feeder
+302,Lyari,LYARI-10,Load Management,2026-08-03 03:15:00,2026-08-03 05:35:00,2026-08-03 05:36:00,Restored,1005,Scheduled load management on high loss feeder
+303,Lyari,LYARI-10,Grid Trip,2026-08-10 07:00:00,2026-08-10 09:21:00,2026-08-10 10:38:00,Restored,796,Grid station tripping due to system disturbance
+304,Lyari,LYARI-2,Fault,2026-08-09 04:30:00,2026-08-09 11:23:00,2026-08-09 11:31:00,Restored,2028,HT line fault
+305,Lyari,LYARI-8,Load Management,2026-08-22 14:15:00,2026-08-22 17:19:00,2026-08-22 17:12:00,Restored,5984,Scheduled load management on high loss feeder
+306,Lyari,LYARI-5,Fault,2026-08-27 10:45:00,2026-08-27 13:01:00,2026-08-27 13:39:00,Restored,6891,PMT burnt
+307,Lyari,LYARI-12,Load Management,2026-08-11 08:15:00,2026-08-11 09:18:00,2026-08-11 10:02:00,Restored,7577,Scheduled load management on high loss feeder
+308,Lyari,LYARI-2,Fault,2026-08-26 23:45:00,2026-08-27 05:36:00,2026-08-27 05:28:00,Restored,6512,PMT burnt
+309,Lyari,LYARI-4,Fault,2026-08-18 21:15:00,2026-08-18 23:17:00,2026-08-19 00:48:00,Restored,1375,HT line fault
+310,Lyari,LYARI-10,Load Management,2026-08-20 22:15:00,2026-08-21 02:03:00,2026-08-21 01:54:00,Restored,7070,Scheduled load management on high loss feeder
+311,Lyari,LYARI-8,Load Management,2026-08-18 15:45:00,2026-08-18 19:21:00,2026-08-18 20:23:00,Restored,7148,Scheduled load management on high loss feeder
+312,Lyari,LYARI-9,Planned Maintenance,2026-08-11 04:45:00,2026-08-11 08:01:00,2026-08-11 09:20:00,Restored,7858,Scheduled maintenance of feeder equipment
+313,Lyari,LYARI-5,Grid Trip,2026-08-04 20:00:00,2026-08-04 21:07:00,2026-08-04 22:33:00,Restored,7959,Grid station tripping due to system disturbance
+314,Lyari,LYARI-6,Fault,2026-08-10 05:30:00,2026-08-10 11:17:00,2026-08-10 12:38:00,Restored,1328,Underground cable fault
+315,Lyari,LYARI-5,Load Management,2026-08-21 12:30:00,2026-08-21 13:43:00,2026-08-21 14:05:00,Restored,2899,Scheduled load management on high loss feeder
+316,Surjani Town,SURJAN-10,Load Management,2026-08-24 09:00:00,2026-08-24 11:36:00,2026-08-24 12:38:00,Restored,1351,Scheduled load management on high loss feeder
+317,Surjani Town,SURJAN-10,Load Management,2026-08-02 20:15:00,2026-08-02 23:54:00,2026-08-03 00:27:00,Restored,6109,Scheduled load management on high loss feeder
+318,Surjani Town,SURJAN-5,Fault,2026-08-10 07:45:00,2026-08-10 09:33:00,2026-08-10 10:10:00,Restored,5804,Transformer failure
+319,Surjani Town,SURJAN-8,Grid Trip,2026-08-12 07:45:00,2026-08-12 08:55:00,2026-08-12 10:12:00,Restored,5712,Grid station tripping due to system disturbance
+320,Surjani Town,SURJAN-10,Load Management,2026-08-05 16:45:00,2026-08-05 18:45:00,2026-08-05 18:37:00,Restored,8521,Scheduled load management on high loss feeder
+321,Surjani Town,SURJAN-10,Load Management,2026-08-20 03:00:00,2026-08-20 06:57:00,2026-08-20 07:23:00,Restored,7883,Scheduled load management on high loss feeder
+322,Surjani Town,SURJAN-3,Grid Trip,2026-08-24 07:15:00,2026-08-24 09:04:00,2026-08-24 08:47:00,Restored,5534,Grid station tripping due to system disturbance
+323,Surjani Town,SURJAN-11,Load Management,2026-08-07 02:00:00,2026-08-07 05:21:00,2026-08-07 06:40:00,Restored,7037,Scheduled load management on high loss feeder
+324,Surjani Town,SURJAN-4,Load Management,2026-08-19 20:45:00,2026-08-19 22:18:00,2026-08-19 23:53:00,Restored,7541,Scheduled load management on high loss feeder
+325,Surjani Town,SURJAN-6,Load Management,2026-08-11 01:45:00,2026-08-11 03:50:00,2026-08-11 04:55:00,Restored,6001,Scheduled load management on high loss feeder
+326,Surjani Town,SURJAN-12,Fault,2026-08-18 12:15:00,2026-08-18 18:27:00,2026-08-18 18:12:00,Restored,801,Underground cable fault
+327,Surjani Town,SURJAN-7,Fault,2026-08-08 01:00:00,2026-08-08 05:48:00,2026-08-08 06:01:00,Restored,964,Underground cable fault
+328,Surjani Town,SURJAN-4,Load Management,2026-08-05 04:30:00,2026-08-05 06:14:00,2026-08-05 07:01:00,Restored,3744,Scheduled load management on high loss feeder
+329,Surjani Town,SURJAN-7,Load Management,2026-08-16 07:00:00,2026-08-16 09:25:00,2026-08-16 11:00:00,Restored,2018,Scheduled load management on high loss feeder
+330,Orangi Town,ORANGI-4,Fault,2026-08-27 02:30:00,2026-08-27 08:00:00,,Ongoing,6400,"Underground cable fault, excavation in progress"
+331,Landhi,LANDHI-2,Load Management,2026-08-27 12:45:00,2026-08-27 15:45:00,,Ongoing,3800,Scheduled load management on high loss feeder
+332,Baldia Town,BALDIA-5,Fault,2026-08-27 11:20:00,2026-08-27 15:20:00,,Ongoing,2900,"PMT burnt, replacement dispatched"
+333,Gulshan-e-Iqbal,GULSHA-12,Grid Trip,2026-08-27 13:25:00,2026-08-27 14:40:00,,Ongoing,8700,Grid station tripping due to system disturbance
+334,Korangi No 5,KORANG-1,Fault,2026-08-27 07:00:00,2026-08-27 11:00:00,2026-08-27 11:55:00,Restored,4100,HT line fault
+335,New Karachi,NEW-6,Planned Maintenance,2026-08-27 19:00:00,2026-08-27 23:00:00,,Scheduled,2200,Scheduled maintenance of feeder equipment
+336,Malir City,MALIR-11,Fault,2026-08-27 05:50:00,2026-08-27 13:00:00,,Ongoing,1900,"Transformer failure, replacement awaited"
